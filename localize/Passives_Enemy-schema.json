@@ -10,7 +10,8 @@
       "name": "Battōjutsu [Kurokumo]",
       "desc": "Начало хода 3: Этот юнит экипирует \"Battō Shisei\" в свои слоты и использует его много раз в этом ходу\n- Начало указанного хода: Получает (25 + (недостающего у себя процента ХП) / 2)[SharpSensibility] (округляется вниз)\n- Во время указанного хода, <color=#ff6000><mark=#ff000040><b><u>при получении удара один раз за Э.Г.О грешника с 1-м Весом атаки, отменяет \"Ready to Draw\"</u></b></mark></color> и Активирует следующие эффекты (каждый скилл считается только как один удар):\n  · Изменяет [SharpSensibility] на 0\n  · Получает +1 всех Э.Г.О ресурсов\n  · Получает 5 [Vulnerable] на следующий ход; Сила клеша -5 для \"Kumogiri\" и \"Rend Space\"\n- Повторяет эффекты свыше каждые 2 хода. <color=#ff6000><mark=#ff000040><b><u>Каждый раз, когда этот юнит получает этот паттерн поведения, +1 к количеству ударов, необходимых для отмены \"Ready to Draw\" (макс. +3)</u></b></mark></color>\n\nНачало хода: Если у этого юнита было экипировано \"Battō Shisei\" в конце прошлого хода, использует \"Kumogiri\"\n\nКогда ХП этого юнита падает до 50% или ниже впервые в этой битве, моментально заканчивает ход; затем, если присутствует менее 5 союзников из \"Kurokumo Clan\" (кроме этого юнита и джуна), Призывает до 5 союзников, выбирая из Adept Kurokumo Henchwoman и Tired Kurokumo Henchwoman.\n(вышеуказанные юниты спавнятся с30 IQ)\n\nПри получении другого паттерна поведения, получает следующие эффекты:\n- Наносит +(недостающего у себя процента ХП)% урона (макс. 100%)\n- Заменяет \"Kumogiri\" на \"Rend Space\"",
       "flavor": "The Kurokumo Clan owes its signature sword-drawing technique to its very first Patriarch. Keep a wary eye on the bank of black clouds все you like, but you will never predict where the flash of the lightning-fast sword will strike, или когда.",
-      "id": "600202"
+      "id": "600202",
+      "summary": "каждые 2 хода, использует \"Battō Shisei\" followed на \"Kumogiri\"\n\"Battō Shisei\" Skill is canceled при получении удара на Э.Г.О скиллов\nПри 50%- ХП, призывает allies и наносит больше урона"
     },
     {
       "name": "Patriarch of the Third Family, a Kurokumo Clan Subsidiary",
@@ -61,6 +62,38 @@
       "name": "Breaking Pieces",
       "desc": "Когда Telepole находится в стаггере или в уничтоженном состоянии, теряет все [DogThunder];\nВсе атакующие скиллы Alleyway Watchdog будут затем отменены на этот ход",
       "id": "601104"
+    },
+    {
+      "id": 600101,
+      "name": "The more you empty, the more shall you beget.",
+      "desc": "Получает 1 силы [ChargeRouge] за каждые 20 кумулятивного счётчика [ChargeRouge], что этот юнит тратит в этой битве\n\nПри 3+/5+ силы [ChargeRouge], все Skills получает Силу монет +1/+2",
+      "summary": "Получает Coin Power based on Pulsation силу"
+    },
+    {
+      "id": 600102,
+      "name": "The Hand That Bears the Cradle",
+      "desc": "On certain turns during Phase 2, spawn 6 Le Rouge Signature Sleeve Hem Parts и хилит 15 IQ\n- The spawned Sleeve Hem Parts получает [RougeManagerTentacle]\n- Этот юнит не может застаггерится while any Sleeve Hem Part remains\n- Every time a Sleeve Hem Part is destroyed, получает 2 random least-owned Э.Г.О resources; the unit that destroyed the Part heals 10 IQ\n\n<color=#ff6000><mark=#ff000040><b><u>Если при least 1 Sleeve Hem Part remains</u></b></mark></color> в конце хода it was spawned, использует \"Directing\" на следующий ход\n- Все remaining Sleeve Hem Parts disappear в конце хода this unit uses \"Directing\"\n\n<color=#ff6000><mark=#ff000040><b><u>Если все Sleeve Hem Parts are destroyed или \"Directing\" loses a Clash</u></b></mark></color>, this unit's Slots are reduced на следующий ход\n- Если все Sleeve Hem Parts are destroyed, this unit gains 3 [Vulnerable] и 2 [Binding] на следующий ход",
+      "summary": "Use \"Directing\" на следующий ход если any Sleeve Hem Part remains\nSlots are reduced на следующий ход если все Sleeve Hem Parts are destroyed",
+      "flavor": "I like to think of a brand as a living thing. It needs a nurturing hand, someone to care for it—все the more so <b>now</b>, with a new direction about to draw its very first breath."
+    },
+    {
+      "id": 600103,
+      "name": "Seasonal Change Notice",
+      "desc": "Начало хода: During Phase 1, <color=#ff6000><mark=#ff000040><b><u>если все Le Rouge Senior Staff have been defeated</u></b></mark></color>, this unit's Slots are reduced for the turn, и this unit summons 3 Le Rouge Senior Staff в конце хода (newly-summoned units enter the field with 30 IQ)\n\nЕсли ХП этого юнита drops below 70% for the first time в этой битве, моментально заканчивает ход и enter Phase 2\n- Все Le Rouge Senior Staff на поле leave the battlefield\n\nЕсли ХП этого юнита drops below 35% for the first time in Phase 2, моментально заканчивает ход и spawn 6 Le Rouge Signature Sleeve Hem Parts на следующий ход\n- Этот эффект не активируется on the turn когда Le Rouge Signature Sleeve Hem Parts have been spawned",
+      "summary": "Slots are reduced если все Le Rouge Senior Staff are defeated\nEnter Phase 2 когда ХП drops below 70%",
+      "flavor": "This season есть taken its final bow. Our new season begins now with Rough-out fashion theme."
+    },
+    {
+      "id": 600104,
+      "name": "Schemacraft",
+      "desc": "Накладывает эффект [PanicChangeLock]\nIQ не падает ниже -15\nПри -15 IQ, получает Gloom урона от [Sinking:*Депрессии*] вместо этого of losing IQ\n\nКогда the Le Rouge Signature Sleeve Hem Part uses an Attack Skill, хилит 5 IQ",
+      "flavor": "\"A series of representations, crafted in groupings of schema. There's a great наносит you can experience through this training, so... bon courage, Manager. You in particular, well... I must say this suits you especially well.\"\n\n\"Если Sisyphe Tower were still standing, I wonder what form your iteration of the system would've taken?\""
+    },
+    {
+      "id": 600301,
+      "name": "The Sickle Seeks the Slow",
+      "desc": "Prioritize Целится на with меньшей скоростью than self\n\nпри использовании скилла, если скорость этого юнита выше, чем у цели, получает Уровень сваги равное разница в скорости\n\nНачало хода: При 2+ силы [ChargeRouge] и 10+ счётчика [ChargeRouge], использует сильный скилл",
+      "flavor": "Pulsating predators pursue the slow prey, seeking to sink their fangs в the neck. Their fatality is determined на the speed differential."
     }
   ]
 }

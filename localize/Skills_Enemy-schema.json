@@ -478,6 +478,202 @@
         }
       ],
       "id": "600706"
+    },
+    {
+      "id": 600101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "A Necessary Touch",
+          "desc": "[WhenUse] Получает +5 счётчика [ChargeRouge]\n[WhenUse] Если на цели есть 5+ [Laceration:*Кетчупа*], Базовая сила +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получает +5 счётчика [ChargeRouge]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
+                }
+              ]
+            },
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Oh, not quite the style we want.",
+          "desc": "[WhenUse] Получает +3 счётчика [ChargeRouge]\n[WhenUse] Если на цели есть 5+ [Laceration:*Кетчупа*], Сила монет +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика [Laceration:*Кетчупа*]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Feedback",
+          "desc": "[WhenUse] Сила монет +1 за каждые 3 счётчика [Laceration:*Кетчупа*] на цели (макс. 2)\n[WhenUse] При 10+ счётчика [ChargeRouge], Тратит 10 счётчика [ChargeRouge] на себе для получения Сила монет +1; Конвертирует все монеты в on this Skill в [SuperCoin]\n[WhenUse] Получает +5 счётчика [ChargeRouge]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration:*Кетчупа*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration:*Кетчупа*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [AttackDown] на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Directing",
+          "desc": "[WhenUse] Финальная сила +2 (макс. 10) и наносит +10% урона (макс. 50%) <color=#ff6000><mark=#ff000040><b><u>за каждые Le Rouge Signature Sleeve Hem Part that is not destroyed</u></b></mark></color>\n[WinDuel] тратит весь счётчик [ChargeRouge] на себе и наносит +5% урона за каждые счётчика потраченного [ChargeRouge] (макс. 100%)\n[DefeatDuel] Наносит -80% урона и урон нанесённый этим скиллом не может застаггерить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика [Laceration:*Кетчупа*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Активирует [Laceration:*Кетчупа*] на цели один раз. Цель теряет 1 счётчик [Laceration:*Кетчупа*]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Forceful Feedback",
+          "desc": "[WhenUse] Сила монет +1 за каждые 3 счётчика [Laceration:*Кетчупа*] на цели (макс. 2)\n[WhenUse] При 10+ счётчика [ChargeRouge], Тратит 10 счётчика [ChargeRouge] на себе для получения Сила монет +1; Конвертирует все монеты в on this Skill в [SuperCoin]\n[WhenUse] Получает +5 счётчика [ChargeRouge]\n[WinDuel] Получает +5 счётчика [ChargeRouge]",
+          "flavor": "Just <b>who</b> in their right mind considered this a job well done? Show of hands?",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Binding] на следующий ход"
+                },
+                {
+                  "desc": "[OnSucceedAttack] При 10+ счётчика [ChargeRouge], Тратит 10 счётчика [ChargeRouge] на себе для повторного использования этой монеты (Один раз за скилл)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Your attention, please! I'd like to announce Le Rouge's branding direction going forward.",
+          "desc": "[CantDuel]\n[SupportEnemy]\n\n[WhenUse] Все other allies получает +10 счётчика [ChargeRouge]",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Rebranding",
+          "desc": "[CantDuel]\n[CantIdentify]\n\n[WhenUse] Конец хода: Kill все remaining Le Rouge Senior Staff и получает 1 [RougeManagerInterior] за каждые Le Rouge Senior Staff killed\n- Получает 1 дополнительный [RougeManagerInterior] стаков за каждые 25% текущего ХП remaining on the said Le Rouge Senior Staff unit (макс. 4)\n[EndBattle] Summon 3 Le Rouge Senior Staff на следующий ход",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
     }
   ]
 }
