@@ -14,7 +14,7 @@
     {
       "id": 9841,
       "name": "Набор шахида",
-      "desc": "После использования навыка, который получает счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color> или <noparse>Уникальный заряд</noparse>, получить [EmergencyChargeForceField], равный полученному счётчику (максимум 7 за Айдишку).\n\nНавыки, расходующие счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color> или <noparse>Уникальный заряд</noparse>, наносят +(количество Айдишек в отряде с навыками, которые получают или расходуют счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color> или <noparse>Уникальный заряд</noparse>)% урона (учитывает всех юнитов в отряде).\n\nНавыки, расходующие счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color> или <noparse>Уникальный заряд</noparse>, получают +3 к силе столкновения и наносят +15% урона.\n- При использовании таких навыков юнит получает +4 к счётчику <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color> и 1 [ChargeForceField] (Один раз за Айдишку за ход).\n\nАйдишки Корпорации W получают следующие эффекты:\n- При нанесении урона навыком (включая навыки Э.Г.О.) накладывают 2 [TakeHpHealReduce] (не стакается).\n- Во время фазы боя, когда этот юнит получает урон ХП из источников, отличных от прямого урона навыком, получает 5 [ChargeForceField] (Один раз за ход за Айдишку).\n- Навык 2 получает +3 к силе столкновения и наносит +15% урона.\n- Начало хода: в этом ходу Навык 3 наносит +(количество Айдишек Корпорации W на поле × 6.25)% урона.\n- Начало хода: Агенты L2 Корпорации W получают 1 [PlusCoinValueUp].\n- Начало хода: получить (количество Айдишек Корпорации W на поле / 3) [ChargeLoad] (максимум 2; округляется в меньшую сторону).",
+      "desc": "После использования навыка, который получает счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color> или <noparse>Уникальный заряд</noparse>, получить [EmergencyChargeForceField], равный полученному счётчику (максимум 7 за Айдишку).\n\nНавыки, расходующие счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color> или <noparse>Уникальный заряд</noparse>, наносят +(количество Айдишек в отряде с навыками, которые получают или расходуют счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color> или <noparse>Уникальный заряд</noparse>)% урона (учитывает всех юнитов в отряде).\n\nНавыки, расходующие счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color> или <noparse>Уникальный заряд</noparse>, получают +3 к силе столкновения и наносят +15% урона.\n- При использовании таких навыков юнит получает +4 к счётчику <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color> и 1 [ChargeForceField] (Один раз за Айдишку за ход).\n\nАйдишки Корпорации W получают следующие эффекты:\n- При нанесении урона навыком (включая навыки Э.Г.О.) накладывают 2 [TakeHpHealReduce] (не стакается).\n- Во время фазы боя, когда этот юнит получает урон <color=#ADFF2F>ХП</color> из источников, отличных от прямого урона навыком, получает 5 [ChargeForceField] (Один раз за ход за Айдишку).\n- Навык 2 получает +3 к силе столкновения и наносит +15% урона.\n- Начало хода: в этом ходу Навык 3 наносит +(количество Айдишек Корпорации W на поле × 6.25)% урона.\n- Начало хода: Агенты L2 Корпорации W получают 1 [PlusCoinValueUp].\n- Начало хода: получить (количество Айдишек Корпорации W на поле / 3) [ChargeLoad] (максимум 2; округляется в меньшую сторону).",
       "simpleDesc": [
         {
           "abilityID": 9841,
@@ -30,7 +30,7 @@
         },
         {
           "abilityID": 98413,
-          "simpleDesc": "Наносит уменьшения регенерации ХП"
+          "simpleDesc": "Наносит уменьшения регенерации <color=#ADFF2F>ХП</color>"
         },
         {
           "abilityID": 98414,
@@ -87,11 +87,11 @@
     {
       "id": 9205,
       "name": "Пиво с Вайлдберис",
-      "desc": "Активируется, когда союзник с атакующими навыками, накладывающими <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> или <noparse>Уникальный кетчуп</noparse>, умирает (Один раз за волну; кроме навыков Э.Г.О.; если несколько союзников умирают одновременно, используется союзник наивысшего уровня среди них)\n- Все союзники восстанавливают (9% от умершей Айдишки) ХП и увеличивают <sprite name=\"BloodDinner\"><color=#9f6a3a><u><link=\"BloodDinner\"><noparse>Борщ</noparse></link></u></color> на (уровень умершей Айдишки + 9)\n- Все союзники получают (уровень умершей Айдишки / 9) [AttackUp] На следующий ход (макс. 6; округляется в меньшую сторону)",
+      "desc": "Активируется, когда союзник с атакующими навыками, накладывающими <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> или <noparse>Уникальный кетчуп</noparse>, умирает (Один раз за волну; кроме навыков Э.Г.О.; если несколько союзников умирают одновременно, используется союзник наивысшего уровня среди них)\n- Все союзники восстанавливают (9% от умершей Айдишки) <color=#ADFF2F>ХП</color> и увеличивают <sprite name=\"BloodDinner\"><color=#9f6a3a><u><link=\"BloodDinner\"><noparse>Борщ</noparse></link></u></color> на (уровень умершей Айдишки + 9)\n- Все союзники получают (уровень умершей Айдишки / 9) [AttackUp] На следующий ход (макс. 6; округляется в меньшую сторону)",
       "simpleDesc": [
         {
           "abilityID": 9205,
-          "simpleDesc": "Хилит ХП и increase Bloodfeast"
+          "simpleDesc": "Хилит <color=#ADFF2F>ХП</color> и increase Bloodfeast"
         },
         {
           "abilityID": 92051,
@@ -102,11 +102,11 @@
     {
       "id": 9206,
       "name": "Занюхнул крови и кончил",
-      "desc": "Союзник с наименьшим ХП перед началом боя восстанавливает 3% ХП при попадании атакующими навыками, которые накладывают <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> или <noparse>Уникальный кетчуп</noparse> (2 раза за ход).\n\nВ столкновении с использованием навыков, которые накладывают <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> или <noparse>Уникальный кетчуп</noparse>, на врагов с <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> или <noparse>Уникальный кетчуп</noparse>, сила столкновения +1.\n- Если 5 или более Айдишек имеют атакующие навыки, которые накладывают <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> или <noparse>Уникальный кетчуп</noparse>, сила столкновения +1 и наносится +10% урона вместо этого (учитываются все юниты в команде).\n- Если есть 10 или более Айдишек, соответствующих вышеуказанному описанию, сила столкновения +2 и наносится +15% урона вместо этого.",
+      "desc": "Союзник с наименьшим <color=#ADFF2F>ХП</color> перед началом боя восстанавливает 3% <color=#ADFF2F>ХП</color> при попадании атакующими навыками, которые накладывают <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> или <noparse>Уникальный кетчуп</noparse> (2 раза за ход).\n\nВ столкновении с использованием навыков, которые накладывают <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> или <noparse>Уникальный кетчуп</noparse>, на врагов с <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> или <noparse>Уникальный кетчуп</noparse>, сила столкновения +1.\n- Если 5 или более Айдишек имеют атакующие навыки, которые накладывают <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> или <noparse>Уникальный кетчуп</noparse>, сила столкновения +1 и наносится +10% урона вместо этого (учитываются все юниты в команде).\n- Если есть 10 или более Айдишек, соответствующих вышеуказанному описанию, сила столкновения +2 и наносится +15% урона вместо этого.",
       "simpleDesc": [
         {
           "abilityID": 9206,
-          "simpleDesc": "Хилит ХП"
+          "simpleDesc": "Хилит <color=#ADFF2F>ХП</color>"
         },
         {
           "abilityID": 92061,
@@ -150,7 +150,7 @@
     {
       "id": 9817,
       "name": "Чёто тихо стало",
-      "desc": "Противники в состоянии низкого боевого духа или паники теряют 1 единицу финальной силы (против целей без IQ, когда у них 25+ <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>)\n- При нанесении урона поражённым противникам навыками, которые накладывают <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессию</noparse></link></u></color>, счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> или <noparse>Уникальную депрессию</noparse>, накладывает 2 [DefenseDown] (2 раза за ход)",
+      "desc": "Противники в состоянии низкого боевого духа или паники теряют 1 единицу финальной силы (против целей без <color=#00BFFF>IQ</color>, когда у них 25+ <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>)\n- При нанесении урона поражённым противникам навыками, которые накладывают <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессию</noparse></link></u></color>, счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> или <noparse>Уникальную депрессию</noparse>, накладывает 2 [DefenseDown] (2 раза за ход)",
       "simpleDesc": [
         {
           "abilityID": 9817,
@@ -161,7 +161,7 @@
     {
       "id": 19817,
       "name": "Чёто тихо стало+",
-      "desc": "Противники в состоянии низкого боевого духа или паники теряют 2 единицы итоговой силы (против целей без IQ, когда у них 15+ <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>)\n- При нанесении урона поражённым противникам навыками, которые накладывают <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессию</noparse></link></u></color>, счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> или <noparse>Уникальную депрессию</noparse>, накладывает 3 [DefenseDown] (2 раза за ход)",
+      "desc": "Противники в состоянии низкого боевого духа или паники теряют 2 единицы итоговой силы (против целей без <color=#00BFFF>IQ</color>, когда у них 15+ <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>)\n- При нанесении урона поражённым противникам навыками, которые накладывают <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессию</noparse></link></u></color>, счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> или <noparse>Уникальную депрессию</noparse>, накладывает 3 [DefenseDown] (2 раза за ход)",
       "simpleDesc": [
         {
           "abilityID": 19817,
@@ -172,7 +172,7 @@
     {
       "id": 29817,
       "name": "Чёто тихо стало++",
-      "desc": "Противники в состоянии низкого боевого духа или паники теряют 3 единицы финальной силы (против целей без IQ, когда у них 10+ <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>)\n- При нанесении урона поражённым противникам с помощью навыков, которые накладывают <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессию</noparse></link></u></color>, счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> или <noparse>Уникальную депрессию</noparse>, накладывается 3 [DefenseDown] (3 раза за ход)",
+      "desc": "Противники в состоянии низкого боевого духа или паники теряют 3 единицы финальной силы (против целей без <color=#00BFFF>IQ</color>, когда у них 10+ <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>)\n- При нанесении урона поражённым противникам с помощью навыков, которые накладывают <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессию</noparse></link></u></color>, счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> или <noparse>Уникальную депрессию</noparse>, накладывается 3 [DefenseDown] (3 раза за ход)",
       "simpleDesc": [
         {
           "abilityID": 29817,

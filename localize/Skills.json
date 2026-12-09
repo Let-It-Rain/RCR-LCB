@@ -153,7 +153,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Если IQ цели ниже 0, наносит 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\"><noparse>Уязвимость</noparse></link></u></color> на следующий ход<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Если <color=#00BFFF>IQ</color> цели ниже 0, наносит 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\"><noparse>Уязвимость</noparse></link></u></color> на следующий ход<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -181,7 +181,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Если IQ цели ниже 0, наносит 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\"><noparse>Уязвимость</noparse></link></u></color> на следующий ход<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Если <color=#00BFFF>IQ</color> цели ниже 0, наносит 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\"><noparse>Уязвимость</noparse></link></u></color> на следующий ход<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -1284,7 +1284,7 @@
         {
           "level": "3",
           "name": "28 ударов ножом",
-          "desc": "[WhenUse] Тратит 10 единиц со своего счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color>, чтобы получить +4 к Силе монет\nЕсли на счётчике <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color> менее 10 единиц, теряет 20% ХП<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Тратит 10 единиц со своего счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color>, чтобы получить +4 к Силе монет\nЕсли на счётчике <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color> менее 10 единиц, теряет 20% <color=#ADFF2F>ХП</color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1410,7 +1410,7 @@
         {
           "level": "2",
           "name": "ПТСР",
-          "desc": "<style=\"highlight\">[WhenUse] Если менее 50% ХП, получает 2 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\"><noparse>Спешки</noparse></link></u></color> на следующий ход</style>",
+          "desc": "<style=\"highlight\">[WhenUse] Если менее 50% <color=#ADFF2F>ХП</color>, получает 2 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\"><noparse>Спешки</noparse></link></u></color> на следующий ход</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1431,7 +1431,7 @@
         {
           "level": "4",
           "name": "ПТСР",
-          "desc": "[WhenUse] Если менее 50% ХП, получает <style=\"highlight\">4</style> <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\"><noparse>Спешки</noparse></link></u></color> на следующий ход",
+          "desc": "[WhenUse] Если менее 50% <color=#ADFF2F>ХП</color>, получает <style=\"highlight\">4</style> <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\"><noparse>Спешки</noparse></link></u></color> на следующий ход",
           "coinlist": [
             {
               "coindescs": [
@@ -2962,7 +2962,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttackHead] Если у цели менее 25% ХП и она не была убита предыдущими монетами, снова подкидывает монету\n[OnSucceedAttackHead] На 50% больше урона этой монетой</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttackHead] Если у цели менее 25% <color=#ADFF2F>ХП</color> и она не была убита предыдущими монетами, снова подкидывает монету\n[OnSucceedAttackHead] На 50% больше урона этой монетой</style>"
                 },
                 {
                   "desc": "<style=\"highlight\">[ReUseOnSucceedAttackHead] На 50% больше урона этой монетой</style>"
@@ -2993,7 +2993,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Если у цели менее 25% ХП и она не была убита предыдущими монетами, снова подкидывает монету\n[OnSucceedAttackHead] На 50% больше урона этой монетой<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] Если у цели менее 25% <color=#ADFF2F>ХП</color> и она не была убита предыдущими монетами, снова подкидывает монету\n[OnSucceedAttackHead] На 50% больше урона этой монетой<style=\"highlight\"></style>"
                 },
                 {
                   "desc": "[ReUseOnSucceedAttackHead] На 50% больше урона этой монетой<style=\"highlight\"></style>"
@@ -3062,7 +3062,7 @@
         {
           "level": "4",
           "name": "Уворот",
-          "desc": "<style=\"highlight\">Сила монет +2 против целей с 5 и более <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>\n[OnSucceedEvade] Восстанавливает 3 IQ</style>",
+          "desc": "<style=\"highlight\">Сила монет +2 против целей с 5 и более <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>\n[OnSucceedEvade] Восстанавливает 3 <color=#00BFFF>IQ</color></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -3198,7 +3198,7 @@
         {
           "level": "1",
           "name": "Инвалидность 3 группы",
-          "desc": "Если менее 25% ХП, +1 к Силе навыка<style=\"highlight\"></style>",
+          "desc": "Если менее 25% <color=#ADFF2F>ХП</color>, +1 к Силе навыка<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -3208,7 +3208,7 @@
         {
           "level": "2",
           "name": "Инвалидность 3 группы",
-          "desc": "Если менее 25% ХП, <style=\"highlight\">+2</style> к Силе навыка",
+          "desc": "Если менее 25% <color=#ADFF2F>ХП</color>, <style=\"highlight\">+2</style> к Силе навыка",
           "coinlist": [
             {
               "coindescs": []
@@ -3218,7 +3218,7 @@
         {
           "level": "4",
           "name": "Инвалидность 3 группы",
-          "desc": "Если менее <style=\"highlight\">50%</style> ХП, +2 к Силе навыка\n<style=\"highlight\">[WhenUse] Повышает свой счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> на 3</style>",
+          "desc": "Если менее <style=\"highlight\">50%</style> <color=#ADFF2F>ХП</color>, +2 к Силе навыка\n<style=\"highlight\">[WhenUse] Повышает свой счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> на 3</style>",
           "coinlist": [
             {
               "coindescs": []
@@ -3233,7 +3233,7 @@
         {
           "level": "1",
           "name": "Шмяк по хребтине",
-          "desc": "Если менее 25% ХП, +1 к Силе навыка<style=\"highlight\"></style>",
+          "desc": "Если менее 25% <color=#ADFF2F>ХП</color>, +1 к Силе навыка<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -3243,7 +3243,7 @@
         {
           "level": "2",
           "name": "Шмяк по хребтине",
-          "desc": "Если менее 25% ХП, <style=\"highlight\">+2</style> к Силе навыка",
+          "desc": "Если менее 25% <color=#ADFF2F>ХП</color>, <style=\"highlight\">+2</style> к Силе навыка",
           "coinlist": [
             {
               "coindescs": []
@@ -3253,7 +3253,7 @@
         {
           "level": "4",
           "name": "Шмяк по хребтине",
-          "desc": "Если менее <style=\"highlight\">50%</style> ХП, +2 к Силе навыка\n<style=\"highlight\">[WhenUse] Получает 3 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color></style>",
+          "desc": "Если менее <style=\"highlight\">50%</style> <color=#ADFF2F>ХП</color>, +2 к Силе навыка\n<style=\"highlight\">[WhenUse] Получает 3 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -3268,19 +3268,19 @@
         {
           "level": "3",
           "name": "Ложка и Зажигалка",
-          "desc": "Если менее 25% ХП, +2 к Силе навыка<style=\"highlight\"></style>",
+          "desc": "Если менее 25% <color=#ADFF2F>ХП</color>, +2 к Силе навыка<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[BeforeAttack] Теряет 5 ХП; +50% урона для этой монеты<style=\"highlight\"></style>"
+                  "desc": "[BeforeAttack] Теряет 5 <color=#ADFF2F>ХП</color>; +50% урона для этой монеты<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[BeforeAttack] Теряет 5 ХП; +50% урона для этой монеты<style=\"highlight\"></style>"
+                  "desc": "[BeforeAttack] Теряет 5 <color=#ADFF2F>ХП</color>; +50% урона для этой монеты<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3289,19 +3289,19 @@
         {
           "level": "4",
           "name": "Ложка и Зажигалка",
-          "desc": "Сила навыка +2 <style=\"highlight\">при 10 и более на своём счётчике <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color></style>\nЕсли менее <style=\"highlight\">50%</style> ХП, <style=\"highlight\">Вес атаки +1</style>",
+          "desc": "Сила навыка +2 <style=\"highlight\">при 10 и более на своём счётчике <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color></style>\nЕсли менее <style=\"highlight\">50%</style> <color=#ADFF2F>ХП</color>, <style=\"highlight\">Вес атаки +1</style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[BeforeAttack] Теряет 5 ХП; +50% урона для этой монеты<style=\"highlight\"></style>"
+                  "desc": "[BeforeAttack] Теряет 5 <color=#ADFF2F>ХП</color>; +50% урона для этой монеты<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[BeforeAttack] Теряет 5 ХП; +50% урона для этой монеты<style=\"highlight\"></style>"
+                  "desc": "[BeforeAttack] Теряет 5 <color=#ADFF2F>ХП</color>; +50% урона для этой монеты<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3325,7 +3325,7 @@
         {
           "level": "4",
           "name": "Все может быть пиздой, если ты достаточно смелый",
-          "desc": "<style=\"highlight\">[WhenUse] Теряет 5 ХП\nПри 3 и более на своём счётчике <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color>, наносит на 50% больше урона</style>",
+          "desc": "<style=\"highlight\">[WhenUse] Теряет 5 <color=#ADFF2F>ХП</color>\nПри 3 и более на своём счётчике <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color>, наносит на 50% больше урона</style>",
           "coinlist": [
             {
               "coindescs": []
@@ -3921,7 +3921,7 @@
         {
           "level": "2",
           "name": "Ебашу крапиву палкой",
-          "desc": "<style=\"highlight\">Если менее 50% ХП, получает ещё 1 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумар</noparse></link></u></color> этим навыком</style>",
+          "desc": "<style=\"highlight\">Если менее 50% <color=#ADFF2F>ХП</color>, получает ещё 1 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумар</noparse></link></u></color> этим навыком</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -3942,7 +3942,7 @@
         {
           "level": "4",
           "name": "Ебашу крапиву палкой",
-          "desc": "Если менее 50% ХП, получает ещё <style=\"highlight\">3</style> <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> этим навыком",
+          "desc": "Если менее 50% <color=#ADFF2F>ХП</color>, получает ещё <style=\"highlight\">3</style> <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> этим навыком",
           "coinlist": [
             {
               "coindescs": [
@@ -3989,7 +3989,7 @@
         {
           "level": "2",
           "name": "Прогрессирующий фетиш от удушения",
-          "desc": "<style=\"highlight\">[WhenUse] Если менее 50% ХП, снова подкидывает обе монеты</style>",
+          "desc": "<style=\"highlight\">[WhenUse] Если менее 50% <color=#ADFF2F>ХП</color>, снова подкидывает обе монеты</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -4010,7 +4010,7 @@
         {
           "level": "4",
           "name": "Прогрессирующий фетиш от удушения",
-          "desc": "[WhenUse] Если менее 50% ХП, снова подкидывает обе монеты<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Если менее 50% <color=#ADFF2F>ХП</color>, снова подкидывает обе монеты<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -4048,7 +4048,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[CriticalOnSucceedAttack] Если менее 25% ХП, восстанавливает ХП на 100% от нанесенного урона<style=\"highlight\"></style>"
+                  "desc": "[CriticalOnSucceedAttack] Если менее 25% <color=#ADFF2F>ХП</color>, восстанавливает <color=#ADFF2F>ХП</color> на 100% от нанесенного урона<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -4069,7 +4069,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[CriticalOnSucceedAttack] Если менее 25% ХП, восстанавливает ХП на 100% от нанесенного урона<style=\"highlight\"></style>"
+                  "desc": "[CriticalOnSucceedAttack] Если менее 25% <color=#ADFF2F>ХП</color>, восстанавливает <color=#ADFF2F>ХП</color> на 100% от нанесенного урона<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -4427,7 +4427,7 @@
         {
           "level": "3",
           "name": "Дрочил на меня? Штраф - По ебалу",
-          "desc": "Если IQ ниже 0, Сила навыка +1<style=\"highlight\"></style>",
+          "desc": "Если <color=#00BFFF>IQ</color> ниже 0, Сила навыка +1<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -4450,7 +4450,7 @@
         {
           "level": "4",
           "name": "Дрочил на меня? Штраф - По ебалу",
-          "desc": "Если IQ ниже 0, Сила навыка +1<style=\"highlight\"></style>",
+          "desc": "Если <color=#00BFFF>IQ</color> ниже 0, Сила навыка +1<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -5369,7 +5369,7 @@
         {
           "level": "3",
           "name": "<color=#e8ebff>Я могу справиться с 5 парнями сразу!",
-          "desc": "[WhenUse] Даёт 1 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\"><noparse>Жировые складки</noparse></link></u></color> союзнику с наименьшими ХП на следующий ход<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Даёт 1 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\"><noparse>Жировые складки</noparse></link></u></color> союзнику с наименьшими <color=#ADFF2F>ХП</color> на следующий ход<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -5386,7 +5386,7 @@
         {
           "level": "4",
           "name": "<color=#e8ebff>Я могу справиться с 5 парнями сразу!",
-          "desc": "[WhenUse] Даёт 1 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\"><noparse>Жировые складки</noparse></link></u></color> союзнику с наименьшими ХП на следующий ход\n<style=\"highlight\">[WhenUse] Этот слот получает 10 <sprite name=\"Aggro\"><color=#9f6a3a><u><link=\"Aggro\"><noparse>Провокаций</noparse></link></u></color> на следующий ход</style>",
+          "desc": "[WhenUse] Даёт 1 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\"><noparse>Жировые складки</noparse></link></u></color> союзнику с наименьшими <color=#ADFF2F>ХП</color> на следующий ход\n<style=\"highlight\">[WhenUse] Этот слот получает 10 <sprite name=\"Aggro\"><color=#9f6a3a><u><link=\"Aggro\"><noparse>Провокаций</noparse></link></u></color> на следующий ход</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -5767,7 +5767,7 @@
         {
           "level": "3",
           "name": "Твой папаша гнида служил во Вьетнаме?",
-          "desc": "Если ХП цели выше 50%, наносит на 20% больше урона<style=\"highlight\"></style>",
+          "desc": "Если <color=#ADFF2F>ХП</color> цели выше 50%, наносит на 20% больше урона<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -5777,7 +5777,7 @@
         {
           "level": "4",
           "name": "Твой папаша гнида служил во Вьетнаме?",
-          "desc": "Если ХП цели выше 50%, наносит на 20% больше урона<style=\"highlight\"></style>",
+          "desc": "Если <color=#ADFF2F>ХП</color> цели выше 50%, наносит на 20% больше урона<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -5914,7 +5914,7 @@
         {
           "level": "3",
           "name": "<color=#e8ebff>Мажу говно по стенам",
-          "desc": "Если ХП цели ниже 25%, Итоговая сила +2<style=\"highlight\"></style>",
+          "desc": "Если <color=#ADFF2F>ХП</color> цели ниже 25%, Итоговая сила +2<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -5931,7 +5931,7 @@
         {
           "level": "4",
           "name": "<color=#e8ebff>Мажу говно по стенам",
-          "desc": "Если ХП цели ниже <style=\"highlight\">50%</style>, Итоговая сила +2",
+          "desc": "Если <color=#ADFF2F>ХП</color> цели ниже <style=\"highlight\">50%</style>, Итоговая сила +2",
           "coinlist": [
             {
               "coindescs": []
@@ -6233,7 +6233,7 @@
                   "desc": "[OnSucceedAttack] Если на цели есть <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнка</noparse></link></u></color>, +10% урона<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] Восстанавливает ХП на 30% от нанесенного урона<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] Восстанавливает <color=#ADFF2F>ХП</color> на 30% от нанесенного урона<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -6518,7 +6518,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Восстанавливает ХП на 30% от нанесенного урона<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] Восстанавливает <color=#ADFF2F>ХП</color> на 30% от нанесенного урона<style=\"highlight\"></style>"
                 }
               ]
             },
@@ -6535,7 +6535,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Восстанавливает ХП на <style=\"highlight\">50%</style> от нанесенного урона"
+                  "desc": "[OnSucceedAttackHead] Восстанавливает <color=#ADFF2F>ХП</color> на <style=\"highlight\">50%</style> от нанесенного урона"
                 }
               ]
             },
@@ -6552,7 +6552,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Восстанавливает ХП на 50% от нанесенного урона<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Восстанавливает <color=#ADFF2F>ХП</color> на 50% от нанесенного урона<style=\"highlight\"></style>"
                 }
               ]
             },
@@ -6591,7 +6591,7 @@
                   "desc": "[OnSucceedAttack] Наносит 5 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнок</noparse></link></u></color><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttackHead] Восстанавливает ХП на 50% от нанесенного урона</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttackHead] Восстанавливает <color=#ADFF2F>ХП</color> на 50% от нанесенного урона</style>"
                 }
               ]
             }
@@ -6608,7 +6608,7 @@
                   "desc": "[OnSucceedAttack] Наносит 5 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнок</noparse></link></u></color><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack]</style> Восстанавливает ХП на 50% от нанесенного урона"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack]</style> Восстанавливает <color=#ADFF2F>ХП</color> на 50% от нанесенного урона"
                 }
               ]
             }
@@ -6787,7 +6787,7 @@
         {
           "level": "4",
           "name": "<color=#e8ebff>Мажу свой гвоздь содой 5 раз в день",
-          "desc": "<style=\"highlight\">[WhenUse] Этот слот получает 4 <sprite name=\"Aggro\"><color=#9f6a3a><u><link=\"Aggro\"><noparse>Провокации</noparse></link></u></color> на следующий ход\nСила монет +2 при менее 50% ХП</style>",
+          "desc": "<style=\"highlight\">[WhenUse] Этот слот получает 4 <sprite name=\"Aggro\"><color=#9f6a3a><u><link=\"Aggro\"><noparse>Провокации</noparse></link></u></color> на следующий ход\nСила монет +2 при менее 50% <color=#ADFF2F>ХП</color></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -6899,7 +6899,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Восстанавливает ХП на 50% от нанесенного урона<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Восстанавливает <color=#ADFF2F>ХП</color> на 50% от нанесенного урона<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -6920,7 +6920,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Восстанавливает ХП на 50% от нанесенного урона\n<style=\"highlight\">- Восстанавливает ещё 3% ХП в зависимости от количества <sprite name=\"NailPersonality\"><color=#e30000><u><link=\"NailPersonality\"><noparse>Столбняка</noparse></link></u></color> на цели</style>"
+                  "desc": "[OnSucceedAttack] Восстанавливает <color=#ADFF2F>ХП</color> на 50% от нанесенного урона\n<style=\"highlight\">- Восстанавливает ещё 3% <color=#ADFF2F>ХП</color> в зависимости от количества <sprite name=\"NailPersonality\"><color=#e30000><u><link=\"NailPersonality\"><noparse>Столбняка</noparse></link></u></color> на цели</style>"
                 }
               ]
             }
@@ -6934,7 +6934,7 @@
         {
           "level": "1",
           "name": "Да поебать мне",
-          "desc": "[StartBattle] Получает 1 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\"><noparse>Жировые складки</noparse></link></u></color>\nЕсли менее 50% ХП, Итоговая сила +2<style=\"highlight\"></style>",
+          "desc": "[StartBattle] Получает 1 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\"><noparse>Жировые складки</noparse></link></u></color>\nЕсли менее 50% <color=#ADFF2F>ХП</color>, Итоговая сила +2<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -7158,7 +7158,7 @@
         {
           "level": "1",
           "name": "И смех и грех",
-          "desc": "[WinDuel] Цель теряет 3 IQ<style=\"highlight\"></style>",
+          "desc": "[WinDuel] Цель теряет 3 <color=#00BFFF>IQ</color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -7179,7 +7179,7 @@
         {
           "level": "2",
           "name": "И смех и грех",
-          "desc": "[WinDuel] Цель теряет 3 IQ<style=\"highlight\"></style>",
+          "desc": "[WinDuel] Цель теряет 3 <color=#00BFFF>IQ</color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -7292,7 +7292,7 @@
         {
           "level": "3",
           "name": "Вздрочнём!",
-          "desc": "При убийстве, восстанавливает 10 IQ всем союзникам и даёт им 1 <sprite name=\"PenetrateDamageUp\"><color=#f8c200><u><link=\"PenetrateDamageUp\"><noparse>Повышение Пронзающего урона</noparse></link></u></color> и <sprite name=\"HitDamageUp\"><color=#f8c200><u><link=\"HitDamageUp\"><noparse>Повышение Дробящего урона</noparse></link></u></color><style=\"highlight\"></style>",
+          "desc": "При убийстве, восстанавливает 10 <color=#00BFFF>IQ</color> всем союзникам и даёт им 1 <sprite name=\"PenetrateDamageUp\"><color=#f8c200><u><link=\"PenetrateDamageUp\"><noparse>Повышение Пронзающего урона</noparse></link></u></color> и <sprite name=\"HitDamageUp\"><color=#f8c200><u><link=\"HitDamageUp\"><noparse>Повышение Дробящего урона</noparse></link></u></color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -7320,7 +7320,7 @@
         {
           "level": "4",
           "name": "Вздрочнём!",
-          "desc": "При убийстве, восстанавливает 10 IQ всем союзникам и даёт им 1 <sprite name=\"PenetrateDamageUp\"><color=#f8c200><u><link=\"PenetrateDamageUp\"><noparse>Повышение Пронзающего урона</noparse></link></u></color> и <sprite name=\"HitDamageUp\"><color=#f8c200><u><link=\"HitDamageUp\"><noparse>Повышение Дробящего урона</noparse></link></u></color><style=\"highlight\"></style>",
+          "desc": "При убийстве, восстанавливает 10 <color=#00BFFF>IQ</color> всем союзникам и даёт им 1 <sprite name=\"PenetrateDamageUp\"><color=#f8c200><u><link=\"PenetrateDamageUp\"><noparse>Повышение Пронзающего урона</noparse></link></u></color> и <sprite name=\"HitDamageUp\"><color=#f8c200><u><link=\"HitDamageUp\"><noparse>Повышение Дробящего урона</noparse></link></u></color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -7353,7 +7353,7 @@
         {
           "level": "1",
           "name": "Чещу яица в кармане",
-          "desc": "[OnSucceedEvade] Цель теряет 3 IQ<style=\"highlight\"></style>",
+          "desc": "[OnSucceedEvade] Цель теряет 3 <color=#00BFFF>IQ</color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -7445,7 +7445,7 @@
         {
           "level": "1",
           "name": "По ебучке",
-          "desc": "[WinDuel] Восстанавливает 3 IQ<style=\"highlight\"></style>",
+          "desc": "[WinDuel] Восстанавливает 3 <color=#00BFFF>IQ</color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -7459,7 +7459,7 @@
         {
           "level": "2",
           "name": "По ебучке",
-          "desc": "[WinDuel] Восстанавливает <style=\"highlight\">5</style> IQ",
+          "desc": "[WinDuel] Восстанавливает <style=\"highlight\">5</style> <color=#00BFFF>IQ</color>",
           "coinlist": [
             {
               "coindescs": [
@@ -7764,7 +7764,7 @@
         {
           "level": "2",
           "name": "Разминка очка",
-          "desc": "<style=\"highlight\">[WhenUse] Восстанавливает 3 IQ</style>",
+          "desc": "<style=\"highlight\">[WhenUse] Восстанавливает 3 <color=#00BFFF>IQ</color></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -7819,7 +7819,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> на 1\n- При 30 IQ и выше повышает счётчик ещё на 1\n- При 45 IQ повышает счётчик ещё на 2<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> на 1\n- При 30 <color=#00BFFF>IQ</color> и выше повышает счётчик ещё на 1\n- При 45 <color=#00BFFF>IQ</color> повышает счётчик ещё на 2<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -7840,7 +7840,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> на 1\n- При 30 IQ и выше повышает счётчик ещё на 1\n- При 45 IQ повышает счётчик ещё на 2<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> на 1\n- При 30 <color=#00BFFF>IQ</color> и выше повышает счётчик ещё на 1\n- При 45 <color=#00BFFF>IQ</color> повышает счётчик ещё на 2<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -7866,7 +7866,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Восстанавливает 6 IQ<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] Восстанавливает 6 <color=#00BFFF>IQ</color><style=\"highlight\"></style>"
                 },
                 {
                   "desc": "[OnSucceedAttack] Если у цели 6 и более на счётчике <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color>, поднимает границу выносливости на 30% от нанесенного урона<style=\"highlight\"></style>"
@@ -7890,7 +7890,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Восстанавливает 6 IQ<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] Восстанавливает 6 <color=#00BFFF>IQ</color><style=\"highlight\"></style>"
                 },
                 {
                   "desc": "[OnSucceedAttack] Если у цели 6 и более на счётчике <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color>, поднимает границу выносливости на 30% от нанесенного урона<style=\"highlight\"></style>"
@@ -8009,7 +8009,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Если на цели есть <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> или <sprite name=\"Paralysis\"><color=#e30000><u><link=\"Paralysis\"><noparse>Паралич</noparse></link></u></color>, наносит 1 <sprite name=\"TakeHpHealReduce\"><color=#e30000><u><link=\"TakeHpHealReduce\"><noparse>Понижение восстановления ХП</noparse></link></u></color> на следующий ход<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Если на цели есть <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> или <sprite name=\"Paralysis\"><color=#e30000><u><link=\"Paralysis\"><noparse>Паралич</noparse></link></u></color>, наносит 1 <sprite name=\"TakeHpHealReduce\"><color=#e30000><u><link=\"TakeHpHealReduce\"><noparse>Понижение восстановления <color=#ADFF2F>ХП</color></noparse></link></u></color> на следующий ход<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -8037,7 +8037,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Если на цели есть <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> или <sprite name=\"Paralysis\"><color=#e30000><u><link=\"Paralysis\"><noparse>Паралич</noparse></link></u></color>, наносит <style=\"highlight\">3</style> <sprite name=\"TakeHpHealReduce\"><color=#e30000><u><link=\"TakeHpHealReduce\"><noparse>Понижения восстановления ХП</noparse></link></u></color> на следующий ход"
+                  "desc": "[OnSucceedAttack] Если на цели есть <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> или <sprite name=\"Paralysis\"><color=#e30000><u><link=\"Paralysis\"><noparse>Паралич</noparse></link></u></color>, наносит <style=\"highlight\">3</style> <sprite name=\"TakeHpHealReduce\"><color=#e30000><u><link=\"TakeHpHealReduce\"><noparse>Понижения восстановления <color=#ADFF2F>ХП</color></noparse></link></u></color> на следующий ход"
                 }
               ]
             }
@@ -8065,7 +8065,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Если на цели есть <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> или <sprite name=\"Paralysis\"><color=#e30000><u><link=\"Paralysis\"><noparse>Паралич</noparse></link></u></color>, наносит <style=\"highlight\">4</style> <sprite name=\"TakeHpHealReduce\"><color=#e30000><u><link=\"TakeHpHealReduce\"><noparse>Понижения восстановления ХП</noparse></link></u></color> на следующий ход"
+                  "desc": "[OnSucceedAttack] Если на цели есть <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> или <sprite name=\"Paralysis\"><color=#e30000><u><link=\"Paralysis\"><noparse>Паралич</noparse></link></u></color>, наносит <style=\"highlight\">4</style> <sprite name=\"TakeHpHealReduce\"><color=#e30000><u><link=\"TakeHpHealReduce\"><noparse>Понижения восстановления <color=#ADFF2F>ХП</color></noparse></link></u></color> на следующий ход"
                 }
               ]
             }
@@ -8079,7 +8079,7 @@
         {
           "level": "3",
           "name": "Я ж тебя предупреждала!",
-          "desc": "Наносит на 5% больше урона за каждые 5% потерянных ХП цели (До 20)<style=\"highlight\"></style>",
+          "desc": "Наносит на 5% больше урона за каждые 5% потерянных <color=#ADFF2F>ХП</color> цели (До 20)<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -8271,7 +8271,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Восстанавливает ХП в зависимости от количества <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на цели (До 20%)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Восстанавливает <color=#ADFF2F>ХП</color> в зависимости от количества <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на цели (До 20%)<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -8306,7 +8306,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Восстанавливает ХП в зависимости от количества <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на цели (До 20%)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Восстанавливает <color=#ADFF2F>ХП</color> в зависимости от количества <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на цели (До 20%)<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -8335,7 +8335,7 @@
         {
           "level": "1",
           "name": "Я решил дать острову 2 шанс",
-          "desc": "[WhenUse] Теряет 7 IQ<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Теряет 7 <color=#00BFFF>IQ</color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -8352,7 +8352,7 @@
         {
           "level": "2",
           "name": "Я решил дать острову 2 шанс",
-          "desc": "[WhenUse] Теряет 7 IQ<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Теряет 7 <color=#00BFFF>IQ</color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -8372,7 +8372,7 @@
         {
           "level": "4",
           "name": "Я решил дать острову 2 шанс",
-          "desc": "[WhenUse] Теряет 7 IQ<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Теряет 7 <color=#00BFFF>IQ</color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -8397,7 +8397,7 @@
         {
           "level": "1",
           "name": "Любимчик Эпштейна",
-          "desc": "[WhenUse] Теряет 10 IQ\nЕсли <sprite name=\"AssemblePersonality\"><color=#f8c200><u><link=\"AssemblePersonality\"><noparse>Фанатичен</noparse></link></u></color>, наносит на 5% больше урона<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Теряет 10 <color=#00BFFF>IQ</color>\nЕсли <sprite name=\"AssemblePersonality\"><color=#f8c200><u><link=\"AssemblePersonality\"><noparse>Фанатичен</noparse></link></u></color>, наносит на 5% больше урона<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -8428,7 +8428,7 @@
         {
           "level": "2",
           "name": "Любимчик Эпштейна",
-          "desc": "[WhenUse] Теряет 10 IQ\nЕсли <sprite name=\"AssemblePersonality\"><color=#f8c200><u><link=\"AssemblePersonality\"><noparse>Фанатичен</noparse></link></u></color>, наносит на <style=\"highlight\">10%</style> больше урона",
+          "desc": "[WhenUse] Теряет 10 <color=#00BFFF>IQ</color>\nЕсли <sprite name=\"AssemblePersonality\"><color=#f8c200><u><link=\"AssemblePersonality\"><noparse>Фанатичен</noparse></link></u></color>, наносит на <style=\"highlight\">10%</style> больше урона",
           "coinlist": [
             {
               "coindescs": []
@@ -8473,7 +8473,7 @@
         {
           "level": "3",
           "name": "Я не вернусь на этот ебучий остров!",
-          "desc": "[WhenUse] Теряет 15 IQ\n- Если <sprite name=\"AssemblePersonality\"><color=#f8c200><u><link=\"AssemblePersonality\"><noparse>Фанатичен</noparse></link></u></color>, наносит на 15% больше урона\n- Если цель — <Механическая амальгама>, наносит ещё на 10% больше урона<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Теряет 15 <color=#00BFFF>IQ</color>\n- Если <sprite name=\"AssemblePersonality\"><color=#f8c200><u><link=\"AssemblePersonality\"><noparse>Фанатичен</noparse></link></u></color>, наносит на 15% больше урона\n- Если цель — <Механическая амальгама>, наносит ещё на 10% больше урона<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -8500,7 +8500,7 @@
         {
           "level": "4",
           "name": "Я не вернусь на этот ебучий остров!",
-          "desc": "[WhenUse] Теряет 15 IQ\n- Если <sprite name=\"AssemblePersonality\"><color=#f8c200><u><link=\"AssemblePersonality\"><noparse>Фанатичен</noparse></link></u></color>, наносит на 15% больше урона\n- Если цель — <Механическая амальгама>, наносит ещё на 10% больше урона<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Теряет 15 <color=#00BFFF>IQ</color>\n- Если <sprite name=\"AssemblePersonality\"><color=#f8c200><u><link=\"AssemblePersonality\"><noparse>Фанатичен</noparse></link></u></color>, наносит на 15% больше урона\n- Если цель — <Механическая амальгама>, наносит ещё на 10% больше урона<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -8532,7 +8532,7 @@
         {
           "level": "1",
           "name": "Высокий кортизол",
-          "desc": "[StartBattle] Восстанавливает 5~10 IQ<style=\"highlight\"></style>",
+          "desc": "[StartBattle] Восстанавливает 5~10 <color=#00BFFF>IQ</color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -9488,7 +9488,7 @@
         {
           "level": "1",
           "name": "Шлеп по слякоти",
-          "desc": "[WhenUse] Итоговая сила +2 при -15 IQ и ниже<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Итоговая сила +2 при -15 <color=#00BFFF>IQ</color> и ниже<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -9519,7 +9519,7 @@
         {
           "level": "2",
           "name": "Шлеп по слякоти",
-          "desc": "[WhenUse] Итоговая сила +2 при -15 IQ и ниже<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Итоговая сила +2 при -15 <color=#00BFFF>IQ</color> и ниже<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -9553,7 +9553,7 @@
         {
           "level": "4",
           "name": "Шлеп по слякоти",
-          "desc": "[WhenUse] Итоговая сила <style=\"highlight\">+3</style> при -15 IQ и ниже\n<style=\"highlight\">[WhenUse] Итоговая сила +2 при -25 IQ и ниже</style>",
+          "desc": "[WhenUse] Итоговая сила <style=\"highlight\">+3</style> при -15 <color=#00BFFF>IQ</color> и ниже\n<style=\"highlight\">[WhenUse] Итоговая сила +2 при -25 <color=#00BFFF>IQ</color> и ниже</style>",
           "coinlist": [
             {
               "coindescs": []
@@ -9843,7 +9843,7 @@
         {
           "level": "1",
           "name": "ахахах синкинг делюдж",
-          "desc": "[DefeatDuel] Теряет 20 IQ\n[WhenUse] Повышает свой счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> на 6<style=\"highlight\"></style>",
+          "desc": "[DefeatDuel] Теряет 20 <color=#00BFFF>IQ</color>\n[WhenUse] Повышает свой счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> на 6<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -9874,7 +9874,7 @@
         {
           "level": "4",
           "name": "ахахах синкинг делюдж",
-          "desc": "[DefeatDuel] Теряет 20 IQ\n[WhenUse] Повышает свой счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> на 6<style=\"highlight\"></style>",
+          "desc": "[DefeatDuel] Теряет 20 <color=#00BFFF>IQ</color>\n[WhenUse] Повышает свой счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> на 6<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -10144,14 +10144,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>\nЕсли на цели 10+ <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнок</noparse></link></u></color>, восстанавливает ХП на 20% от нанесенного урона<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>\nЕсли на цели 10+ <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнок</noparse></link></u></color>, восстанавливает <color=#ADFF2F>ХП</color> на 20% от нанесенного урона<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>\nЕсли на цели 10+ <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнок</noparse></link></u></color>, восстанавливает ХП на 20% от нанесенного урона<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>\nЕсли на цели 10+ <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнок</noparse></link></u></color>, восстанавливает <color=#ADFF2F>ХП</color> на 20% от нанесенного урона<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -10165,14 +10165,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>\nЕсли на цели 10+ <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнок</noparse></link></u></color>, восстанавливает ХП на <style=\"highlight\">50%</style> от нанесенного урона"
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>\nЕсли на цели 10+ <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнок</noparse></link></u></color>, восстанавливает <color=#ADFF2F>ХП</color> на <style=\"highlight\">50%</style> от нанесенного урона"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>\nЕсли на цели 10+ <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнок</noparse></link></u></color>, восстанавливает ХП на <style=\"highlight\">50%</style> от нанесенного урона"
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>\nЕсли на цели 10+ <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнок</noparse></link></u></color>, восстанавливает <color=#ADFF2F>ХП</color> на <style=\"highlight\">50%</style> от нанесенного урона"
                 }
               ]
             }
@@ -10186,14 +10186,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>\nЕсли на цели 10+ <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнок</noparse></link></u></color>, восстанавливает ХП на 50% от нанесенного урона<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>\nЕсли на цели 10+ <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнок</noparse></link></u></color>, восстанавливает <color=#ADFF2F>ХП</color> на 50% от нанесенного урона<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>\nЕсли на цели 10+ <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнок</noparse></link></u></color>, восстанавливает ХП на 50% от нанесенного урона<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>\nЕсли на цели 10+ <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнок</noparse></link></u></color>, восстанавливает <color=#ADFF2F>ХП</color> на 50% от нанесенного урона<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -10207,7 +10207,7 @@
         {
           "level": "3",
           "name": "уффф торкнуло бля",
-          "desc": "Сила монет +1 при 80% ХП и более<style=\"highlight\"></style>",
+          "desc": "Сила монет +1 при 80% <color=#ADFF2F>ХП</color> и более<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -10228,7 +10228,7 @@
         {
           "level": "4",
           "name": "уффф торкнуло бля",
-          "desc": "Сила монет <style=\"highlight\">+2</style> при 80% ХП и более",
+          "desc": "Сила монет <style=\"highlight\">+2</style> при 80% <color=#ADFF2F>ХП</color> и более",
           "coinlist": [
             {
               "coindescs": [
@@ -11052,7 +11052,7 @@
         {
           "level": "1",
           "name": "<color=#e8ebff>О-о-о Моя оборона",
-          "desc": "[WhenUse] Повышает свой счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> на 2 при 15 и более ХП щита<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Повышает свой счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> на 2 при 15 и более <color=#ADFF2F>ХП</color> щита<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -11062,7 +11062,7 @@
         {
           "level": "2",
           "name": "<color=#e8ebff>О-о-о Моя оборона",
-          "desc": "[WhenUse] Повышает свой счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> на 2 при 15 и более ХП щита<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Повышает свой счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> на 2 при 15 и более <color=#ADFF2F>ХП</color> щита<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -11079,7 +11079,7 @@
         {
           "level": "4",
           "name": "<color=#e8ebff>О-о-о Моя оборона",
-          "desc": "[WhenUse] Повышает свой счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> на 2 при 15 и более ХП щита\n<style=\"highlight\">[WhenUse] Этот слот получает 4 <sprite name=\"Aggro\"><color=#9f6a3a><u><link=\"Aggro\"><noparse>Провокации</noparse></link></u></color> на следующий ход\n[WhenUse] Повышает свой счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> на 2</style>",
+          "desc": "[WhenUse] Повышает свой счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> на 2 при 15 и более <color=#ADFF2F>ХП</color> щита\n<style=\"highlight\">[WhenUse] Этот слот получает 4 <sprite name=\"Aggro\"><color=#9f6a3a><u><link=\"Aggro\"><noparse>Провокации</noparse></link></u></color> на следующий ход\n[WhenUse] Повышает свой счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> на 2</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -11101,7 +11101,7 @@
         {
           "level": "1",
           "name": "Русское поле эксперементов",
-          "desc": "Сила монет +1 при 15 и более ХП щита<style=\"highlight\"></style>",
+          "desc": "Сила монет +1 при 15 и более <color=#ADFF2F>ХП</color> щита<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -11121,7 +11121,7 @@
         {
           "level": "4",
           "name": "Русское поле эксперементов",
-          "desc": "Сила монет <style=\"highlight\">+2</style> при 15 и более ХП щита",
+          "desc": "Сила монет <style=\"highlight\">+2</style> при 15 и более <color=#ADFF2F>ХП</color> щита",
           "coinlist": [
             {
               "coindescs": []
@@ -11320,7 +11320,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[EnemyKill] Восстанавливает 15 IQ</style>"
+                  "desc": "<style=\"highlight\">[EnemyKill] Восстанавливает 15 <color=#00BFFF>IQ</color></style>"
                 }
               ]
             }
@@ -11334,7 +11334,7 @@
         {
           "level": "1",
           "name": "Смотри че могу, показываю один раз",
-          "desc": "[OnSucceedEvade] Атакующий теряет 3 IQ<style=\"highlight\"></style>",
+          "desc": "[OnSucceedEvade] Атакующий теряет 3 <color=#00BFFF>IQ</color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
@@ -11344,7 +11344,7 @@
         {
           "level": "4",
           "name": "Смотри че могу, показываю один раз",
-          "desc": "[OnSucceedEvade] Атакующий теряет 3 IQ<style=\"highlight\"></style>",
+          "desc": "[OnSucceedEvade] Атакующий теряет 3 <color=#00BFFF>IQ</color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": []
