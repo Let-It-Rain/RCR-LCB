@@ -667,6 +667,24 @@
       "name": "4th Match Flame",
       "desc": "(3) При 4th Match Flame Э.Г.О Skill Attack End, наносит +1 счётчик [BurningMatch] на все цели по которым попало и randomly наносит 25 силы [BurningMatch] between Целится на hit (Один раз за ход per Э.Г.О)",
       "summary": "(3) При 4th Match Flame Э.Г.О Skill Attack End, наносит [BurningMatch] on Целится на hit"
+    },
+    {
+      "id": 2081111,
+      "name": "Crying Tears [泣淚]",
+      "desc": "[AlwaysUseEGOPassive2081131]\nOn Base Skill Use, получает 2 силы [Breath:*Кумара*] и +2 счётчика [Breath:*Кумара*]\nКогда this unit Substitutes in или Returns, хилит 15 <color=#00BFFF>IQ</color> и получает 4 силы [Breath:*Кумара*] и +2 счётчика [Breath:*Кумара*]\nКогда this unit enters the Encounter for the first time, 3 allied <H Corp.> Айдишки that have the lowest <color=#00BFFF>IQ</color> хилит 15 <color=#00BFFF>IQ</color>\n\n[WhenUseEGOPassive]\nЕсли this unit is a [PersonalityBreath], получает +1 счётчик [Breath:*Кумара*] в начале хода\nКогда other allies Substitute in или Return, накладывает 4 силы [Breath:*Кумара*] и +2 счётчика [Breath:*Кумара*]\n- Если the said allies are <H Corp.> units, накладывает 2 [ParryingResultUp]\n\nOn Base Skill Hit against Целится на that have [Burst:*Зелёнки*], получает +1 счётчик [Breath:*Кумара*] (Один раз за скилл)",
+      "summary": "Получает [Breath:*Кумара*]"
+    },
+    {
+      "id": 50009,
+      "name": "Tides Born of Dragon's Tears [龍淚成濤]",
+      "desc": "Активирует следующие эффекты based on the number of units who have \"<noparse>Tears</noparse> of the Tarnished Blood\" Э.Г.О equipped (includes Айдишки not на поле)\n\n(2) The following applies only to Айдишки who have either <Those Who Govern> или <Those Who Attend> Trait Keywords:\n- Базовые скиллы получают Сила клеша +1\n- Когда the relevant Identity's <color=#ADFF2F>ХП</color> drops to или below its Stagger Threshold, вместо этого of becoming Staggered, it gains 1 [YesdragonEnhance] и removes the Stagger Threshold above its current <color=#ADFF2F>ХП</color> (Один раз за бой; исключая скриптовые стаггеры)",
+      "summary": ""
+    },
+    {
+      "id": 50010,
+      "name": "Tides Born of Dragon's Tears [龍淚成濤]",
+      "desc": "(3) <Those Who Govern> и <Those Who Attend> Айдишки' Базовые скиллы получают Финальная сила +1\n\nSynergy (2)'s Per-Encounter Stagger recovery Cap +1\n\nThe following applies to и counts only Айдишки who have <Those Who Govern> или <Those Who Attend> Trait Keywords:\nза каждые 3 total sum of (Staggers prevented via Synergy (2) + Staggers suffered), получает 1 [YesdragonEnhance] (исключая скриптовые стаггеры; including Backup Айдишки)\n\nЕсли this Identity есть the <East> Trait Keyword, Before Attack of the \"<noparse>Tears</noparse> of the Tarnished Blood\" Э.Г.О Skill this unit uses, получает 1 [YesdragonEnhanceHead]",
+      "summary": ""
     }
   ]
 }

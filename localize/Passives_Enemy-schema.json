@@ -10,7 +10,8 @@
       "name": "Battōjutsu [Kurokumo]",
       "desc": "Начало хода 3: Этот юнит экипирует \"Battō Shisei\" в свои слоты и использует его много раз в этом ходу\n- Начало указанного хода: Получает (25 + (недостающего у себя процента <color=#ADFF2F>ХП</color>) / 2)[SharpSensibility] (округляется вниз)\n- Во время указанного хода, <color=#ff6000><mark=#ff000040><b><u>при получении удара один раз за Э.Г.О грешника с 1-м Весом атаки, отменяет \"Ready to Draw\"</u></b></mark></color> и Активирует следующие эффекты (каждый скилл считается только как один удар):\n  · Изменяет [SharpSensibility] на 0\n  · Получает +1 всех Э.Г.О ресурсов\n  · Получает 5 [Vulnerable] на следующий ход; Сила клеша -5 для \"Kumogiri\" и \"Rend Space\"\n- Повторяет эффекты свыше каждые 2 хода. <color=#ff6000><mark=#ff000040><b><u>Каждый раз, когда этот юнит получает этот паттерн поведения, +1 к количеству ударов, необходимых для отмены \"Ready to Draw\" (макс. +3)</u></b></mark></color>\n\nНачало хода: Если у этого юнита было экипировано \"Battō Shisei\" в конце прошлого хода, использует \"Kumogiri\"\n\nКогда <color=#ADFF2F>ХП</color> этого юнита падает до 50% или ниже впервые в этой битве, моментально заканчивает ход; затем, если присутствует менее 5 союзников из \"Kurokumo Clan\" (кроме этого юнита и джуна), Призывает до 5 союзников, выбирая из Adept Kurokumo Henchwoman и Tired Kurokumo Henchwoman.\n(вышеуказанные юниты спавнятся с30 <color=#00BFFF>IQ</color>)\n\nПри получении другого паттерна поведения, получает следующие эффекты:\n- Наносит +(недостающего у себя процента <color=#ADFF2F>ХП</color>)% урона (макс. 100%)\n- Заменяет \"Kumogiri\" на \"Rend Space\"",
       "flavor": "The Kurokumo Clan owes its signature sword-drawing technique to its very first Patriarch. Keep a wary eye on the bank of black clouds все you like, but you will never predict where the flash of the lightning-fast sword will strike, или когда.",
-      "id": "600202"
+      "id": "600202",
+      "summary": "каждые 2 хода, использует \"Battō Shisei\" followed на \"Kumogiri\"\n\"Battō Shisei\" Skill is canceled при получении удара на Э.Г.О скиллов\nПри 50%- <color=#ADFF2F>ХП</color>, призывает allies и наносит больше урона"
     },
     {
       "name": "Patriarch of the Third Family, a Kurokumo Clan Subsidiary",
@@ -65,19 +66,22 @@
     {
       "name": "Birdbrain",
       "desc": "Получает 1 силу [ChargeRouge] за каждые 20 потраченного счётчика [ChargeRouge]\n\nПри 3+/5+ силы [ChargeRouge], Сила монет скиллов +1/+2",
-      "id": "600101"
+      "id": "600101",
+      "summary": "Получает Coin Power based on Pulsation силу"
     },
     {
       "name": "Тот, кто ларпит",
-      "desc": "Во время некоторых ходов во время 2-й фазы, спавнит 6 сосков Тето и хилит 15 <color=#00BFFF>IQ</color>\n- Эти соски получают [RougeManagerTentacle]\n- Этот юнит не может застаггерится пока не мертвы все соски\n- При убийстве соска, ты получаешь 2 наим. имеющихся Э.Г.О ресурса; юнит убивший сосок хиллит 10 <color=#00BFFF>IQ</color>\n\n<color=#ff6000><mark=#ff000040><b><u>Пока хотя бы один сосок жив,</u></b></mark></color> в конце хода в котором он заспавнился, использует \"Directing\" на следующий ход\n- Все оставшиеся соски умирают в конце хода после использования скилла \"Directing\"\n\n<color=#ff6000><mark=#ff000040><b><u>Если все соски уничтожены или скилл \"Directing\" проиграл клеш</u></b></mark></color>, слоты скиллов этого юнита понижаются на следующий ход\n- Если все соски уничтожены, получает 3 [Vulnerable] и 2 [Binding] на следующий ход",
+      "desc": "Во время некоторых ходов во время 2-й фазы, спавнит 6 сосков Тето и хилит 15 <color=#00BFFF>IQ</color>\n- Эти соски получают [RougeManagerTentacle]\n- Этот юнит не может застаггерится пока не мертвы все соски\n- При убийстве соска, ты получаешь 2 наим. имеющихся Э.Г.О ресурса; юнит убивший сосок хилит 10 <color=#00BFFF>IQ</color>\n\n<color=#ff6000><mark=#ff000040><b><u>Пока хотя бы один сосок жив,</u></b></mark></color> в конце хода в котором он заспавнился, использует \"Directing\" на следующий ход\n- Все оставшиеся соски умирают в конце хода после использования скилла \"Directing\"\n\n<color=#ff6000><mark=#ff000040><b><u>Если все соски уничтожены или скилл \"Directing\" проиграл клеш</u></b></mark></color>, слоты скиллов этого юнита понижаются на следующий ход\n- Если все соски уничтожены, получает 3 [Vulnerable] и 2 [Binding] на следующий ход",
       "flavor": "",
-      "id": "600102"
+      "id": "600102",
+      "summary": "Use \"Directing\" на следующий ход если any Sleeve[TabExplain] Hem Part remains\nSlots are reduced на следующий ход если все Sleeve[TabExplain] Hem Parts are destroyed"
     },
     {
       "name": "Сезонная смена трусов",
       "desc": "Начало хода: Во время фазы 1, <color=#ff6000><mark=#ff000040><b><u>если все ошмётки Тето было убиты</u></b></mark></color>, слоты скиллов этого юнита уменьшаются на этот ход, затем призывает ещё 3 ошмётка в конце хода (ошмётки имеют 30 <color=#00BFFF>IQ</color>)\n\nЕсли <color=#ADFF2F>ХП</color> этого юнита падает ниже 70%, моментально заканчивает ход и входит в фазу 2\n- Все ошмётки покидают поле боя\n\nЕсли <color=#ADFF2F>ХП</color> этого юнита падает ниже 35%, моментально заканчивает ход и спавнит 6 сосков на следующий ход\n- Этот эффект не активируется во время того же хода, когда соски уже были заспавнены",
       "flavor": "This season есть taken its final bow. Our new season begins now with Rough-out fashion theme.",
-      "id": "600103"
+      "id": "600103",
+      "summary": "Slots are reduced если все Le Rouge Senior Staff are defeated\nEnter Phase 2 когда <color=#ADFF2F>ХП</color> drops below 70%"
     },
     {
       "name": "Москва-сити",

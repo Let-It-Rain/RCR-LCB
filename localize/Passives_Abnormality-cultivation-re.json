@@ -1,0 +1,59 @@
+{
+  "dataList": [
+    {
+      "id": 163801,
+      "name": "Former Heishou - Wu Adept",
+      "desc": "Начало битвы: сбрасывает this unit's <color=#00BFFF>IQ</color> to -15 и получает 3 [LegStrengthHorse] и 1 [CrazyWeiBokGak]\nПолучает -50% урона от [Combustion:*Изжоги*], [Laceration:*Кетчупа*], [Vibration:*Тряски*], [Burst:*Зелёнки*], и [Sinking:*Депрессии*] (округляется вниз)\n\nЕсли this unit hits with a Cracked [SuperCoin], it не активируется the target's [Burst:*Зелёнки*] effect (не Тратит счётчик either)\n\nНаносит +50% урона against Staggered enemies"
+    },
+    {
+      "id": 163802,
+      "name": "I will trample... и crush you to mulch",
+      "desc": "Если у этого юнита есть [LegStrengthHorse], наносит 1 [ConcussionWei] against the main target когда this unit triggers [VibrationExplosion] against the main target"
+    },
+    {
+      "id": 163803,
+      "name": "Soul Lost in Daylight (魂飛中天)",
+      "desc": "Если у этого юнита есть [LegStrengthHorse], <color=#ff6000><mark color=#ff000040><b><u>получает 1 [ReboundWei] при ударе with a Skill that triggers [VibrationExplosion] против целей сout [Vibration:*Тряски*]</color></mark></b></u> (не получает any [ReboundWei] если its стаков is already maxed)\n\nКонец хода: Если у этого юнита [ReboundWei] стаков is maxed, тратит все of it; затем, теряет 1 [LegStrengthHorse]"
+    },
+    {
+      "id": 163804,
+      "name": "I'll scrape every filthy scale off your skin...",
+      "desc": "Начало хода: получает 1 [AttackUp] за каждые 2 Speed this unit есть (макс. 2)\nПри 5+ Speed, получает 1 [SlashDamageUp] и 1 [HitDamageUp] as well"
+    },
+    {
+      "id": 163805,
+      "name": "Intrepid trespasser...!",
+      "desc": "При клеше Теряет: если the target's Coin was a Plus Coin, target heals 5 <color=#00BFFF>IQ</color>; если the target's Coin was a Minus Coin, Цель теряет 5 <color=#00BFFF>IQ</color> (не активируется если the target's <color=#00BFFF>IQ</color> is при -40 или меньше). затем, give 2 Э.Г.О resources to the Affinity of the Skill the target used (3 раза за ход)\n- Если the Skill's Affinity was Wrath или Gluttony, give 2 Э.Г.О resources of the least-owned Affinities as well"
+    },
+    {
+      "id": 163806,
+      "name": "Clouded Mind",
+      "desc": "Хилит 5 <color=#00BFFF>IQ</color> upon gaining [ReboundWei]\n\nТеряет 15 <color=#00BFFF>IQ</color> upon losing [LegStrengthHorse]\n\n<color=#ff6000><mark color=#ff000040><b><u>Конец хода: При 45 <color=#00BFFF>IQ</color>, <color=#00BFFF>IQ</color> drops to 0</color></mark></b></u>\n\nНачало хода: При 50% или меньше <color=#ADFF2F>ХП</color>, Сила клеша +1\n- При 0+ <color=#00BFFF>IQ</color>, Сила клеша +2 вместо этого"
+    },
+    {
+      "id": 163901,
+      "name": "Damage Taken",
+      "desc": "Когда taking урона during the combat phase: +20% урона for the turn\nDuring the combat phase: При клеше теряет и получает +15% урона от the Skill"
+    },
+    {
+      "id": 163902,
+      "name": "Plastered Training",
+      "desc": "Наносит +2% урона за каждые 1% missing <color=#ADFF2F>ХП</color> на себе (макс. 100%)"
+    },
+    {
+      "id": 163903,
+      "name": "I've got nothing to fear with a bottle of wine на my side",
+      "desc": "Начало хода: при макс. [SipOfAlcoholJin] стаков, Тратит 2 of its стаков и получает [DrunkAwakening]"
+    },
+    {
+      "id": 163904,
+      "name": "Night Drifter of the Drunken Palm",
+      "desc": "Начало битвы: Сбрасывает this unit's <color=#00BFFF>IQ</color> to 15\nПолучает -50% урона от [Combustion:*Изжоги*], [Laceration:*Кетчупа*], [Vibration:*Тряски*], [Burst:*Зелёнки*], и [Sinking:*Депрессии*] (округляется вниз)\n\nПолучает -30% урона от грешников\n\nЕсли this unit gained 2 или more [SipOfAlcoholJin] last turn, хилит 5 <color=#00BFFF>IQ</color> за каждые 10% missing <color=#ADFF2F>ХП</color> в начале хода (макс. 40)\n\nКогда entering a new phase, Если этот юнит попал в стаггер, выходит из стаггера"
+    },
+    {
+      "id": 163905,
+      "name": "River of Blooddrops (血滴成河)",
+      "desc": "Activates если при least 1 enemy есть 10+ [Laceration:*Кетчупа*] в конце хода\nAgainst enemies with [Laceration:*Кетчупа*], наносит 1 [DrunkBlood] за каждые 5 [Laceration:*Кетчупа*] they have (3 раза за грешника)"
+    }
+  ]
+}

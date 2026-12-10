@@ -28,6 +28,219 @@
       "id": 156404,
       "name": "The Battle Continues",
       "desc": "Начинает битву с 45 <color=#00BFFF>IQ</color>"
+    },
+    {
+      "id": 160301,
+      "name": "Observation",
+      "desc": "При первом выходе на поле боя, накладывает 1 [ObservedPerson] на всех врагов; затем, получает силы [Breath:*Кумара*] и счётчик равное number of units with [ObservedPerson]\n\nНачало хода: Накладывает 1 [ObservedPerson] против целей сout [ObservedPerson]\n\nза каждые 10 [ObservedPerson] на цели, наносит на +1 больше силы и счётчика [Vibration:*Тряски*] при помощи скилла этого юнитаs (макс. 3)"
+    },
+    {
+      "id": 160302,
+      "name": "Adaptation",
+      "desc": "Получает 1 силы [Breath:*Кумара*] every time this unit inflicts урона with Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает 1 дополнительный силы [Breath:*Кумара*] with every hit\n\nполучает +1 счётчик [Breath:*Кумара*] каждый раз, когда этот юнит получает урон от a Sinner's Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает +1 дополнительный счётчика [Breath:*Кумара*] with every hit taken\n\n<color=#ff9000><mark=#ff000040><b><u>Начало хода: Наносит 3 [ResultReduction] и 5 [ObservedPerson] to the Sinner who dealt больше всего урона этому юниту в прошлом ходу\n- Если the target есть 30 [ObservedPerson], наносит 5 [ResultReduction] вместо этого</u></b></mark></color>"
+    },
+    {
+      "id": 160303,
+      "name": "Defense Mechanism",
+      "desc": "Начало хода: <color=#ff9000><mark=#ff000040><b><u>получает щит равный 30% от missing <color=#ADFF2F>ХП</color> (Shield <color=#ADFF2F>ХП</color> cannot exceed 25% от the макс. <color=#ADFF2F>ХП</color>)</u></b></mark></color>\n- Если у этого юнита есть [Combustion:*Изжоги*], теряет (счётчика [Combustion:*Изжоги*] x 1.5)% Shield <color=#ADFF2F>ХП</color>\n- Shield takes +100% урона от эффектов [Burst:*Зелёнки*]\n\nКонец хода: Если the щит, полученный из-за этого эффекта is destroyed, до конца битвы, получает 1 [DefenseDown] в начале хода за каждые instance the Shield есть been destroyed (макс. 5)"
+    },
+    {
+      "id": 160304,
+      "name": "Confirmation Bias",
+      "desc": "Конец хода: <color=#ff9000><mark=#ff000040><b><u>Siphon 10 <color=#00BFFF>IQ</color> from грешников</u></b></mark></color> (макс. 3 грешников in descending order of <color=#00BFFF>IQ</color>; не накладывает cumulatively on the same target)\n(не активируется если Hohenheim is Panicked)\n\n<color=#ff9000><mark=#ff000040><b><u>This unit's <color=#00BFFF>IQ</color> не drop below 15</u></b></mark></color>"
+    },
+    {
+      "id": 160305,
+      "name": "Establish Hypothesis",
+      "desc": "On Turn 3: Gains a new pattern и prepares to use a powerful Skill.\nAfter Turn 3 is over: The above effect activates когда this unit есть 30+ счётчика [Breath:*Кумара*] в конце хода\n\nЕсли this unit did not получает any <color=#ADFF2F>ХП</color> урона during the preparation period before using the powerful Skill, greatly enhance the Skill (не count damages taken на Shield <color=#ADFF2F>ХП</color>)"
+    },
+    {
+      "id": 160306,
+      "name": "Maladaptation",
+      "desc": "Когда weakened due to a Choice Event, this Passive replaces 「Adaptation」\n\nПолучает 1 силы [Breath:*Кумара*] every time this unit inflicts урона with Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает 1 дополнительный силы [Breath:*Кумара*] with every hit; however, reduce the target's [ObservedPerson] на 3\n\nполучает +1 счётчик [Breath:*Кумара*] каждый раз, когда этот юнит получает урон от a Sinner's Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает +1 дополнительный счётчика [Breath:*Кумара*] with every hit taken; however, reduce the target's [ObservedPerson] на 3\n\nCritical урона не increase или decrease"
+    },
+    {
+      "id": 160307,
+      "name": "Inadequate Defense Mechanism",
+      "desc": "Когда weakened due to a Choice Event, this Passive replaces 「Defense Mechanism」\n\nНачало хода: получает щит равный 15% от missing <color=#ADFF2F>ХП</color> (Shield <color=#ADFF2F>ХП</color> cannot exceed 5% от the макс. <color=#ADFF2F>ХП</color>)\n- Если у этого юнита есть [Combustion:*Изжоги*], теряет (счётчика [Combustion:*Изжоги*] x 2)% Shield <color=#ADFF2F>ХП</color>\n- Shield takes +150% урона от эффектов [Burst:*Зелёнки*]\n\nКонец хода: Если the щит, полученный из-за этого эффекта is destroyed, до конца битвы, получает 2 [DefenseDown] в начале хода за каждые instance the Shield есть been destroyed (макс. 10)"
+    },
+    {
+      "id": 160308,
+      "name": "Self-doubt",
+      "desc": "Когда weakened due to a Choice Event, this Passive replaces 「Confirmation Bias」\n\nНачало хода: <color=#ff9000><mark=#ff000040><b><u>Получает 3 [Vulnerable]</u></b></mark></color> и теряет 15 <color=#00BFFF>IQ</color>\nКонец хода: Siphon 5 <color=#00BFFF>IQ</color> from Целится на with higher <color=#00BFFF>IQ</color> than this unit (макс. 3 targets; in descending order of <color=#00BFFF>IQ</color>; cannot stack on the same target)\n(не активируется если Hohenheim is Panicked)"
+    },
+    {
+      "id": 160309,
+      "name": "Adaptation",
+      "desc": "Получает 1 силы [Breath:*Кумара*] every time this unit inflicts урона with Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает 1 дополнительный силы [Breath:*Кумара*] with every hit\n\nполучает +1 счётчик [Breath:*Кумара*] каждый раз, когда этот юнит получает урон от a Sinner's Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает +1 дополнительный счётчика [Breath:*Кумара*] with every hit taken\n\n<color=#ff9000><mark=#ff000040><b><u>Начало хода: Наносит 3 [ResultReduction] и 5 [ObservedPerson] to the Sinner who dealt больше всего урона этому юниту в прошлом ходу\n- Если the target есть 30 [ObservedPerson], наносит 5 [ResultReduction] вместо этого</u></b></mark></color>"
+    },
+    {
+      "id": 160310,
+      "name": "Defense Mechanism",
+      "desc": "Начало хода: <color=#ff9000><mark=#ff000040><b><u>получает щит равный 30% от missing <color=#ADFF2F>ХП</color> (Shield <color=#ADFF2F>ХП</color> cannot exceed 25% от the макс. <color=#ADFF2F>ХП</color>)</u></b></mark></color>\n- Если у этого юнита есть [Combustion:*Изжоги*], теряет (счётчика [Combustion:*Изжоги*] x 1.5)% Shield <color=#ADFF2F>ХП</color>\n- Shield takes +100% урона от эффектов [Burst:*Зелёнки*]\n\nКонец хода: Если the щит, полученный из-за этого эффекта is destroyed, до конца битвы, получает 1 [DefenseDown] в начале хода за каждые instance the Shield есть been destroyed (макс. 5)"
+    },
+    {
+      "id": 160311,
+      "name": "Maladaptation",
+      "desc": "Когда weakened due to a Choice Event, this Passive replaces 「Adaptation」\n\nПолучает 1 силы [Breath:*Кумара*] every time this unit inflicts урона with Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает 1 дополнительный силы [Breath:*Кумара*] with every hit; however, reduce the target's [ObservedPerson] на 3\n\nполучает +1 счётчик [Breath:*Кумара*] каждый раз, когда этот юнит получает урон от a Sinner's Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает +1 дополнительный счётчика [Breath:*Кумара*] with every hit taken; however, reduce the target's [ObservedPerson] на 3\n\nCritical урона не increase или decrease"
+    },
+    {
+      "id": 160312,
+      "name": "Fixed Panic",
+      "desc": "Накладывает эффект [PanicChangeLock]\nКонец хода: Если этот юнит находится в панике, raise <color=#00BFFF>IQ</color> to 45"
+    },
+    {
+      "id": 160601,
+      "name": "Let's Play Tag! Here I Go!",
+      "desc": "Начало хода: Если there are no [TagGameBuff]s на поле, 1/2/3 Peccatulum Invidiae получает 3 [TagGameBuff] based on the following priority (the number of units receiving этот эффект increases every time этот эффект activates; application of the effect is randomized within priority):\n  • 1st Priority: Meursault, Don Quixote, Sinclair\n  • 2nd Priority: Heathcliff, Ishmael\n  • 3rd Priority: Outis\n\n<color=#ff9000><mark=#ff000040><b><u>Если эффект [TagGameBuff] исчезает Пока Peccatulum Invidiae that had эффект [TagGameBuff] is alive,</u></b></mark></color> Активирует следующие эффекты:\n- Все грешники получает fixed урон равный 40% <color=#ADFF2F>ХП</color> each (can be killed или Staggered на этот эффект)\n- Reduce <color=#00BFFF>IQ</color> to -45 for a random Sinner who can enter <noparse>Э.Г.О Corrosion</noparse> или паника\n\nЕсли the Peccatulum Invidiae, у которого есть эффект [TagGameBuff] умирает на a Sinner, the said Sinner gains 1 [ResultEnhancement] до конца битвы (Один раз за скилл; этот эффект can be gained cumulatively)"
+    },
+    {
+      "id": 160602,
+      "name": "Will You Play? Will You Play? Will You Play?",
+      "desc": "Конец хода: Если this unit is the only surviving ally, или если the Core is при 50%- <color=#ADFF2F>ХП</color>, использует \"Let's Play Together Forever~!\" на следующий ход (Один раз за бой)"
+    },
+    {
+      "id": 160603,
+      "name": "No More Playtime",
+      "desc": "Начало хода: The \"Stuffed Toy\" Part <color=#ff9000><mark=#ff000040><b><u>gains [Protection] равное number of Peccatulum Invidiae исключая этого юнита</u></b></mark></color>\n\nКогда the \"Stuffed Toy\" Part is destroyed, Will You Play? и remaining Peccatulum Invidiae are killed"
+    },
+    {
+      "id": 160604,
+      "name": "Attachment Plushie",
+      "desc": "<color=#ff9000><mark=#ff000040><b><u><color=#ADFF2F>ХП</color> урона taken на the Core is fixed при 0</u></b></mark></color>"
+    },
+    {
+      "id": 160701,
+      "name": "Suppressed Might",
+      "desc": "Upon entering the Encounter, получает [MiddleFingerLeashBuff]"
+    },
+    {
+      "id": 162101,
+      "name": "Life Hanging on a Wedge [一櫼之命]",
+      "desc": "Начало битвы: Получает 3 [YesdragonSelfRefraction]\nКонец хода: Получает 1 [YesdragonSelfRefraction] на следующий ход\nполучает на +1 больше [YesdragonSelfRefraction] from этот эффект every time the \"Thundering Wrath\" Passive triggers"
+    },
+    {
+      "id": 162102,
+      "name": "Thundering Wrath [震怒]",
+      "desc": "The Inverted Scale Part takes урона only от скиллов that it является главной целью of; не получает урона от any other sources\nКогда the Inverted Scale Part is hit, Убирает the Inverted Scale Part from the Skill Slots на следующий ход; получает 1 [AttackUp] и 1 [DefenseDown] за каждые [YesdragonSelfRefraction] стаков consumed на the \"Wrath of the Inverted Scale\" Skill"
+    },
+    {
+      "id": 162104,
+      "name": "Dragon's Scale",
+      "desc": "Unaffected на [Agility] и [Binding]\nПолучает -50% <color=#ADFF2F>ХП</color> урона от [Combustion:*Изжоги*], [Laceration:*Кетчупа*], [Vibration:*Тряски*], [Burst:*Зелёнки*], и [Sinking:*Депрессии*]; -50% к повышению порога стаггера от [Vibration:*Тряски*]"
+    },
+    {
+      "id": 162105,
+      "name": "The Unreachable Heavens",
+      "desc": "Начало битвы: The Head Part gains Shield равный 100% от this unit's макс. <color=#ADFF2F>ХП</color>\nне теряет Shield в конце хода\nКогда the Shield is broken, enter a new phase"
+    },
+    {
+      "id": 162201,
+      "name": "Tarnished Body",
+      "desc": "Все Parts become Breakable и Unseverable\nBroken Parts regenerate in 3 turns with 30% <color=#ADFF2F>ХП</color>"
+    },
+    {
+      "id": 162202,
+      "name": "Life Hanging on a Wedge [一櫼之命]",
+      "desc": "Cannot be killed as long as the <noparse>Flower-burying Wedge</noparse> Part isn't broken"
+    },
+    {
+      "id": 162203,
+      "name": "Broken Scale",
+      "desc": "Когда the Inverted Scale Part is broken, the \"Thundering Wrath\" Passive не активируется, и все части получают 6 [DefenseDown]\nПока Inverted Scale Part is broken, все части получают 3 [AttackUp] и 6 [DefenseDown] в начале хода"
+    },
+    {
+      "id": 162204,
+      "name": "Broken Skull",
+      "desc": "Пока Head part is broken, все части получают 2 [Vulnerable] каждый ход"
+    },
+    {
+      "id": 162207,
+      "name": "Erumpent Flower-burying Efflorescence [梅花滿開]",
+      "desc": "Начало битвы: Получает 3 [YesdragonSelfRefraction]\nКонец хода: Получает 1 [YesdragonSelfRefraction] на следующий ход\nполучает на +1 больше [YesdragonSelfRefraction] from этот эффект every time the \"Thundering Wrath\" Passive triggers\n- Когда the Inverted Scale regenerates, сбрасывает the increased [YesdragonSelfRefraction] Получает"
+    },
+    {
+      "id": 162208,
+      "name": "Thundering Wrath [震怒]",
+      "desc": "The Inverted Scale Part takes урона only от скиллов that it является главной целью of; не получает урона от any other sources\nКогда the Inverted Scale Part is hit, Убирает the Inverted Scale Part from the Skill Slots на следующий ход; получает 1 [AttackUp] и 1 [DefenseDown] за каждые [YesdragonSelfRefraction] стаков consumed на the \"Wrath of the Inverted Scale\" Skill"
+    },
+    {
+      "id": 162301,
+      "name": "Dragon's Vein [龍脈]",
+      "desc": "Начало хода: получает щит равный 300% от the Core's макс. <color=#ADFF2F>ХП</color>\n- этот эффект не активирует когда Attack Skills are equipped\nНачало хода: Когда в стаггере, выходит из стаггера"
+    },
+    {
+      "id": 162302,
+      "name": "The Dragon's Bleeding Vein",
+      "desc": "при получении удара, накладывает [YesdragonPower] на атакующем на следующий ход\n\nПри смерти, immediately накладывает [YesdragonPower] on Все грешники"
+    },
+    {
+      "id": 162303,
+      "name": "One Last Radiance [回光返照]",
+      "desc": "Когда этот юнит получает урон that brings its <color=#ADFF2F>ХП</color> down to 0, this unit's <color=#ADFF2F>ХП</color> не drop below 1 for the turn; выходит из стаггера due to урона\nдо конца хода, Этот юнит не может застаггерится или killed due to урона; затем, использует \"Impale the Self, Impurity[TabExplain] to Purge\" при the very end of в этом ходу"
+    },
+    {
+      "id": 162304,
+      "name": "Lofty Energy",
+      "desc": "This unit cannot be subject to healing или Assist Defense[TabExplain] effects\nПолучает урона only от скиллов that this unit является главной целью of; не получает урона от any other sources"
+    },
+    {
+      "id": 162306,
+      "name": "Refracted Egress",
+      "desc": "Cannot Retreat"
+    },
+    {
+      "id": 162401,
+      "name": "Return to Origin [物歸原主]",
+      "desc": "при получении удара на Yinglong's \"Levinfall\" Skill, die instantly и накладывает 1 [YesdragonSelfRefraction] on Yinglong"
+    },
+    {
+      "id": 163501,
+      "name": "A Doll Molded from Clay",
+      "desc": "Начало битвы: Хилит до максимального <color=#ADFF2F>ХП</color>\n\nЯдро и часть не получают урон от [Combustion:*Изжоги*] и [Laceration:*Кетчупа*]",
+      "flavor": "That porcelain-like skin came from clay."
+    },
+    {
+      "id": 163502,
+      "name": "Unwithering Flower",
+      "desc": "Начало столкновения: Получает 1 [AlriunePetal]\n\nЕсли этот юнит попадает в стаггер,\n- Получает 2 [Vulnerable] на следующий ход\n- Хилит 20 <color=#00BFFF>IQ</color> грешникам и вспомогательным юнитам\n- Начало хода: Если этот юнит вышел из стаггера, Сбрасывает [AlriunePetal] до 1\n\nНачало хода: Если ни у одного врага нет [FlowerLaurelWreathMirror], <color=#ff6000><mark color=#ff000040><b><u>экипирует скилл \"Fragrant Laurel Wreath\"</color></mark></b></u>\n- Экипирует упомянутый скилл на следующий ход если этот юнит экипировал \"Bearing the hope to return to dust...\" в этом ходу\n\n<color=#ff6000><mark color=#ff000040><b><u>Получает -50% урона от скиллов использованных на врагах, у которых нет [FlowerLaurelWreathMirror]</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u> Получает +150% урона от врагов, у которых есть [FlowerLaurelWreathMirror]</color></mark></b></u>",
+      "flavor": "Flowers wilt. Then they bloom again."
+    },
+    {
+      "id": 163503,
+      "name": "Spring's Advent",
+      "desc": "Наносит 20 <color=#00BFFF>IQ</color> урона врагам в стаггере\n\nНачало хода: <color=#ff6000><mark color=#ff000040><b><u>Если на поле есть цель в панике или коррозии, использует \"... It shall go back to the grave with все that desires to live\" на данной цели</color></mark></b></u> (макс. 2 раза за ход, ставит в приоритет самых медленных врагов в возвышающемся порядке скорости, исключая вспомогательных юнитов)\n\nЕсли данный скилл убил цель, призывает 1 \"One Who Emerged from the Earth\" на следующий ход\n- Этот эффект не активируется когда когда на поле есть 4 \"One Who Emerged from the Earth\"",
+      "flavor": "Когда spring comes, it shall bloom."
+    },
+    {
+      "id": 163601,
+      "name": "From the Earth",
+      "desc": "Этот юнит не получает урона от [Combustion:*Изжоги*] и [Laceration:*Кетчупа*]\n\n<color=#ff6000><mark color=#ff000040><b><u>+100% к повышению порога стаггера от [Vibration:*Тряски*]</color></mark></b></u>\n\n<color=#ff6000><mark color=#ff000040><b><u>Этот юнит автоматически умирает при попадании в стаггер</color></mark></b></u>",
+      "flavor": "Back to the earth."
+    },
+    {
+      "id": 163701,
+      "name": "Ceaseless Wailing",
+      "desc": "При первом выходе на поле боя, change <color=#00BFFF>IQ</color> to -45 и Входит в состояние паники",
+      "flavor": "The children of the thing of eld are no more."
+    },
+    {
+      "id": 163702,
+      "name": "Tangled Black Thread",
+      "desc": "Эффекты скиллов этого юнита, низкая мораль, и паника наносит [TangleBlackYarn] на врага\n※ [TangleBlackYarn] может быть уменьшено либо при <color=#ff6000><mark color=#ff000040><b><u>использовании защитных скиллов или при помощи некоторых скиллов этого юнита</color></mark></b></u>\nпри получении удара, Активирует следующие эффекты:\n- Получает 1 [SickBlackYarn]\n- Если скилл, что ударил this unit is a <color=#ff6000><mark color=#ff000040><b><u>Slash Skill</color></mark></b></u>, получает 1 дополнительный [SickBlackYarn]\n- Если у скилла, ударившего этого юнита есть <color=#ff6000><mark color=#ff000040><b><u>5+ Вес атаки</color></mark></b></u>, получает [HeavyBlackYarn] на следующий ход (Один раз за ход)",
+      "flavor": "The black thread wound around its body was not there before. на sheer fortune, когда the previous age gave way to the next, those threads coiled around the body of the thing of eld. Wrapped in thread, it survived в the Age of the Department Store. Now, those black threads begin to come undone.\n\nBefore the Age of the Aquarium, came the Age of the Plaza, the Age of the Bomb Shelters, the Age of the Courtroom, и many others. Their names и forms may have differed, but the essence that drove the workings of the Sisyphe System remained ever the same.\n\nWith each passing Age, people adapted to the transformed world, enduring one era after another in their human form.\n\nWhat lies tangled in the threads of the present Age is not merely that of the two preceding Ages, but every Age, у которого есть settled here, layer upon layer."
+    },
+    {
+      "id": 163703,
+      "name": "Into the Waters of Eld",
+      "desc": "Если какая-либо часть становится <color=#ff6000><mark color=#ff000040><b><u>Staggered</color></mark></b></u>, Убирает <color=#ff6000><mark color=#ff000040><b><u>1 полоску стаггера с других частей и заканчивает ход</color></mark></b></u>; затем, все части получают [HideBlackYarn] на следующий ход\n\n<color=#ff6000><mark color=#ff000040><b><u>Если [HideBlackYarn] закончился от получения удара</color></mark></b></u>,\n- Получает 10 [SickBlackYarn]\n- Если [SickBlackYarn] был получен свыше максимума, получает 3 Fragile в этом ходу и на следующий ход\n\nКонец хода: Если [HideBlackYarn] закончился,\n- Получает (7 - остаток силы) [SickBlackYarn]\n- Получает 1 [AngryBlackYarn] на следующий ход",
+      "flavor": "Into the embrace of the sea from a bygone age, where один раз it swam as naturally и freely as could be."
+    },
+    {
+      "id": 163704,
+      "name": "Lingering Dampness",
+      "desc": "получает меньше <color=#ADFF2F>ХП</color> и <color=#00BFFF>IQ</color> урона от [Combustion:*Изжоги*], [Laceration:*Кетчупа*], [Vibration:*Тряски*], [Burst:*Зелёнки*], и [Sinking:*Депрессии*]; -50% к повышению порога стаггера от [Vibration:*Тряски*]\n\nТип паники этого юнита не изменяется от эффектов, меняющих панику\nКонец хода: Если этот юнит находится в панике, <color=#00BFFF>IQ</color> возвращается на 0",
+      "flavor": "Aquarium Sisyphe is gone, yet this body still retains a faint trace of the water from those days—moisture, у которого есть not yet turned to thread."
     }
   ]
 }

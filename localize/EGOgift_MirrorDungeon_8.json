@@ -183,6 +183,109 @@
         }
       ],
       "id": "9302"
+    },
+    {
+      "id": 9303,
+      "name": "Inverted Scale: Flower-burying Wedge",
+      "desc": "[Effects apply only to #1 Deployed Identity]\nНачало битвы: Получает 1 [YesDragonGift]\n\nНаносит +1% урона за каждые 1% missing <color=#ADFF2F>ХП</color> на себе\n\nКогда this Identity takes урона that brings its <color=#ADFF2F>ХП</color> down to 0, the урона не reduce its <color=#ADFF2F>ХП</color> below 1 for the turn, it recovers from Staggers due to урона, и gains Shield равный 50% от its макс. <color=#ADFF2F>ХП</color> (Один раз за бой; исключая скриптовые стаггеры)\n- щит, полученный from этот эффект не expire в конце хода\n- Когда этот эффект activates, [YesDragonGift] исчезает\n\nНачало хода: Если the affected Identity is The Lord of Hongyuan Hong Lu, накладывает 1 [YesDragonHostility] (Один раз за ход)\n\nКогда an Identity, у которого есть [YesDragonHostility] is hit на an enemy, [YesDragonHostility] исчезает; затем, все ally Skills получает Финальная сила +2 и наносит +20% урона до конца хода",
+      "simpleDesc": [
+        {
+          "abilityID": 9303,
+          "simpleDesc": "Получает [YesDragonGift]"
+        },
+        {
+          "abilityID": 93031,
+          "simpleDesc": "наносит больше урона based on missing <color=#ADFF2F>ХП</color> на себе"
+        },
+        {
+          "abilityID": 93032,
+          "simpleDesc": "<color=#ADFF2F>ХП</color> не drop below 1; получает Shield"
+        },
+        {
+          "abilityID": 93033,
+          "simpleDesc": "The Lord of Hongyuan Hong Lu gains [YesDragonHostility]"
+        },
+        {
+          "abilityID": 93034,
+          "simpleDesc": "Все allied Skills получает Финальная сила и наносит больше урона"
+        }
+      ]
+    },
+    {
+      "id": 9304,
+      "name": "Safety Scissors",
+      "desc": "Когда the ally with the earliest Deployment Order в начале хода cracks its Coin in a Clash, the скилл получает силу клеша +2 за каждые broken Coin (макс. 10)\n\nThe ally with the earliest Deployment Order при Начало хода: При Cracked Unbreakable Coin Attack Start, Финальная сила +2 и наносит +50% урона",
+      "simpleDesc": [
+        {
+          "abilityID": 9304,
+          "simpleDesc": "получает Силу клеша based on broken Coins"
+        },
+        {
+          "abilityID": 93041,
+          "simpleDesc": "Cracked Unbreakable Coins получает Финальная сила и наносит больше урона"
+        }
+      ]
+    },
+    {
+      "id": 9305,
+      "name": "Unladen Katanakake",
+      "desc": "Начало хода: Activates когда there are 5 или more \"The House of Spiders\" Айдишки (counts все Айдишки in the Team)\n\nAllies наносит +20% рубящего урона\n\n\"The House of Spiders\" units:\n- Skill 1 Сила клеша +1\n- Skill 2 Базовая сила +1\n- Skill 3 Сила монет +(3 / кол-во монет) (мин. 1, округляется вниз)\n\n[The House of Spiders: Apprentice exclusive effects]\nКогда an Apprentice's Nursefather is in the Team: Skill 3 gains Финальная сила +2 и наносит +20% урона (activates even когда the Nursefather is defeated; excluding Э.Г.О скиллов)\n\n[The House of Spiders: Nursefather exclusive effects]\nКогда a Nursefather's Apprentice is in the Team: Skill 3 deals +40% урона (activates even когда the Apprentice is defeated; excluding Э.Г.О скиллов)\n\n[Blade of the House of Spiders Ryōshū exclusive effects]\nЕсли there are no surviving allies, Скиллы наносят +40% урона\nOn final Coin Hit using Rend Space - Echoshear [空間斬 - 殘], наносит рубящий урон равный 40% от the Coin's final урона",
+      "simpleDesc": [
+        {
+          "abilityID": 9305,
+          "simpleDesc": "Allies наносит больше рубящего урона"
+        },
+        {
+          "abilityID": 93051,
+          "simpleDesc": "Skills 1, 2, и 3 получает Power"
+        },
+        {
+          "abilityID": 93055,
+          "simpleDesc": "Skill 3 gains Финальная сила и наносит more урона"
+        },
+        {
+          "abilityID": 93052,
+          "simpleDesc": "Skill 3 deals more урона"
+        },
+        {
+          "abilityID": 93053,
+          "simpleDesc": "Скиллы наносят больше урона"
+        },
+        {
+          "abilityID": 93054,
+          "simpleDesc": "наносит рубящего урона based on final урона"
+        }
+      ]
+    },
+    {
+      "id": 9306,
+      "name": "RandomizedCyclicalRewardApparatus",
+      "desc": "Начало хода: Получает (Current Turn счётчик + Floor счётчик) [RailWayTwoGift]\n- [RailWayTwoGift] randomly gives one of следующих эффектов (макс. 15 раз):\n  · Наносит +10% урон гневом\n  · Наносит +10% урона Похотью\n  · Наносит +10% Sloth урона\n  · Наносит +10% Gluttony урона\n  · Наносит +10% Gloom урона\n  · Наносит +10% Pride урона\n  · Наносит +10% Envy урона",
+      "simpleDesc": [
+        {
+          "abilityID": 9306,
+          "simpleDesc": "Получает [RailWayTwoGift]"
+        }
+      ]
+    },
+    {
+      "id": 9307,
+      "name": "The Egg of an Abnormality that Scattered Pink Petals",
+      "desc": "Когда the ally with the earliest Deployment Order hits an enemy, если no target есть [AlriuneGift], наносит [AlriuneGift] на цели of the said attack (Один раз за ход; in Focused Encounters, the Part)\n- The said ally's Base Attack Skills получает Финальная сила +1 и наносит +10% урона against Целится на that have [AlriuneGift]\n- Когда a target, у которого есть [AlriuneGift] is defeated, Убирает [AlriuneGift] и наносит 1~500 Gluttony урона 3 раза to 1 random enemy (Один раз за ход; in Focused Encounters, also activates когда the Part is destroyed или severed)",
+      "simpleDesc": [
+        {
+          "abilityID": 9307,
+          "simpleDesc": "Наносит [AlriuneGift]"
+        },
+        {
+          "abilityID": 93071,
+          "simpleDesc": "Получает Финальная сила и наносит больше урона"
+        },
+        {
+          "abilityID": 93072,
+          "simpleDesc": "Наносит Gluttony урона to a random enemy"
+        }
+      ]
     }
   ]
 }
