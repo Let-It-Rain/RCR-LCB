@@ -32,17 +32,17 @@
     {
       "id": 160301,
       "name": "Observation",
-      "desc": "При первом выходе на поле боя, накладывает 1 [ObservedPerson] на всех врагов; затем, получает силы [Breath:*Кумара*] и счётчик равное number of units with [ObservedPerson]\n\nНачало хода: Накладывает 1 [ObservedPerson] против целей сout [ObservedPerson]\n\nза каждые 10 [ObservedPerson] на цели, наносит на +1 больше силы и счётчика [Vibration:*Тряски*] при помощи скилла этого юнитаs (макс. 3)"
+      "desc": "При первом выходе на поле боя, накладывает 1 [ObservedPerson] на всех врагов; затем, получает силы <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> и счётчик равное number of units with [ObservedPerson]\n\nНачало хода: Накладывает 1 [ObservedPerson] против целей сout [ObservedPerson]\n\nза каждые 10 [ObservedPerson] на цели, наносит на +1 больше силы и счётчика <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> при помощи скилла этого юнитаs (макс. 3)"
     },
     {
       "id": 160302,
       "name": "Adaptation",
-      "desc": "Получает 1 силы [Breath:*Кумара*] every time this unit inflicts урона with Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает 1 дополнительный силы [Breath:*Кумара*] with every hit\n\nполучает +1 счётчик [Breath:*Кумара*] каждый раз, когда этот юнит получает урон от a Sinner's Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает +1 дополнительный счётчика [Breath:*Кумара*] with every hit taken\n\n<color=#ff9000><mark=#ff000040><b><u>Начало хода: Наносит 3 [ResultReduction] и 5 [ObservedPerson] to the Sinner who dealt больше всего урона этому юниту в прошлом ходу\n- Если the target есть 30 [ObservedPerson], наносит 5 [ResultReduction] вместо этого</u></b></mark></color>"
+      "desc": "Получает 1 силы <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> every time this unit inflicts урона with Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает 1 дополнительный силы <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> with every hit\n\nполучает +1 счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> каждый раз, когда этот юнит получает урон от a Sinner's Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает +1 дополнительный счётчика <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> with every hit taken\n\n<color=#ff9000><mark=#ff000040><b><u>Начало хода: Наносит 3 [ResultReduction] и 5 [ObservedPerson] to the Sinner who dealt больше всего урона этому юниту в прошлом ходу\n- Если the target есть 30 [ObservedPerson], наносит 5 [ResultReduction] вместо этого</u></b></mark></color>"
     },
     {
       "id": 160303,
       "name": "Defense Mechanism",
-      "desc": "Начало хода: <color=#ff9000><mark=#ff000040><b><u>получает щит равный 30% от missing <color=#ADFF2F>ХП</color> (Shield <color=#ADFF2F>ХП</color> cannot exceed 25% от the макс. <color=#ADFF2F>ХП</color>)</u></b></mark></color>\n- Если у этого юнита есть [Combustion:*Изжоги*], теряет (счётчика [Combustion:*Изжоги*] x 1.5)% Shield <color=#ADFF2F>ХП</color>\n- Shield takes +100% урона от эффектов [Burst:*Зелёнки*]\n\nКонец хода: Если the щит, полученный из-за этого эффекта is destroyed, до конца битвы, получает 1 [DefenseDown] в начале хода за каждые instance the Shield есть been destroyed (макс. 5)"
+      "desc": "Начало хода: <color=#ff9000><mark=#ff000040><b><u>получает щит равный 30% от missing <color=#ADFF2F>ХП</color> (Shield <color=#ADFF2F>ХП</color> cannot exceed 25% от the макс. <color=#ADFF2F>ХП</color>)</u></b></mark></color>\n- Если у этого юнита есть <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color>, теряет (счётчика <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> x 1.5)% Shield <color=#ADFF2F>ХП</color>\n- Shield takes +100% урона от эффектов <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>\n\nКонец хода: Если the щит, полученный из-за этого эффекта is destroyed, до конца битвы, получает 1 [DefenseDown] в начале хода за каждые instance the Shield есть been destroyed (макс. 5)"
     },
     {
       "id": 160304,
@@ -52,17 +52,17 @@
     {
       "id": 160305,
       "name": "Establish Hypothesis",
-      "desc": "On Turn 3: Gains a new pattern и prepares to use a powerful Skill.\nAfter Turn 3 is over: The above effect activates когда this unit есть 30+ счётчика [Breath:*Кумара*] в конце хода\n\nЕсли this unit did not получает any <color=#ADFF2F>ХП</color> урона during the preparation period before using the powerful Skill, greatly enhance the Skill (не count damages taken на Shield <color=#ADFF2F>ХП</color>)"
+      "desc": "On Turn 3: Gains a new pattern и prepares to use a powerful Skill.\nAfter Turn 3 is over: The above effect activates когда this unit есть 30+ счётчика <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> в конце хода\n\nЕсли this unit did not получает any <color=#ADFF2F>ХП</color> урона during the preparation period before using the powerful Skill, greatly enhance the Skill (не count damages taken на Shield <color=#ADFF2F>ХП</color>)"
     },
     {
       "id": 160306,
       "name": "Maladaptation",
-      "desc": "Когда weakened due to a Choice Event, this Passive replaces 「Adaptation」\n\nПолучает 1 силы [Breath:*Кумара*] every time this unit inflicts урона with Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает 1 дополнительный силы [Breath:*Кумара*] with every hit; however, reduce the target's [ObservedPerson] на 3\n\nполучает +1 счётчик [Breath:*Кумара*] каждый раз, когда этот юнит получает урон от a Sinner's Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает +1 дополнительный счётчика [Breath:*Кумара*] with every hit taken; however, reduce the target's [ObservedPerson] на 3\n\nCritical урона не increase или decrease"
+      "desc": "Когда weakened due to a Choice Event, this Passive replaces 「Adaptation」\n\nПолучает 1 силы <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> every time this unit inflicts урона with Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает 1 дополнительный силы <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> with every hit; however, reduce the target's [ObservedPerson] на 3\n\nполучает +1 счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> каждый раз, когда этот юнит получает урон от a Sinner's Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает +1 дополнительный счётчика <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> with every hit taken; however, reduce the target's [ObservedPerson] на 3\n\nCritical урона не increase или decrease"
     },
     {
       "id": 160307,
       "name": "Inadequate Defense Mechanism",
-      "desc": "Когда weakened due to a Choice Event, this Passive replaces 「Defense Mechanism」\n\nНачало хода: получает щит равный 15% от missing <color=#ADFF2F>ХП</color> (Shield <color=#ADFF2F>ХП</color> cannot exceed 5% от the макс. <color=#ADFF2F>ХП</color>)\n- Если у этого юнита есть [Combustion:*Изжоги*], теряет (счётчика [Combustion:*Изжоги*] x 2)% Shield <color=#ADFF2F>ХП</color>\n- Shield takes +150% урона от эффектов [Burst:*Зелёнки*]\n\nКонец хода: Если the щит, полученный из-за этого эффекта is destroyed, до конца битвы, получает 2 [DefenseDown] в начале хода за каждые instance the Shield есть been destroyed (макс. 10)"
+      "desc": "Когда weakened due to a Choice Event, this Passive replaces 「Defense Mechanism」\n\nНачало хода: получает щит равный 15% от missing <color=#ADFF2F>ХП</color> (Shield <color=#ADFF2F>ХП</color> cannot exceed 5% от the макс. <color=#ADFF2F>ХП</color>)\n- Если у этого юнита есть <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color>, теряет (счётчика <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> x 2)% Shield <color=#ADFF2F>ХП</color>\n- Shield takes +150% урона от эффектов <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>\n\nКонец хода: Если the щит, полученный из-за этого эффекта is destroyed, до конца битвы, получает 2 [DefenseDown] в начале хода за каждые instance the Shield есть been destroyed (макс. 10)"
     },
     {
       "id": 160308,
@@ -72,17 +72,17 @@
     {
       "id": 160309,
       "name": "Adaptation",
-      "desc": "Получает 1 силы [Breath:*Кумара*] every time this unit inflicts урона with Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает 1 дополнительный силы [Breath:*Кумара*] with every hit\n\nполучает +1 счётчик [Breath:*Кумара*] каждый раз, когда этот юнит получает урон от a Sinner's Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает +1 дополнительный счётчика [Breath:*Кумара*] with every hit taken\n\n<color=#ff9000><mark=#ff000040><b><u>Начало хода: Наносит 3 [ResultReduction] и 5 [ObservedPerson] to the Sinner who dealt больше всего урона этому юниту в прошлом ходу\n- Если the target есть 30 [ObservedPerson], наносит 5 [ResultReduction] вместо этого</u></b></mark></color>"
+      "desc": "Получает 1 силы <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> every time this unit inflicts урона with Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает 1 дополнительный силы <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> with every hit\n\nполучает +1 счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> каждый раз, когда этот юнит получает урон от a Sinner's Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает +1 дополнительный счётчика <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> with every hit taken\n\n<color=#ff9000><mark=#ff000040><b><u>Начало хода: Наносит 3 [ResultReduction] и 5 [ObservedPerson] to the Sinner who dealt больше всего урона этому юниту в прошлом ходу\n- Если the target есть 30 [ObservedPerson], наносит 5 [ResultReduction] вместо этого</u></b></mark></color>"
     },
     {
       "id": 160310,
       "name": "Defense Mechanism",
-      "desc": "Начало хода: <color=#ff9000><mark=#ff000040><b><u>получает щит равный 30% от missing <color=#ADFF2F>ХП</color> (Shield <color=#ADFF2F>ХП</color> cannot exceed 25% от the макс. <color=#ADFF2F>ХП</color>)</u></b></mark></color>\n- Если у этого юнита есть [Combustion:*Изжоги*], теряет (счётчика [Combustion:*Изжоги*] x 1.5)% Shield <color=#ADFF2F>ХП</color>\n- Shield takes +100% урона от эффектов [Burst:*Зелёнки*]\n\nКонец хода: Если the щит, полученный из-за этого эффекта is destroyed, до конца битвы, получает 1 [DefenseDown] в начале хода за каждые instance the Shield есть been destroyed (макс. 5)"
+      "desc": "Начало хода: <color=#ff9000><mark=#ff000040><b><u>получает щит равный 30% от missing <color=#ADFF2F>ХП</color> (Shield <color=#ADFF2F>ХП</color> cannot exceed 25% от the макс. <color=#ADFF2F>ХП</color>)</u></b></mark></color>\n- Если у этого юнита есть <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color>, теряет (счётчика <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> x 1.5)% Shield <color=#ADFF2F>ХП</color>\n- Shield takes +100% урона от эффектов <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>\n\nКонец хода: Если the щит, полученный из-за этого эффекта is destroyed, до конца битвы, получает 1 [DefenseDown] в начале хода за каждые instance the Shield есть been destroyed (макс. 5)"
     },
     {
       "id": 160311,
       "name": "Maladaptation",
-      "desc": "Когда weakened due to a Choice Event, this Passive replaces 「Adaptation」\n\nПолучает 1 силы [Breath:*Кумара*] every time this unit inflicts урона with Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает 1 дополнительный силы [Breath:*Кумара*] with every hit; however, reduce the target's [ObservedPerson] на 3\n\nполучает +1 счётчик [Breath:*Кумара*] каждый раз, когда этот юнит получает урон от a Sinner's Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает +1 дополнительный счётчика [Breath:*Кумара*] with every hit taken; however, reduce the target's [ObservedPerson] на 3\n\nCritical урона не increase или decrease"
+      "desc": "Когда weakened due to a Choice Event, this Passive replaces 「Adaptation」\n\nПолучает 1 силы <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> every time this unit inflicts урона with Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает 1 дополнительный силы <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> with every hit; however, reduce the target's [ObservedPerson] на 3\n\nполучает +1 счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> каждый раз, когда этот юнит получает урон от a Sinner's Attack Skill effects (15 за ход)\n- Если the target есть 15+ [ObservedPerson], получает +1 дополнительный счётчика <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> with every hit taken; however, reduce the target's [ObservedPerson] на 3\n\nCritical урона не increase или decrease"
     },
     {
       "id": 160312,
@@ -127,7 +127,7 @@
     {
       "id": 162104,
       "name": "Dragon's Scale",
-      "desc": "Unaffected на [Agility] и [Binding]\nПолучает -50% <color=#ADFF2F>ХП</color> урона от [Combustion:*Изжоги*], [Laceration:*Кетчупа*], [Vibration:*Тряски*], [Burst:*Зелёнки*], и [Sinking:*Депрессии*]; -50% к повышению порога стаггера от [Vibration:*Тряски*]"
+      "desc": "Unaffected на [Agility] и [Binding]\nПолучает -50% <color=#ADFF2F>ХП</color> урона от <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color>, <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>, <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>, <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>, и <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>; -50% к повышению порога стаггера от <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>"
     },
     {
       "id": 162105,
@@ -197,7 +197,7 @@
     {
       "id": 163501,
       "name": "A Doll Molded from Clay",
-      "desc": "Начало битвы: Хилит до максимального <color=#ADFF2F>ХП</color>\n\nЯдро и часть не получают урон от [Combustion:*Изжоги*] и [Laceration:*Кетчупа*]",
+      "desc": "Начало битвы: Хилит до максимального <color=#ADFF2F>ХП</color>\n\nЯдро и часть не получают урон от <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> и <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>",
       "flavor": "That porcelain-like skin came from clay."
     },
     {
@@ -215,7 +215,7 @@
     {
       "id": 163601,
       "name": "From the Earth",
-      "desc": "Этот юнит не получает урона от [Combustion:*Изжоги*] и [Laceration:*Кетчупа*]\n\n<color=#ff6000><mark color=#ff000040><b><u>+100% к повышению порога стаггера от [Vibration:*Тряски*]</color></mark></b></u>\n\n<color=#ff6000><mark color=#ff000040><b><u>Этот юнит автоматически умирает при попадании в стаггер</color></mark></b></u>",
+      "desc": "Этот юнит не получает урона от <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> и <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>\n\n<color=#ff6000><mark color=#ff000040><b><u>+100% к повышению порога стаггера от <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color></color></mark></b></u>\n\n<color=#ff6000><mark color=#ff000040><b><u>Этот юнит автоматически умирает при попадании в стаггер</color></mark></b></u>",
       "flavor": "Back to the earth."
     },
     {
@@ -239,7 +239,7 @@
     {
       "id": 163704,
       "name": "Lingering Dampness",
-      "desc": "получает меньше <color=#ADFF2F>ХП</color> и <color=#00BFFF>IQ</color> урона от [Combustion:*Изжоги*], [Laceration:*Кетчупа*], [Vibration:*Тряски*], [Burst:*Зелёнки*], и [Sinking:*Депрессии*]; -50% к повышению порога стаггера от [Vibration:*Тряски*]\n\nТип паники этого юнита не изменяется от эффектов, меняющих панику\nКонец хода: Если этот юнит находится в панике, <color=#00BFFF>IQ</color> возвращается на 0",
+      "desc": "получает меньше <color=#ADFF2F>ХП</color> и <color=#00BFFF>IQ</color> урона от <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color>, <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>, <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>, <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>, и <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>; -50% к повышению порога стаггера от <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>\n\nТип паники этого юнита не изменяется от эффектов, меняющих панику\nКонец хода: Если этот юнит находится в панике, <color=#00BFFF>IQ</color> возвращается на 0",
       "flavor": "Aquarium Sisyphe is gone, yet this body still retains a faint trace of the water from those days—moisture, у которого есть not yet turned to thread."
     }
   ]

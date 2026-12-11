@@ -14,7 +14,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит +3 счётчика [Sinking:*Депрессии*]"
+                  "desc": "[OnSucceedAttack] Наносит +3 счётчика <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>"
                 }
               ]
             },
@@ -24,7 +24,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит +3 счётчика [Vibration:*Тряски*]"
+                  "desc": "[OnSucceedAttack] Наносит +3 счётчика <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>"
                 }
               ]
             }
@@ -43,14 +43,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 2 [Sinking:*Депрессии*]"
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:*Тряски*]"
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>"
                 }
               ]
             }
@@ -64,19 +64,19 @@
         {
           "level": 1,
           "name": "A Doll Who Yearned to be Human",
-          "desc": "[WhenUse] Финальная сила +1 за каждые 3 (силы [Vibration:*Тряски*] + силы [Sinking:*Депрессии*]) на цели (макс. 2)\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>Цель теряет 10 <color=#00BFFF>IQ</color></color></mark></b></u>\n- не активируется на целях, у которых есть [FlowerLaurelWreathMirror]",
+          "desc": "[WhenUse] Финальная сила +1 за каждые 3 (силы <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> + силы <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>) на цели (макс. 2)\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>Цель теряет 10 <color=#00BFFF>IQ</color></color></mark></b></u>\n- не активируется на целях, у которых есть [FlowerLaurelWreathMirror]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [VibrationExplosion:*Трясёт сучку*]; затем, уменьшает у цели счётчик [Vibration:*Тряски*] на 1"
+                  "desc": "[OnSucceedAttack] <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\"><noparse>Трясёт сучку</noparse></link></u></color>; затем, уменьшает у цели счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> на 1"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит <color=#00BFFF>IQ</color> урон равный сила [Sinking:*Депрессии*] на цели"
+                  "desc": "[OnSucceedAttack] Наносит <color=#00BFFF>IQ</color> урон равный сила <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> на цели"
                 }
               ]
             }
@@ -90,7 +90,7 @@
         {
           "level": 1,
           "name": "A Human Who Yearned to be a Doll",
-          "desc": "[WideAreaRampage]\n[WhenUse] Финальная сила +1 за каждые 3 (силы [Vibration:*Тряски*] + силы [Sinking:*Депрессии*]) на главной цели (макс. 2)\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>Все цели теряют 10 <color=#00BFFF>IQ</color></color></mark></b></u>\n- не активируется на целях, у которых есть [FlowerLaurelWreathMirror]",
+          "desc": "[WideAreaRampage]\n[WhenUse] Финальная сила +1 за каждые 3 (силы <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> + силы <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>) на главной цели (макс. 2)\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>Все цели теряют 10 <color=#00BFFF>IQ</color></color></mark></b></u>\n- не активируется на целях, у которых есть [FlowerLaurelWreathMirror]",
           "coinlist": [
             {
               "coindescs": [
@@ -121,10 +121,10 @@
                   "desc": "Эта монета наносит урон всем целям атаки"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит 1 [Vibration:*Тряски*]"
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [VibrationExplosion:*Трясёт сучку*]; затем, уменьшает у цели счётчик [Vibration:*Тряски*] на 1"
+                  "desc": "[OnSucceedAttack] <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\"><noparse>Трясёт сучку</noparse></link></u></color>; затем, уменьшает у цели счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> на 1"
                 }
               ]
             }
@@ -138,7 +138,7 @@
         {
           "level": 1,
           "name": "Fragrant Laurel Wreath",
-          "desc": "<color=#ff6000><mark color=#ff000040><b><u>С этим скиллом можно клешится независимо от скорости</color></mark></b></u>\nЭтот скилл не наносит урона и не активируется [Sinking:*Депрессии*] на цели\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>Накладывает [FlowerLaurelWreathMirror] на цели (Один раз за ход)</color></mark></b></u>",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>С этим скиллом можно клешится независимо от скорости</color></mark></b></u>\nЭтот скилл не наносит урона и не активируется <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> на цели\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>Накладывает [FlowerLaurelWreathMirror] на цели (Один раз за ход)</color></mark></b></u>",
           "coinlist": [
             {
               "coindescs": [
@@ -160,7 +160,7 @@
         {
           "level": 1,
           "name": "Bearing the hope to return to dust...",
-          "desc": "[WhenUse] Финальная сила +1 за каждые 3 (силы [Vibration:*Тряски*] + силы [Sinking:*Депрессии*]) на главной цели (макс. 8)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>Если главная цель не имеет [FlowerLaurelWreathMirror], Финальная сила +5</color></mark></b></u>\n[DefeatDuel]\n- Наносит -80% урона\n- Урон, нанесённый этим скиллом не может застаггерить цель\n- не активируется [Sinking:*Депрессии*] на цели\n\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>Все цели теряют 10 <color=#00BFFF>IQ</color></color></mark></b></u>\n- не активируется на целях, у которых есть [FlowerLaurelWreathMirror]\n[EndSkillAll] Сбрасывает [AlriunePetal] на себе to 0 стаков",
+          "desc": "[WhenUse] Финальная сила +1 за каждые 3 (силы <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> + силы <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>) на главной цели (макс. 8)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>Если главная цель не имеет [FlowerLaurelWreathMirror], Финальная сила +5</color></mark></b></u>\n[DefeatDuel]\n- Наносит -80% урона\n- Урон, нанесённый этим скиллом не может застаггерить цель\n- не активируется <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> на цели\n\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>Все цели теряют 10 <color=#00BFFF>IQ</color></color></mark></b></u>\n- не активируется на целях, у которых есть [FlowerLaurelWreathMirror]\n[EndSkillAll] Сбрасывает [AlriunePetal] на себе to 0 стаков",
           "coinlist": [
             {
               "coindescs": [
@@ -168,13 +168,13 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит силы [Vibration:*Тряски*] равный [AlriuneSillageMirror] на цели (calculated per-target)"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит силы <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> равный [AlriuneSillageMirror] на цели (calculated per-target)"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит силы [Sinking:*Депрессии*] равный [AlriuneSillageMirror] на цели (calculated per-target)"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит силы <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> равный [AlriuneSillageMirror] на цели (calculated per-target)"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] [VibrationExplosion:*Трясёт сучку*]; затем, уменьшает у цели счётчик [Vibration:*Тряски*] на 1"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\"><noparse>Трясёт сучку</noparse></link></u></color>; затем, уменьшает у цели счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> на 1"
                 }
               ]
             }
@@ -215,7 +215,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 10 [Sinking:*Депрессии*]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 10 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>"
                 }
               ]
             }
@@ -260,10 +260,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Наносит 4 [Sinking:*Депрессии*]"
+                  "desc": "[OnSucceedAttack] Наносит 4 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит 4 [Vibration:*Тряски*]"
+                  "desc": "[OnSucceedAttack] Наносит 4 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>"
                 }
               ]
             },
@@ -284,7 +284,7 @@
         {
           "level": 1,
           "name": "Entangling Despair",
-          "desc": "Урон этого скилла всегда равен 0\n[WhenUse] Финальная сила +1 за каждые 3 types of negative effects на цели (макс. 3)\n[DefeatDuel]\n- не активируется [Sinking:*Депрессии*] на цели",
+          "desc": "Урон этого скилла всегда равен 0\n[WhenUse] Финальная сила +1 за каждые 3 types of negative effects на цели (макс. 3)\n[DefeatDuel]\n- не активируется <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> на цели",
           "coinlist": [
             {
               "coindescs": [
@@ -292,10 +292,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] [VibrationExplosion:*Трясёт сучку*]; затем, уменьшает у цели счётчик [Vibration:*Тряски*] на 1"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\"><noparse>Трясёт сучку</noparse></link></u></color>; затем, уменьшает у цели счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> на 1"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Наносит <color=#00BFFF>IQ</color> урон равный сила [Sinking:*Депрессии*] на цели</color></mark></b></u>"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Наносит <color=#00BFFF>IQ</color> урон равный сила <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> на цели</color></mark></b></u>"
                 }
               ]
             }
