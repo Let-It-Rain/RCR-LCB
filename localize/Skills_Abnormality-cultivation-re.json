@@ -1,12 +1,11 @@
 {
   "dataList": [
     {
-      "id": 163801,
       "levelList": [
         {
-          "level": 1,
-          "name": "Ironsteed Trample",
-          "desc": "[WhenUse] Если на цели есть 6+ ([Burst:*Зелёнки*] + [Vibration:*Тряски*]), Базовая сила +3\n[DefeatDuel] Reduce target's силы [Vibration:*Тряски*] на 2",
+          "level": "1",
+          "name": "Стальные Копыта",
+          "desc": "[WhenUse] Если на цели есть 6+ ([Burst:*Зелёнки*] + [Vibration:*Тряски*]), Базовая сила +3\n[DefeatDuel] Понижает силу [Vibration:*Тряски*] цели на 2",
           "coinlist": [
             {
               "coindescs": [
@@ -24,14 +23,14 @@
             }
           ]
         }
-      ]
+      ],
+      "id": "163801"
     },
     {
-      "id": 163802,
       "levelList": [
         {
-          "level": 1,
-          "name": "Rupturing Trample",
+          "level": "1",
+          "name": "Разрывающее топтание",
           "desc": "[WhenUse] Базовая сила +2 за каждые 4 ([Burst:*Зелёнки*] + [Vibration:*Тряски*]) на цели (макс. 4)",
           "coinlist": [
             {
@@ -64,15 +63,15 @@
             }
           ]
         }
-      ]
+      ],
+      "id": "163802"
     },
     {
-      "id": 163803,
       "levelList": [
         {
-          "level": 1,
-          "name": "Line-Crushing Cavalry Charge",
-          "desc": "[WhenUse] Если на цели есть 6+ ([Burst:*Зелёнки*] + [Vibration:*Тряски*]), Базовая сила +2\n[WhenUse] При -30 или lower <color=#00BFFF>IQ</color>, this unit's Coins always flip Tails\n[DefeatDuel] Reduce target's силы [Vibration:*Тряски*] на 2",
+          "level": "1",
+          "name": "Прорывающая кавалерийная атака",
+          "desc": "[WhenUse] Если на цели есть 6+ ([Burst:*Зелёнки*] + [Vibration:*Тряски*]), Базовая сила +2\n[WhenUse] При -30 или меньше <color=#00BFFF>IQ</color>, монеты этого юнита постоянно будут падать на Решку.\n[DefeatDuel] Понижает у цели силу [Vibration:*Тряски*] на 2",
           "coinlist": [
             {
               "coindescs": [
@@ -83,15 +82,15 @@
             }
           ]
         }
-      ]
+      ],
+      "id": "163803"
     },
     {
-      "id": 163804,
       "levelList": [
         {
-          "level": 1,
-          "name": "Trample и Decapitate",
-          "desc": "[WhenUse] Базовая сила +2 за каждые 4 ([Burst:*Зелёнки*] + [Vibration:*Тряски*]) на цели (макс. 4)\n- При 15+ ([Burst:*Зелёнки*] + [Vibration:*Тряски*]) на цели, минus Сила монет +1",
+          "level": "1",
+          "name": "Растоптать и обезглавить",
+          "desc": "[WhenUse] Базовая сила +2 за каждые 4 ([Burst:*Зелёнки*] + [Vibration:*Тряски*]) на цели (макс. 4)\n- При 15+ ([Burst:*Зелёнки*] + [Vibration:*Тряски*]) на цели, Сила Отрицательных монет +1",
           "coinlist": [
             {
               "coindescs": [
@@ -122,15 +121,15 @@
             }
           ]
         }
-      ]
+      ],
+      "id": "163804"
     },
     {
-      "id": 163805,
       "levelList": [
         {
-          "level": 1,
-          "name": "Filthy snakes... I'll crush you все...",
-          "desc": "[WhenUse] Базовая сила +2 за каждые 4 ([Burst:*Зелёнки*] + [Vibration:*Тряски*]) на главной цели (макс. 4)\n- При 10+ ([Burst:*Зелёнки*] + [Vibration:*Тряски*]) на главной цели, минus Сила монет +1\n[DefeatDuel] Базовая сила -8\n[DefeatDuel] Наносит -80% урона и урон нанесённый этим скиллом не может застаггерить цель",
+          "level": "1",
+          "name": "Мерзкие змеи... Я вас всех раздавлю...",
+          "desc": "[WhenUse] Базовая сила +2 за каждые 4 ([Burst:*Зелёнки*] + [Vibration:*Тряски*]) на главной цели (макс. 4)\n- При 10+ ([Burst:*Зелёнки*] + [Vibration:*Тряски*]) на главной цели,  Сила Отрицательных монет +1\n[DefeatDuel] Базовая сила -8\n[DefeatDuel] Наносит -80% урона и урон нанесённый этим скиллом не может застаггерить цель",
           "coinlist": [
             {
               "coindescs": [
@@ -171,20 +170,20 @@
                   "desc": "[OnSucceedAttack] [VibrationExplosion:*Трясёт сучку*]; затем, уменьшает у цели счётчик [Vibration:*Тряски*] на 1"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Наносит [SweptAwayWei] against sub-Целится на на следующий ход"
+                  "desc": "[OnSucceedAttack] Наносит [SweptAwayWei] на доп. целей на следующий ход"
                 }
               ]
             }
           ]
         }
-      ]
+      ],
+      "id": "163805"
     },
     {
-      "id": 163806,
       "levelList": [
         {
-          "level": 1,
-          "name": "Swiftsteed Linebreaker",
+          "level": "1",
+          "name": "Стремительный прорыв обороны",
           "desc": "[WhenUse] Базовая сила +2 за каждые 4 ([Burst:*Зелёнки*] + [Vibration:*Тряски*]) на главной цели (макс. 6)\n[DefeatDuel] Базовая сила -5\n[DefeatDuel] Наносит -80% урона и урон нанесённый этим скиллом не может застаггерить цель",
           "coinlist": [
             {
@@ -193,10 +192,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Если it's the main target, наносит +5 [Vibration:*Тряски*]"
+                  "desc": "[OnSucceedAttack] Если это основная цель, наносит +5 [Vibration:*Тряски*]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 3 [Vibration:*Тряски*] against 1 sub-target"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 3 [Vibration:*Тряски*] на 1 доп. цель"
                 }
               ]
             },
@@ -209,21 +208,21 @@
                   "desc": "[OnSucceedAttack] [VibrationExplosion:*Трясёт сучку*]; затем, уменьшает у цели счётчик [Vibration:*Тряски*] на 1"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит [SweptAwayWei] against sub-Целится на на следующий ход"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит [SweptAwayWei] на всех доп. целей на следующий ход"
                 }
               ]
             }
           ]
         }
-      ]
+      ],
+      "id": "163806"
     },
     {
-      "id": 163807,
       "levelList": [
         {
-          "level": 1,
-          "name": "You Shall Not Pass...!",
-          "desc": "Prioritizes the target with the least силы [Vibration:*Тряски*]\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>Если на цели нет [Vibration:*Тряски*],</color></mark></b></u> Базовая сила -5\n[WhenUse] Базовая сила +1 за каждые 2 [Vibration:*Тряски*] на цели (макс. 5)\n[BeforeAttack] <color=#ff6000><mark color=#ff000040><b><u>Если на цели нет [Vibration:*Тряски*],</color></mark></b></u> наносит -90% урона\n[DefeatDuel] Базовая сила -4\n[DefeatDuel] Урон, нанесённый этим скиллом не может застаггерить цель",
+          "level": "1",
+          "name": "Вы не пройдёте...!",
+          "desc": "Приоритизирует цели  с наименьшей силой [Vibration:*Тряски*]\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>Если на цели нет [Vibration:*Тряски*],</color></mark></b></u> Базовая сила -5\n[WhenUse] Базовая сила +1 за каждые 2 [Vibration:*Тряски*] на цели (макс. 5)\n[BeforeAttack] <color=#ff6000><mark color=#ff000040><b><u>Если на цели нет [Vibration:*Тряски*],</color></mark></b></u> наносит -90% урона\n[DefeatDuel] Базовая сила -4\n[DefeatDuel] Урон, нанесённый этим скиллом не может застаггерить цель",
           "coinlist": [
             {
               "coindescs": [
@@ -267,15 +266,15 @@
             }
           ]
         }
-      ]
+      ],
+      "id": "163807"
     },
     {
-      "id": 163808,
       "levelList": [
         {
-          "level": 1,
-          "name": "Mad Steed's Voidrender",
-          "desc": "Наносит +1% урона за каждые 1% missing <color=#ADFF2F>ХП</color> на себе (макс. 80%)\n[BeforeAttack] При 50% или меньше <color=#ADFF2F>ХП</color>, получает на +2 больше Вес атаки\n[BeforeAttack] Если Этот юнит не имеет [LegStrengthHorse], этот скилл наносит +120% урона; затем, получает 2 [Vulnerable] на следующий ход\n[DefeatDuel] Базовая сила -12\n[DefeatDuel] Наносит -80% урона и урон нанесённый этим скиллом не может застаггерить цель",
+          "level": "1",
+          "name": "Безумный опустошающий марш",
+          "desc": "Наносит +1% урона за каждые 1% потерянного <color=#ADFF2F>ХП</color> на себе (макс. 80%)\n[BeforeAttack] При 50% или меньше <color=#ADFF2F>ХП</color>, получает на +2 больше Вес атаки\n[BeforeAttack] Если Этот юнит не имеет [LegStrengthHorse], этот скилл наносит +120% урона; затем, получает 2 [Vulnerable] на следующий ход\n[DefeatDuel] Базовая сила -12\n[DefeatDuel] Наносит -80% урона и урон нанесённый этим скиллом не может застаггерить цель",
           "coinlist": [
             {
               "coindescs": [
@@ -328,14 +327,14 @@
             }
           ]
         }
-      ]
+      ],
+      "id": "163808"
     },
     {
-      "id": 163901,
       "levelList": [
         {
-          "level": 1,
-          "name": "Frontal Swirl (前旋斬)",
+          "level": "1",
+          "name": "Фронтальный вихрь",
           "desc": "[WhenUse] Сила монет +1 за каждые 5 [Laceration:*Кетчупа*] на цели (макс. 2)\n[WhenUse] Получает 1 [SipOfAlcoholJin]",
           "coinlist": [
             {
@@ -354,14 +353,14 @@
             }
           ]
         }
-      ]
+      ],
+      "id": "163901"
     },
     {
-      "id": 163902,
       "levelList": [
         {
-          "level": 1,
-          "name": "Way of the Open-throat Chugging (咽道酒)",
+          "level": "1",
+          "name": "Техника быстрого опохмеления",
           "desc": "[WhenUse] Сила монет +1 за каждые 5 [Laceration:*Кетчупа*] на цели (макс. 2)\n[WhenUse] Получает 1 [SipOfAlcoholJin]",
           "coinlist": [
             {
@@ -383,14 +382,14 @@
             }
           ]
         }
-      ]
+      ],
+      "id": "163902"
     },
     {
-      "id": 163903,
       "levelList": [
         {
-          "level": 1,
-          "name": "Waterfall (落酒)",
+          "level": "1",
+          "name": "Водопад",
           "desc": "[WhenUse] Если на цели есть 5+ [Laceration:*Кетчупа*], Сила монет +1\n[WhenUse] Базовая сила +1 за каждые счётчика [DrunkBlood] на цели (макс. 2)\n[WinDuel] Получает 1 [SipOfAlcoholJin]\n[DefeatDuel] Теряет 2 [SipOfAlcoholJin]",
           "coinlist": [
             {
@@ -428,14 +427,14 @@
             }
           ]
         }
-      ]
+      ],
+      "id": "163903"
     },
     {
-      "id": 163904,
       "levelList": [
         {
-          "level": 1,
-          "name": "Drunklaim (取)",
+          "level": "1",
+          "name": "Пьяное мастерство",
           "desc": "[WhenUse] Сила монет +1 за каждые 5 [Laceration:*Кетчупа*] на цели (макс. 2)\n[WhenUse] Базовая сила +1 за каждые [DrunkBlood] на цели (макс. 2)\n[WhenUse] При 3+ [SipOfAlcoholJin], Конвертирует все монеты в [SuperCoin:*Вечные монеты*]\n[DefeatDuel] Наносит -80% урона и урон нанесённый этим скиллом не может застаггерить цель",
           "coinlist": [
             {
@@ -464,14 +463,14 @@
             }
           ]
         }
-      ]
+      ],
+      "id": "163904"
     },
     {
-      "id": 163905,
       "levelList": [
         {
-          "level": 1,
-          "name": "True Decapitation Deathblow (眞鎭終斬)",
+          "level": "1",
+          "name": "Подлинный обезглавливающий размах",
           "desc": "[WhenUse] Сила монет +5 за каждые 6 [Laceration:*Кетчупа*] на цели (макс. 10)\n[WhenUse] Если на цели есть [DrunkBlood], Конвертирует все монеты в [SuperCoin:*Вечные монеты*]\n[DefeatDuel] Наносит -80% урона и урон нанесённый этим скиллом не может застаггерить цель",
           "coinlist": [
             {
@@ -492,27 +491,29 @@
             }
           ]
         }
-      ]
+      ],
+      "id": "163905"
     },
     {
-      "id": 163906,
       "levelList": [
         {
-          "level": 1,
-          "name": "Intoxicated Leaning (醉靠)",
-          "desc": "[WhenUse] Получает 100 Shield за каждые [SipOfAlcoholJin] на себе (макс. 500)\n[WhenUse] Если на цели есть [DrunkBlood], наносит 5 [Laceration:*Кетчупа*]",
+          "level": "1",
+          "name": "Опьянённое размышление",
+          "desc": "[WhenUse] Получает 100 щита за каждые [SipOfAlcoholJin] на себе (макс. 500)\n[WhenUse] Если на цели есть [DrunkBlood], наносит 5 [Laceration:*Кетчупа*]",
           "coinlist": [
-            {}
+            {
+              "coindescs": []
+            }
           ]
         }
-      ]
+      ],
+      "id": "163906"
     },
     {
-      "id": 163907,
       "levelList": [
         {
-          "level": 1,
-          "name": "Drunken Returning Strike (醉回攻)",
+          "level": "1",
+          "name": "Ответный пьяный удар",
           "desc": "[DuelCounter]\n[WhenUse] Наносит +20% урона за каждые [SipOfAlcoholJin] на себе (макс. 100%)\n[WhenUse] Если на цели есть [DrunkBlood], наносит +50% урона",
           "coinlist": [
             {
@@ -531,15 +532,15 @@
             }
           ]
         }
-      ]
+      ],
+      "id": "163907"
     },
     {
-      "id": 163908,
       "levelList": [
         {
-          "level": 1,
-          "name": "Ultimate True Decapitation Deathblow (眞-眞鎭終斬)",
-          "desc": "Prioritizes Jia Xichun\n[CantChangeTarget]\n[WhenUse] Если скорость этого юнита выше, чем у цели, Сила монет +1\n[WhenUse] Получает 1 [AttackUp] и 1 [Agility] на следующий ход за каждые [SipOfAlcoholJin] на себе (макс. 3)\n[WinDuel] Получает +7 Вес атаки",
+          "level": "1",
+          "name": "Решающий подлинный обезглавливающий размах",
+          "desc": "Приоритизирует Писюн\n[CantChangeTarget]\n[WhenUse] Если скорость этого юнита выше, чем у цели, Сила монет +1\n[WhenUse] Получает 1 [AttackUp] и 1 [Agility] на следующий ход за каждые [SipOfAlcoholJin] на себе (макс. 3)\n[WinDuel] Получает +7 Вес атаки",
           "coinlist": [
             {
               "coindescs": [
@@ -547,7 +548,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "Наносит +1% урона за каждые ([Laceration:*Кетчупа*] + счётчика [Laceration:*Кетчупа*]) на цели (макс. 100%)"
+                  "desc": "Наносит +1% урона за каждые (силу [Laceration:*Кетчупа*] + счётчика [Laceration:*Кетчупа*]) на цели (макс. 100%)"
                 },
                 {
                   "desc": "Наносит +10% урона за каждые [DrunkBlood] на цели (макс. 50%)"
@@ -556,26 +557,26 @@
                   "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 10 [Laceration:*Кетчупа*]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит (([DrunkBlood] на цели x 10)% финального урона этой монеты) урона Похотью"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит (([DrunkBlood] на цели x 10)% финального урона этой монеты) Похотливого Урона"
                 }
               ]
             }
           ]
         }
-      ]
+      ],
+      "id": "163908"
     },
     {
-      "id": 163909,
       "levelList": [
         {
-          "level": 1,
-          "name": "Drunken Decapitation Bladefall (落醉斬)",
+          "level": "1",
+          "name": "Рассекающее падение меча",
           "desc": "[WhenUse] Базовая сила +1 за каждые 5 [Breath:*Кумара*] на себе (макс. 2)\n[WhenUse] Если скорость этого юнита выше, чем у цели, Сила монет +1",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "Ultimate True Decapitation Deathblow (眞-眞鎭終斬) deals +20% урона"
+                  "desc": "Решающий подлинный обезглавливающий размах наносит +20% урона"
                 },
                 {
                   "desc": "[CriticalOnSucceedAttack] Повторно использует эту монету (5 раз макс.)"
@@ -584,15 +585,15 @@
             }
           ]
         }
-      ]
+      ],
+      "id": "163909"
     },
     {
-      "id": 163910,
       "levelList": [
         {
-          "level": 1,
-          "name": "Drunken Shadowwalking (醉影步)",
-          "desc": "[WhenUse] Базовая сила +6 за каждые 2 surviving ally (макс. 12)\n[OnSucceedEvade] Получает 3 [Breath:*Кумара*]\n[EndBattle] Получает +2 счётчика [Breath:*Кумара*]",
+          "level": "1",
+          "name": "Шаг пьяной тени",
+          "desc": "[WhenUse] Базовая сила +6 за каждые 2 выживших союзника (макс. 12)\n[OnSucceedEvade] Получает 3 [Breath:*Кумара*]\n[EndBattle] Получает +2 счётчика [Breath:*Кумара*]",
           "coinlist": [
             {
               "coindescs": [
@@ -603,7 +604,8 @@
             }
           ]
         }
-      ]
+      ],
+      "id": "163910"
     }
   ]
 }
