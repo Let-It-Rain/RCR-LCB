@@ -176,6 +176,75 @@
       "id": 502001,
       "name": "ПОМОГИ МНЕ ГОСПОДИ",
       "desc": "Начало хода: Получает 3 [Vulnerable]\nКонец хода: Даёт [BulletPropellantSpecial] Реактивному Сэму\n\nЕсли этот юнит убит, Реактивный Сэм получает 1 [Vulnerable] На следующий ход"
+    },
+    {
+      "id": 502101,
+      "name": "To fell a serpent, strike first при its head.",
+      "desc": "Every few turns, <color=#ff6000><mark color=#ff000040><b><u>использует скилл \"Make Ready for the Snake Hunt!\"</u></b></mark></color> на 1 surviving <color=#ff6000><mark color=#ff000040><b><u>Фурри фандом - Si</u></b></mark></color> ally\n\nTurn End of the said turn: Если the <color=#ff6000><mark color=#ff000040><b><u>targeted Фурри фандом - Si ally is defeated</u></b></mark></color>, Night Drifter gains 1 [DrunkTeacher]\n- Начало хода: Накладывает [DrunkTeaching] равный this unit's [DrunkTeacher] to each Sinner that не имеет [DrunkTeaching]\n\n<color=#ff6000><mark color=#ff000040><b><u>Если the Фурри фандом - Si unit targeted на the Night Drifter is not defeated, the said unit использует \"Serpentine Sweep\" Skill на следующий ход</u></b></mark></color>\n- Конец хода: Если the said Фурри фандом - Si unit is Staggered, it recovers from Stagger при the на следующий ход Start\n\nПри 60% <color=#ADFF2F>ХП</color> или меньше, enter a new Phase\n- Если этот юнит попал в стаггер, выходит из стаггера\n- [DrunkTeaching] gained in Phase 1 carries over to the next phase",
+      "flavor": "Is it hard to recall your training outside our lessons?"
+    },
+    {
+      "id": 502102,
+      "name": "River of Blooddrops (血滴成河)",
+      "desc": "Конец хода: Activates если при least 1 Sinner есть 10+ [Laceration:*Кетчупа*] \n\n- For each Sinner, у которого есть [Laceration:*Кетчупа*], Тратит 5 of their силы [Laceration:*Кетчупа*] чтобы нанести 1 [DrunkBlood] на данного грешника (3 раза за ход за грешника; не активируется for грешников that have макс. [DrunkBlood]; накладывает in descending order of силы [Laceration:*Кетчупа*])"
+    },
+    {
+      "id": 502103,
+      "name": "Night Drifter of the Drunken Palm - Former Ten Blades of the East",
+      "desc": "Получает -30% урона от [Combustion:*Изжоги*], [Laceration:*Кетчупа*], [Vibration:*Тряски*], и [Sinking:*Депрессии*]\n\n<color=#00BFFF>IQ</color> не drop below -15\n\nПолучает the Fixed Panic attribute\nКонец хода: При -15 <color=#00BFFF>IQ</color>, raise <color=#00BFFF>IQ</color> to 45"
+    },
+    {
+      "id": 502104,
+      "name": "Reflectrial",
+      "desc": "При 10+ Clashes against the same target, randomly получает или теряет Сила клеша на (current количество клешей / 10) (округляется вниз)"
+    },
+    {
+      "id": 502201,
+      "name": "Coiling in Wait",
+      "desc": "Prioritizes the Sinner with the lowest <color=#ADFF2F>ХП</color> (если <color=#ADFF2F>ХП</color> is equal among грешников, prioritizes the Sinner with the fastest Speed)\n\n<color=#ff6000><mark color=#ff000040><b><u>The target of the Night Drifter's \"Make Ready for the Snake Hunt!\" Skill</color></mark></b></u> uses \"Serpentine Sweep\" грешникам <color=#ff6000><mark color=#ff000040><b><u>на следующий ход</color></mark></b></u>",
+      "flavor": "The snake lies in wait for the opportunity to strike. One must sever its head before the moment arrives."
+    },
+    {
+      "id": 502202,
+      "name": "Heishou",
+      "desc": "Получает -30% урона от [Combustion:*Изжоги*], [Laceration:*Кетчупа*], [Vibration:*Тряски*], и [Sinking:*Депрессии*]\n\nПолучает the [PanicChangeLock] attribute\nКонец хода: Если этот юнит находится в панике, сбрасывает <color=#00BFFF>IQ</color> to 0"
+    },
+    {
+      "id": 502301,
+      "name": "River of Blooddrops (血滴成河)",
+      "desc": "Конец хода: Activates если при least 1 Sinner есть 10+ [Laceration:*Кетчупа*] \n\n- For each Sinner, у которого есть [Laceration:*Кетчупа*], Тратит 5 of their силы [Laceration:*Кетчупа*] чтобы нанести 1 [DrunkBlood] на данного грешника (3 раза за ход за грешника; не активируется for грешников that have макс. [DrunkBlood]; накладывает in descending order of силы [Laceration:*Кетчупа*])"
+    },
+    {
+      "id": 502302,
+      "name": "Night Drifter of the Drunken Palm - Former Ten Blades of the East",
+      "desc": "Получает -30% урона от [Combustion:*Изжоги*], [Laceration:*Кетчупа*], [Vibration:*Тряски*], и [Sinking:*Депрессии*]\n\n<color=#00BFFF>IQ</color> не drop below -15\n\nПолучает the Fixed Panic attribute\nКонец хода: При -15 <color=#00BFFF>IQ</color>, raise <color=#00BFFF>IQ</color> to 45"
+    },
+    {
+      "id": 502303,
+      "name": "Reflectrial",
+      "desc": "При 10+ Clashes against the same target, randomly получает или теряет Сила клеша на (current количество клешей / 10) (округляется вниз)"
+    },
+    {
+      "id": 502304,
+      "name": "A Fine Gourd of Wine",
+      "desc": "Начало хода: При макс. [SipOfAlcoholJin], Тратит 3 [SipOfAlcoholJin] для получения [DrunkAwakeningHard] и <color=#ff6000><mark color=#ff000040><b><u>хилит 10 <color=#00BFFF>IQ</color> за каждые 10% missing <color=#ADFF2F>ХП</color> на себе</u></b></mark></color>"
+    },
+    {
+      "id": 502305,
+      "name": "Plastered Sleep, Unrestrained Ripples [醉睡浪浪]",
+      "desc": "Начало битвы & Phase Transition: Хилит to 30 <color=#00BFFF>IQ</color> и <color=#ff6000><mark color=#ff000040><b><u>экипирует скилл \"Intoxicated Leaning (醉靠)\"</color></mark></b></u>\n\nПри 0 [DrunkShieldTurn], <color=#ff6000><mark color=#ff000040><b><u>экипирует скилл \"Intoxicated Leaning (醉靠)\"</color></mark></b></u>\n- The Shield from this Skill <color=#ff6000><mark color=#ff000040><b><u>действует до того, как the на следующий ход End after this Skill is used</color></mark></b></u>. Если Shield remains при the на следующий ход End, <color=#ff6000><mark color=#ff000040><b><u>this unit gains 1 [DrunkIntoxication] и Shield is removed</color></mark></b></u>\n- Если the Shield from this Skill is <color=#ff6000><mark color=#ff000040><b><u>fully broken</color></mark></b></u>, <color=#ff6000><mark color=#ff000040><b><u>заканчивает ход и this unit gains 2 [Vulnerable] на следующий ход</color></mark></b></u>\n\nЕсли Shield is removed или broken, this unit gains 3 [DrunkShieldTurn] и 1 [DrunkEmpty] на следующий ход\n\nTurn End of the turn this unit gains [DrunkEmpty]: Убирает [DrunkEmpty]; затем, на следующий ход, <color=#ff6000><mark color=#ff000040><b><u>fix this unit's Speed при 1, и prioritize Jia Xichun as the target of \"Ultimate True Decapitation Deathblow\"</color></mark></b></u>\n- <color=#ff6000><mark color=#ff000040><b><u>Если this Skill Целится на Jia Xichun, target cannot be redirected</color></mark></b></u>",
+      "flavor": "*swig* There is a certain poetry to it, for a name plucked from the air!"
+    },
+    {
+      "id": 40004401,
+      "name": "The Family Hierarch",
+      "desc": "This unit's <color=#00BFFF>IQ</color> is fixed при 45\n\n<color=#ff6000><mark color=#ff000040><b><u>The Night Drifter не target this unit except during certain patterns</u></b></mark></color>",
+      "flavor": "Listen well to this final word of advice, my pupil—my Lady Hierarch. Leaders of men come in many forms. Some lead but a small band with the bond of camaraderie. Others rally people around a common ideal или a creed. Others still bring their followers together through faith и religion.\n\nThen there are those who must shoulder больше чем anyone else. These are leaders who seek to bring order through the art of statecraft, as rulers of the land. Thus you must remember that as Family Hierarch, you shall be counted among those who rule."
+    },
+    {
+      "id": 40004402,
+      "name": "Plastered Sleep, Unrestrained Ripples - Spring [醉睡浪浪-春]",
+      "desc": "При первом выходе на поле боя, this unit gains Min и Макс. скорость +15, и equips <color=#ff6000><mark color=#ff000040><b><u>the \"Equilibrium of Breaths\" Skill</color></mark></b></u> additionally\n\nЕсли the Night Drifter есть equipped a Skill that gains <color=#ff6000><mark color=#ff000040><b><u>Shield</color></mark></b></u>, или если the Night Drifter already есть <color=#ff6000><mark color=#ff000040><b><u>Shield</color></mark></b></u>, equip <color=#ff6000><mark color=#ff000040><b><u>the \"Formbreaker\" Skill</color></mark></b></u>\n\nЕсли the Night Drifter <color=#ff6000><mark color=#ff000040><b><u>equips \"Ultimate True Decapitation Deathblow\"</color></mark></b></u>, fix this unit's Speed to 1, и equip <color=#ff6000><mark color=#ff000040><b><u>\"Plastered Sleep, Unrestrained Ripples\"</color></mark></b></u>"
     }
   ]
 }

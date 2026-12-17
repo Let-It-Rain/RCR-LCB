@@ -1019,6 +1019,622 @@
           ]
         }
       ]
+    },
+    {
+      "id": 502101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Frontal Swirl (前旋斬)",
+          "desc": "[WhenUse] Получает 5 [Breath:*Кумара*]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика [Laceration:*Кетчупа*]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Way of the Open-throat Chugging (咽道酒)",
+          "desc": "[WhenUse] Получает +3 счётчика [Breath:*Кумара*]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика [Laceration:*Кетчупа*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Waterfall (落酒)",
+          "desc": "[WhenUse] Финальная сила +1 за каждые 3 (силы [Breath:*Кумара*] на себе + сила [Laceration:*Кетчупа*] на цели) (макс. 3)\n[WhenUse] Получает 5 [Breath:*Кумара*]\n[DefeatDuel] Наносит -80% урона и урон нанесённый этим скиллом не может застаггерить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит +3 счётчика [Laceration:*Кетчупа*]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Drunklaim (取)",
+          "desc": "[WhenUse] Финальная сила +1 за каждые 3 (силы [Breath:*Кумара*] на себе + сила [Laceration:*Кетчупа*] на цели) (макс. 3)\n[DefeatDuel] Наносит -80% урона и урон нанесённый этим скиллом не может застаггерить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика [Laceration:*Кетчупа*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Наносит +1% урона за каждые ([Laceration:*Кетчупа*] + счётчика [Laceration:*Кетчупа*]) на цели (макс. 20%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Повторно использует эту монету один раз</color></mark></b></u> (Один раз за скилл)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "True Decapitation Deathblow (眞鎭終斬)",
+          "desc": "[WhenUse] Финальная сила +1 за каждые 3 (силы [Breath:*Кумара*] на себе + сила [Laceration:*Кетчупа*] на цели) (макс. 4)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>Если у главной цели есть [DrunkBlood]</color></mark></b></u>, Конвертирует все монеты в of this Skill to [SuperCoin:*Вечные монеты*]\n[DefeatDuel] Наносит -80% урона и урон нанесённый этим скиллом не может застаггерить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Наносит +1% урона за каждые ([Laceration:*Кетчупа*] + счётчика [Laceration:*Кетчупа*]) на главной цели (макс. 100%)"
+                },
+                {
+                  "desc": "Наносит +10% урона за каждые 1 [DrunkBlood] на цели (макс. 50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит (([DrunkBlood] на цели x 5)% финального урона этой монеты) урона Похотью"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Drunken Shadowwalking (醉影步)",
+          "desc": "[WhenUse] Базовая сила +3 <color=#ff6000><mark color=#ff000040><b><u>за каждые other surviving ally</color></mark></b></u> (макс. 12)\n[OnSucceedEvade] Получает 3 [Breath:*Кумара*]\n[EndBattle] Получает +2 счётчика [Breath:*Кумара*]",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Make Ready for the Snake Hunt!",
+          "desc": "[SupportAlly]\nЦелится на the <color=#ff6000><mark color=#ff000040><b><u>Фурри фандом - Si</color></mark></b></u> ally with the lowest <color=#ADFF2F>ХП</color> (отменяет этот скилл если there is no target)\n[CantChangeTarget]\n[EndSkill] Если цель - Союзник, <color=#ff6000><mark color=#ff000040><b><u>накладывает 5 [Vulnerable] to the target</color></mark></b></u>",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Frontal Swirl (前旋斬)",
+          "desc": "[WhenUse] Финальная сила +1 за каждые 3 (силы [Breath:*Кумара*] на себе + сила [Laceration:*Кетчупа*] на цели) (макс. 4)\n[WhenUse] Получает 1 [SipOfAlcoholJin]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика [Laceration:*Кетчупа*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Waterfall (落酒)",
+          "desc": "[WhenUse] Финальная сила +1 за каждые 3 (силы [Breath:*Кумара*] на себе + сила [Laceration:*Кетчупа*] на цели) (макс. 4)\n[WhenUse] Получает 1 [SipOfAlcoholJin]\n[DefeatDuel] Наносит -80% урона и урон нанесённый этим скиллом не может застаггерить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит +3 счётчика [Laceration:*Кетчупа*]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Drunklaim (取)",
+          "desc": "[WhenUse] Финальная сила +1 за каждые 3 (силы [Breath:*Кумара*] на себе + сила [Laceration:*Кетчупа*] на цели) (макс. 4)\n[WhenUse] Получает 1 [SipOfAlcoholJin]\n[DefeatDuel] Наносит -80% урона и урон нанесённый этим скиллом не может застаггерить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика [Laceration:*Кетчупа*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Наносит +1% урона за каждые (силы [Laceration:*Кетчупа*] + счётчика [Laceration:*Кетчупа*]) на цели (макс. 40%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Повторно использует эту монету один раз</color></mark></b></u> (Один раз за скилл)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502304,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "True Decapitation Deathblow (眞鎭終斬)",
+          "desc": "[WhenUse] Финальная сила +1 за каждые 3 (силы [Breath:*Кумара*] на себе + сила [Laceration:*Кетчупа*] на цели) (макс. 6)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>Если у главной цели есть [DrunkBlood]</color></mark></b></u>, Конвертирует все монеты в of this Skill to [SuperCoin:*Вечные монеты*]\n[DefeatDuel] Наносит -80% урона и урон нанесённый этим скиллом не может застаггерить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Наносит +1% урона за каждые ([Laceration:*Кетчупа*] + счётчика [Laceration:*Кетчупа*]) на главной цели (макс. 100%)"
+                },
+                {
+                  "desc": "Наносит +10% урона за каждые 1 [DrunkBlood] на цели (макс. 50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит (([DrunkBlood] на цели x 5)% финального урона этой монеты) урона Похотью"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502305,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ultimate True Decapitation Deathblow (眞-眞鎭終斬)",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>This Skill prioritizes Jia Xichun</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>During the turn this unit есть this Skill equipped, получает 1 [ResultReduction] при получении удара на Attack Skills (макс. 7)</color></mark></b></u>\n[WhenUse] Если у этого юнита есть [DrunkIntoxication], Финальная сила +1 и наносит +30% урона\n[DefeatDuel] Наносит -80% урона и урон нанесённый этим скиллом не может застаггерить цель\n[EndSkill] Убирает this unit's [DrunkIntoxication] и end the current turn",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Наносит +1% урона за каждые ([Laceration:*Кетчупа*] + счётчика [Laceration:*Кетчупа*]) на главной цели (макс. 100%)"
+                },
+                {
+                  "desc": "Наносит +10% урона за каждые 1 [DrunkBlood] на цели (макс. 50%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 10 [Laceration:*Кетчупа*]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит (([DrunkBlood] на цели x 10)% финального урона этой монеты) урона Похотью"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502306,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Intoxicated Leaning (醉靠)",
+          "desc": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>Получает 1300 Shield</u></b></mark></color> и Убирает [DrunkShieldTurn]\n(щит, полученный from этот эффект не expire в конце хода)\n[WhenUse] Получает 6 силы [Breath:*Кумара*] и +6 счётчика [Breath:*Кумара*]",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502307,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Drunken Returning Strike (醉回攻)",
+          "desc": "[DuelCounter]\n[WhenUse] Если на цели есть [DrunkBlood], наносит +50% урона",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 [SlashResistDown] на следующий ход"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит (([DrunkBlood] на цели x 5)% финального урона этой монеты) урона Похотью"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Elongating Arm (伸長腕)",
+          "desc": "[WhenUse] Финальная сила +1 за каждые 6 (силы [Breath:*Кумара*] на себе + сила [Burst:*Зелёнки*] на цели) (макс. 2)\n[WhenUse] Получает +4 счётчика [Breath:*Кумара*]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 [Burst:*Зелёнки*]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если на цели есть [BurstPoison], наносит +2 счётчика [Burst:*Зелёнки*]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Gnawing Serpent Arm (蛇噛腕)",
+          "desc": "[WhenUse] Финальная сила +1 за каждые 6 (силы [Breath:*Кумара*] на себе + сила [Burst:*Зелёнки*] на цели) (макс. 3)\n[WhenUse] Получает 4 силы [Breath:*Кумара*]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит +3 счётчика [Burst:*Зелёнки*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Если на цели есть [BurstPoison], наносит 2 [Burst:*Зелёнки*]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Serpent's Shadowed Puncture (陰擊貫蛇)",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>Если у этого юнита есть [SnakeStance] и target есть [BurstPoison], this Skill becomes an Unclashable Skill</color></mark></b></u>\n[WhenUse] Финальная сила +2 за каждые 6 (силы [Breath:*Кумара*] на себе + сила [Burst:*Зелёнки*] на цели) (макс. 10)\n[WinDuel] Наносит +2 счётчика [Burst:*Зелёнки*] и получает +2 счётчика [Breath:*Кумара*]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Наносит +25% урона за каждые [SnakeStance] на себе (макс. 50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 8 [Burst:*Зелёнки*]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Тратит 3 [BurstPoison] за каждые [SnakeStance] на себе"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит [BurstPoison]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502204,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Observe for a Chance",
+          "desc": "[CanDuelGuard]\n[StartBattle] Получает 3 [SnakeStance] (Один раз за скилл)\n[WhenUse] Финальная сила +1 за каждые 4 [Burst:*Зелёнки*] на цели (макс. 2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502205,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Serpentine Sweep",
+          "desc": "[WhenUse] Финальная сила +1 и наносит +15% урона за каждые 4 общая сумма силы [Burst:*Зелёнки*] на всех целях (макс. 5 / 75%)\n[DefeatDuel] Наносит -75% урона и урон нанесённый этим скиллом не может застаггерить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика [Burst:*Зелёнки*]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 15 [Burst:*Зелёнки*]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит [BurstPoison]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] тратит все [BurstPoison] на цели"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004401,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Equilibrium of Breaths [調息]",
+          "desc": "[WhenUse] Наносит +2 счётчика [Burst:*Зелёнки*]\n[WhenUse] Накладывает 5 [Breath:*Кумара*] и +3 счётчика [Breath:*Кумара*] on Все грешники",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 6 [Burst:*Зелёнки*]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004402,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Might in Accord [助力]",
+          "desc": "[SupportAlly]\n[CantChangeTarget]\nThis Skill Целится на <color=#ff6000><mark color=#ff000040><b><u>the Sinner with the earliest Deployment order that is not immobilized[TabExplain]</color></mark></b></u>\n[EndSkill] Если цель является союзником, накладывает 2 [AttackDmgUp] и 3 [AttackUp] ",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004403,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Formbreaker [破毀]",
+          "desc": "[WhenUse] Наносит +2 счётчика [Burst:*Зелёнки*]\n[WhenUse] Накладывает 5 [Breath:*Кумара*] и +3 счётчика [Breath:*Кумара*] on Все грешники",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 6 [Burst:*Зелёнки*]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 [VulnerableShieldChun]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004404,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Plastered Sleep, Unrestrained Ripples [醉睡浪浪]",
+          "desc": "[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>This Skill Целится на the Night Drifter</color></mark></b></u>\n[WhenUse] Наносит +2 счётчика [Burst:*Зелёнки*]\n[WhenUse] Получает 10 [Breath:*Кумара*] и +2 счётчика [Breath:*Кумара*]\n[StartDuel] This unit есть 100% шанс выбросить орла",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 7 [Burst:*Зелёнки*] и +2 счётчика [Burst:*Зелёнки*]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 [Vulnerable] на следующий ход"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Наносит +300% урона"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
