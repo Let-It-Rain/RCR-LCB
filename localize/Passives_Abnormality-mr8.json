@@ -241,6 +241,116 @@
       "name": "Lingering Dampness",
       "desc": "получает меньше <color=#ADFF2F>ХП</color> и <color=#00BFFF>IQ</color> урона от <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color>, <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>, <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>, <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>, и <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>; -50% к повышению порога стаггера от <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>\n\nТип паники этого юнита не изменяется от эффектов, меняющих панику\nКонец хода: Если этот юнит находится в панике, <color=#00BFFF>IQ</color> возвращается на 0",
       "flavor": "Aquarium Sisyphe is gone, yet this body still retains a faint trace of the water from those days—moisture, у которого есть not yet turned to thread."
+    },
+    {
+      "id": 164101,
+      "name": "The Battle Continues",
+      "desc": "Start this Encounter with 45 SP"
+    },
+    {
+      "id": 164102,
+      "name": "Reaping Raw Hide: Original Sin Style",
+      "desc": "Turn Start: When there are 2 or fewer Tanned Prisoners on the field, gain additional Slot\nTurn End: Gain 1 [AttackDmgUp] next turn for every <color=#ff6000><mark=#ff000040><b><u>Tanned Prisoner on the field</u></b></mark></color>",
+      "flavor": "The transgressor's hide is torn away, and the sin clinging to it is scraped clean, leaving only the hide to be harvested."
+    },
+    {
+      "id": 164610,
+      "name": "Intimidating Bulk",
+      "desc": "Take -2% final damage for every 1 [UnresolvedFeelings] on self (max -60%)"
+    },
+    {
+      "id": 164302,
+      "name": "L'Extimité",
+      "desc": "Encounter Start: Apply [BuffetScruple] on all enemies (including Backup Units)\n\nOn Skill Use, <color=#ff6000><mark=#ff000040><b><u>if target has [BuffetScruple]</u></b></mark></color>, lose 10 SP",
+      "flavor": "... You're there at the very edge of my body, and yet somehow, you are also rooted in the deepest part of me.",
+      "summary": "Lose SP"
+    },
+    {
+      "id": 164303,
+      "name": "Le Moi",
+      "desc": "When the Sinner who has [BuffetScruple] wins a Clash against a certain Skill, <color=#ff6000><mark=#ff000040><b><u>The Crimson God gains 1 [BuffetDream]</u></b></mark></color>\nWhen The Crimson God reaches 5 [BuffetDream] Stacks, it gains a new pattern; winning the Clash against the Skill in that new pattern will win the Encounter\n\nRaise max Potency and Count cap for [Combustion], [Laceration], [Vibration], [Burst], and [Sinking] to 50 and 15, respectively\n\nTake -50% HP and SP damage from [Combustion], [Laceration], [Vibration], [Burst], and [Sinking]\n- Fixed Panic\n- Turn End: If this unit is in Panic, SP becomes 0\n\nTake -70% final damage; damage reduction decreases by 8% for every [BuffetDream]",
+      "flavor": "I saw my reflection in the water. My body, it's been... completed..."
+    },
+    {
+      "id": 164305,
+      "name": "La Jouissance phallique",
+      "desc": "Turn Start: If this unit does not have [BuffetRouge] and is at 15+ [ChargeRouge] Count, consume all [ChargeRouge] Count and gain up to max [BuffetRouge] Stack; then, heal 2 SP for every [ChargeRouge] Count consumed\n\nOn Skill Use, if this unit does not have [BuffetRouge] and is at 10+ [ChargeRouge] Count, consume 10 [ChargeRouge] Count to gain Coin Power +2",
+      "flavor": "There are conditions to tasting the pleasures of life, and as it is with all things conditional, this carnal pleasure is fated to fail.\n\nThe stipulated limits and end have deemed it so.",
+      "summary": "Consume Pulsation Count to gain Coin Power"
+    },
+    {
+      "id": 164701,
+      "name": "Vicarius Dei",
+      "desc": "Take -50% damage from [Combustion], [Laceration], [Vibration], [Burst], and [Sinking]\n\nApply the [PanicChangeLock] effect\nTurn End: If this unit is in Panic, change SP to 30\n\nEncounter Start:\n- Change SP to 30\n- Gain 2 [UnstableConnection]\n\nUse a powerful Skill every 3 turns\n- During that turn, when hit by a Sinner, gain 1 [ParryingResultDown] (once per Sinner)\n\nWhen this unit's HP drops to 1 or below, enter a new Phase",
+      "flavor": "The Vicar of the Obsidian God who visits punishment upon those who have gone astray.",
+      "summary": "Use a powerful Skill every 3 turns\nAt 1 or lower HP, enter a new phase\nTake less damage from [Combustion], [Laceration], [Vibration], [Burst], and [Sinking]"
+    },
+    {
+      "id": 164702,
+      "name": "Hallowed Candles of Retribution",
+      "desc": "Turn Start: <color=#ff6000><mark=#ff000040><b><u>Summon 2 Candle of Retribution</u></b></mark></color>\n- Summon <color=#ff6000><mark=#ff000040><b><u>+1 more Candle of Retribution</u></b></mark></color> at Turn Start with every passing turn\n- Up to 4 Candles of Retribution can exist simultaneously on the field\n\nEvery time a Candle of Retribution is destroyed, the Warden gains 1 [Vulnerable]\n\nOn Skill Use:\n- <color=#ff6000><mark=#ff000040><b><u>If the main target has 1 Speed, convert all Coins on this unit's Skill into [SuperCoin]s, gain Final Power +2, and deal +100% damage</u></b></mark></color>\n- If there are no Candles of Retribution on the field, Clash Power -1",
+      "flavor": "The candle that smites those sinful ones who dare defy the fate allotted by the department store.",
+      "summary": "Summon Candle of Retribution every turn, gain [Vulnerable] when Candle is destroyed\nIf the main target has 1 Speed, strengthen the Skill"
+    },
+    {
+      "id": 164704,
+      "name": "Perfect Conservation",
+      "desc": "Encounter Start: <color=#ff6000><mark=#ff000040><b><u>Gain 3 [ChargeNoir] Potency</u></b></mark></color>\n\nGain 1 [ChargeNoir] Potency for every 10 cumulative [ChargeNoir] Count this unit consumes in this Encounter\n\nTurn Start: At fewer than 10 [ChargeNoir] Count, gain +5 [ChargeNoir] Count\n\nThe \"Turn End: Lose 1 Count\" effect on [ChargeNoir] does not trigger",
+      "flavor": "Within the Sisyphe System, conservation itself is preserved perfectly.",
+      "summary": "Gain [ChargeNoir] Potency when consuming [ChargeNoir] Count cumulatively\n[ChargeNoir] Count is not lost at Turn End\nEncounter Start: Gain [ChargeNoir] Potency"
+    },
+    {
+      "id": 164711,
+      "name": "... Impossible!",
+      "desc": "Turn Start: Random Sinners gain [GoldenHideWarderFirstPhase] and [GoldenFabricWarderFirstPhase]",
+      "flavor": "\"That which betokeneth stillness and change... is reserved for none but God...!!\"",
+      "summary": "Random Sinners gain [GoldenHideWarderFirstPhase] and [GoldenFabricWarderFirstPhase] every turn"
+    },
+    {
+      "id": 164804,
+      "name": "Perfect Conservation",
+      "desc": "Gain 1 [ChargeNoir] Potency for every 10 cumulative [ChargeNoir] Count this unit consumes in this Encounter\n\nFirst Turn Start after Phase change: At fewer than 5 [ChargeNoir] Potency, <color=#ff6000><mark=#ff000040><b><u>gain [ChargeNoir] Potency up to 5</u></b></mark></color>; then, gain <color=#ff6000><mark=#ff000040><b><u>[Vulnerable]</u></b></mark></color> equal to [ChargeNoir] Potency gained for the rest of the Phase\n\nTurn Start: At fewer than 10 [ChargeNoir] Count, gain +5 [ChargeNoir] Count\n\nThe \"Turn End: Lose 1 Count\" effect on [ChargeNoir] does not trigger\n\n[ChargeNoir] Count max cap +5\n- At 10+ [ChargeNoir] Potency, [ChargeNoir] Count max cap +10 instead",
+      "flavor": "Within the Sisyphe System, conservation itself is preserved perfectly.",
+      "summary": "Gain [ChargeNoir] Potency when consuming [ChargeNoir] Count cumulatively\n[ChargeNoir] Count is not lost at Turn End\nFirst Turn after Phase change: Gain [ChargeNoir] Potency up to 5, and gain [Vulnerable] by [ChargeNoir] Potency gained"
+    },
+    {
+      "id": 164904,
+      "name": "Perfect Conservation",
+      "desc": "Gain 1 [ChargeNoir] Potency for every 10 cumulative [ChargeNoir] Count this unit consumes in this Encounter\n\nFirst Turn Start after Phase change: At fewer than 10 [ChargeNoir] Potency, <color=#ff6000><mark=#ff000040><b><u>gain [ChargeNoir] Potency up to 10</u></b></mark></color>; then, gain <color=#ff6000><mark=#ff000040><b><u>[Vulnerable]</u></b></mark></color> equal to [ChargeNoir] Potency gained for the rest of the Phase (once per Encounter)\n\nTurn Start: At fewer than 10 [ChargeNoir] Count, gain +5 [ChargeNoir] Count\n\nThe \"Turn End: Lose 1 Count\" effect on [ChargeNoir] does not trigger\n\n[ChargeNoir] Count max cap +10",
+      "flavor": "Within the Sisyphe System, conservation itself is preserved perfectly.",
+      "summary": "Gain [ChargeNoir] Potency when consuming [ChargeNoir] Count cumulatively\n[ChargeNoir] Count is not lost at Turn End\nFirst Turn after Phase change: Gain [ChargeNoir] Potency up to 10, and gain [Vulnerable] by [ChargeNoir] Potency gained (once per Encounter)"
+    },
+    {
+      "id": 164801,
+      "name": "As Ordained by the Rule of Conservation",
+      "desc": "Take -50% damage from [Combustion], [Laceration], [Vibration], [Burst], [Sinking]\n\nGain the effects of [PanicChangeLock]; If this unit is Panicked at Turn End, reset SP to 30\n\nFirst Turn Start: Gain the following effects:\n- Change SP to 45\n- Gain 100 [SpreadingVoiceSecondPhase] and 3 [LeaderVoiceSecondPhase]\n- [ChargeNoir] Potency and Count from the previous Phase carries over",
+      "summary": "[PanicChangeLock]\n[ChargeNoir] Potency and Count carries over from the previous Phase\nTake less damage from [Combustion], [Laceration], [Vibration], [Burst], and [Sinking]"
+    },
+    {
+      "id": 164802,
+      "name": "Dies Irae",
+      "desc": "Turn Start: If this unit has [SpreadingVoiceSecondPhase], gain a new pattern and use a <color=#ff6000><mark=#ff000040><b><u>powerful Skill, \"Judgment... Sentencing... Condemnation!\"</u></b></mark></color>\n- Min & Max Speed +20 for the turn\n- <color=#ff6000><mark=#ff000040><b><u>If the Warden loses the Clash</u></b></mark></color> while in this pattern, gain a changed pattern next turn, and <color=#ff6000><mark=#ff000040><b><u>use a powerful Skill, \"Death Unto the Condemned\"</u></b></mark></color>\n\nEvery time [SpreadingVoiceSecondPhase] and [EncompassingVoiceSecondPhase] are converted, <color=#ff6000><mark=#ff000040><b><u>heal 45 SP</u></b></mark></color> and <color=#ff6000><mark=#ff000040><b><u>gain 1 [LeaderVoiceSecondPhase]</u></b></mark></color>\n\nAt 1 or lower HP, enter a new Phase",
+      "flavor": "They who have failed to atone through punishment shall perish on the Day of Judgment.",
+      "summary": "Use a powerful Skill if this unit has [SpreadingVoiceSecondPhase]\nOn Clash Lose in this pattern, use \"Death Unto the Condemned\" next turn"
+    },
+    {
+      "id": 164901,
+      "name": "\"As Ordained by the Rule of Conservation\"",
+      "desc": "<color=#ff6000><mark=#ff000040><b><u>At 10+ Clashes</u></b></mark></color>, the said Skill <color=#ff6000><mark=#ff000040><b><u>gains Clash Power by (Clash Count)</u></b></mark></color>\n\nFor [Combustion], [Laceration], [Vibration], [Burst], [Sinking]:\n- <color=#ff6000><mark=#ff000040><b><u>Max Potency cap: 50\n- Max Count cap: 15</u></b></mark></color>\n- Take -75% damage from above effects\n\nApply the [PanicChangeLock] effect, and <color=#ff6000><mark=#ff000040><b><u>this unit's SP does not drop below 0</u></b></mark></color>\n\nFirst Turn Start after entry:\n- Change SP to 45\n- Gain 100 [SpreadingVoiceThirdPhase] and 3 [LeaderVoiceThirdPhase] (once per Encounter)\n- [ChargeNoir] Potency and Count carry over from the preceding Phase",
+      "summary": "At 10+ Clash Count, gain Clash Power\nTake less damage from [Combustion], [Laceration], [Vibration], [Burst], and [Sinking]"
+    },
+    {
+      "id": 164902,
+      "name": "\"Dies Irae\"",
+      "desc": "Turn Start: If this unit has [SpreadingVoiceThirdPhase], gain a new pattern and use a <color=#ff6000><mark=#ff000040><b><u>powerful Skill, \"Do you seriously mean to break the Sisyphe System?\"</u></b></mark></color>\n- Min & Max Speed +20 for the turn\n- <color=#ff6000><mark=#ff000040><b><u>If the Chaplain loses the Clash</u></b></mark></color> while in this pattern, gain a changed pattern next turn, and <color=#ff6000><mark=#ff000040><b><u>use a powerful Skill, \"Systemwide Ban\"</u></b></mark></color>\n\nEvery time [SpreadingVoiceThirdPhase] and [EncompassingVoiceThirdPhase] are converted, <color=#ff6000><mark=#ff000040><b><u>heal 45 SP</u></b></mark></color> and <color=#ff6000><mark=#ff000040><b><u>gain 1 [LeaderVoiceThirdPhase]</u></b></mark></color>",
+      "flavor": "If getting punished still wasn't enough to make you reflect, then I guess it's time for judgment. Enough to kill you, that is.",
+      "summary": "Use a powerful Skill if this unit has [SpreadingVoiceThirdPhase]\nOn Clash Lose in this pattern, use \"Systemwide Ban\" next turn"
+    },
+    {
+      "id": 165002,
+      "name": "Sin Aflame",
+      "desc": "Gain max HP equal to 1% of The Warden's max HP\n\nWhen this unit is sub-targeted by a Sinner's Skill, take -50% damage from the said Skill\n\nUpon defeat:\n- Give 1 E.G.O resource for all Affinities\n- The last Sinner to attack this unit heals 5 SP\n  · If the said Sinner has [Binding], heal 10 SP instead\n  · If the \"last Sinner\" to attack this unit cannot be determined, above effects activate for the Sinner that has the lowest SP",
+      "summary": "Take less damage when sub-targeted\nOn death, give E.G.O resource; heal attacker's SP\nGain max HP based on The Warden's max HP"
     }
   ]
 }
