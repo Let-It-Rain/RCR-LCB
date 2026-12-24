@@ -2,83 +2,83 @@
   "dataList": [
     {
       "id": 835001,
-      "name": "Запас борщу",
-      "desc": "В начале хода получает эффекты в зависимости от <sprite name=\"KeptBlood\"><color=#f8c200><u><link=\"KeptBlood\"><noparse>Накопленной крови</noparse></link></u></color>:\n- При 5 и менее <sprite name=\"KeptBlood\"><color=#f8c200><u><link=\"KeptBlood\"><noparse>Накопленной крови</noparse></link></u></color> получает на следующий ход по 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\"><noparse>Связыванию</noparse></link></u></color>, 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\"><noparse>Уязвимости</noparse></link></u></color> и 1 <sprite name=\"AttackDown\"><color=#e30000><u><link=\"AttackDown\"><noparse>Понижению уровня сваги</noparse></link></u></color> за каждую надостающую до 5 единицу <sprite name=\"KeptBlood\"><color=#f8c200><u><link=\"KeptBlood\"><noparse>Накопленной крови</noparse></link></u></color>;\n- Если же более 5 <sprite name=\"KeptBlood\"><color=#f8c200><u><link=\"KeptBlood\"><noparse>Накопленной крови</noparse></link></u></color>, то каждый ход получает по 2 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\"><noparse>Повышения уровня сваги</noparse></link></u></color> и 2 <sprite name=\"DefenseUp\"><color=#f8c200><u><link=\"DefenseUp\"><noparse>Повышения уровня жирности</noparse></link></u></color> за каждую единицу <sprite name=\"KeptBlood\"><color=#f8c200><u><link=\"KeptBlood\"><noparse>Накопленной крови</noparse></link></u></color> после 5."
+      "name": "Скопившаяся кровь",
+      "desc": "Получает следующие эффекты в конце хода в зависимости от значения [KeptBlood:`Накопленной крови`]:\n- При 5 и менее: получает на следующий ход 1 [Binding:`Связывание`], 1 [Vulnerable:`Уязвимость`] и 1 [AttackDown:`Понижение уровня атаки`] за каждую единицу [KeptBlood:`Накопленной крови`] ниже 6;\n- При более чем 5: получает на следующий ход 2 [AttackUp:`Повышения уровня атаки`] и 2 [DefenseUp:`Повышения уровня защиты`] за каждую единицу [KeptBlood:`Накопленной крови`] после 5."
     },
     {
       "id": 835002,
-      "name": "Треба зберігати борщ",
-      "desc": "Когда <sprite name=\"KeptBlood\"><color=#f8c200><u><link=\"KeptBlood\"><noparse>Накопичений борщ</noparse></link></u></color> кончается, меняет поведение:\n- При использовании атаки 「Я же... принц... сего шествия!..」, скорость Кассетти фиксируется на 10."
+      "name": "Нужно удержать кровь",
+      "desc": "Меняет поведение, когда [KeptBlood:`Накопленная кровь`] кончается впервые за битву."
     },
     {
       "id": 835003,
-      "name": "Біснування принца",
-      "desc": "При достижении 30% от максимальных ОЗ предаётся <sprite name=\"BloodyCrave\"><color=#f8c200><u><link=\"BloodyCrave\"><noparse>Кровавой жажде</noparse></link></u></color>."
+      "name": "Беснования принца",
+      "desc": "Предаётся [BloodyCrave:`Кровавой жажде`] при падении <color=#00ff9c>ОЗ</color> до 30%."
     },
     {
       "id": 835004,
-      "name": "Глефа з застиглого борщу",
-      "desc": "Выбирает целью противника с наибольшей суммой силы и счётчика <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>.\n\nЕсли на цели есть <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> в момент удара, восстанавливает 2% от максимальных ОЗ."
+      "name": "Глефа из застывшей крови",
+      "desc": "Выбирает приоритетной целью противника с наибольшей суммой силы и счётчика [Laceration:`Кровотечения`].\n\nЕсли на цели есть [Laceration:`Кровотечение`] в момент удара, то восстанавливает 2% от максимальных <color=#00ff9c>ОЗ</color>."
     },
     {
       "id": 835005,
-      "name": "Гематофаг - Згортка",
-      "desc": "Пока имеется <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> на себе:\n- Получает 1 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\"><noparse>Повышение уровня сваги</noparse></link></u></color> и 1 <sprite name=\"DefenseUp\"><color=#f8c200><u><link=\"DefenseUp\"><noparse>Повышение уровня жирности</noparse></link></u></color> за каждые 5 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>; (До 10)\n- Получает 1 <sprite name=\"ParryingResultUp\"><color=#f8c200><u><link=\"ParryingResultUp\"><noparse>Повышение силы в столкновении</noparse></link></u></color> за каждые 10 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>; (До 5)\n- Получает на 50% меньше урона от <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>."
+      "name": "Кровожадство - свёртывание крови",
+      "desc": "Если в начале хода на себе есть [Laceration:`Кровотечение`]:\n- Получает 1 [AttackUp:`Повышение уровня атаки`] и 1 [DefenseUp:`Повышение уровня защиты`] за каждые 5 [Laceration:`Кровотечения`]; (До 10)\n- Получает 1 [ParryingResultUp:`Повышение силы в столкновении`] за каждые 10 [Laceration:`Кровотечения`]. (До 5)\n\nПолучает на 50% меньше урона от [Laceration:`Кровотечения`]. (Округляется вниз)"
     },
     {
       "id": 9014501,
-      "name": "Застигання борщу",
-      "desc": "При получении удара свой счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> повышается на 1.\n\nВ конце хода тратит 3 единицы счётчика <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> для получения 1 <sprite name=\"HardenedBlood\"><color=#f8c200><u><link=\"HardenedBlood\"><noparse>Застывшей крови</noparse></link></u></color>."
+      "name": "Застывание крови",
+      "desc": "Счётчик своего [Laceration:`Кровотечения`] повышается на 1 при получении удара.\n\nКонец хода: тратит 3 единицы счётчика своего [Laceration:`Кровотечения`] для получения 1 [HardenedBlood:`Застывшей крови`]."
     },
     {
       "id": 9014502,
-      "name": "Жага борщу",
-      "desc": "Выбирает целью противников с <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупом</noparse></link></u></color>.\n\nЕсли не удалось нанести урона в течение хода, получает 2 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\"><noparse>Уязвимости</noparse></link></u></color> и 2 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\"><noparse>Повышения уровня сваги</noparse></link></u></color> на следующий ход."
+      "name": "Жажда крови",
+      "desc": "Выбирает приоритетной целью противников с [Laceration:`Кровотечением`].\n\nЕсли не удалось нанести урон в течение хода, получает 2 [Vulnerable:`Уязвимости`] и 2 [AttackUp:`Повышения уровня атаки`] на следующий ход."
     },
     {
       "id": 9014503,
-      "name": "Висмоктування борщу",
-      "desc": "Получает на 10% меньше урона от <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>.\n\nВосстанавливает ОЗ на 10% от урона, наносимого целям с <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупом</noparse></link></u></color>."
+      "name": "Высасывание крови",
+      "desc": "Получает на 10% меньше урона от [Laceration:`Кровотечения`]. (Округляется вниз)\n\nВосстанавливает <color=#00ff9c>ОЗ</color> на 10% от урона, наносимого целям с [Laceration:`Кровотечением`]."
     },
     {
       "id": 9014801,
-      "name": "Завзяте висмоктування борщу",
-      "desc": "Получает на 20% меньше урона от <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>.\n\nВосстанавливает ОЗ на 15% от урона, наносимого целям с <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупом</noparse></link></u></color>."
+      "name": "Упорное высасывание крови",
+      "desc": "Получает на 20% меньше урона от [Laceration:`Кровотечения`]. (Округляется вниз)\n\nВосстанавливает <color=#00ff9c>ОЗ</color> на 15% от урона, наносимого целям с [Laceration:`Кровотечением`]."
     },
     {
       "id": 9014802,
-      "name": "Витік енергії",
-      "desc": "Если атаковавший использовал навык, который повышает счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color>, то отдаёт ему 1 единицу своего счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color> после удара. (Один раз  за навык)"
+      "name": "Утечка энергии",
+      "desc": "Если атакующий использует навык, который повышает счётчик своего [Charge:`Заряда`], то отдаёт ему 1 единицу счётчика своего [Charge:`Заряда`] при получении удара. (Единожды за навык атакующего)"
     },
     {
       "id": 9015101,
-      "name": "Потік борщу до мозку",
-      "desc": "Получает на 30% меньше урона от <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>. \n\nВосстанавливает ОЗ на 15% от урона, наносимого целям с <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупом</noparse></link></u></color>."
+      "name": "Поток крови к мозгу",
+      "desc": "Получает на 30% меньше урона от [Laceration:`Кровотечения`]. (Округляется вниз)\n\nВосстанавливает <color=#00ff9c>ОЗ</color> на 15% от урона, наносимого целям с [Laceration:`Кровотечением`]."
     },
     {
       "id": 9015102,
-      "name": "Протез моделі L37",
-      "desc": "Получает 1 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\"><noparse>Понижение силы атаки</noparse></link></u></color>, если свой счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color> ниже 5 в начале хода.\n\nЕсли свой счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color> более 5 в начале хода, получает 2 <sprite name=\"ParryingResultUp\"><color=#f8c200><u><link=\"ParryingResultUp\"><noparse>Повышения силы в столкновении</noparse></link></u></color>"
+      "name": "Протез модели L37",
+      "desc": "Начало хода:\n- Если счётчик своего [Charge:`Заряда`] ниже 5, получает 1 [Reduction:`Понижение силы атаки`];\n- Если счётчик своего [Charge:`Заряда`] равен 5 и более, получает 2 [ParryingResultUp:`Повышения силы в столкновении`]."
     },
     {
       "id": 9015201,
-      "name": "Новоспечений нащадок",
-      "desc": "Получает на 30% меньше урона от <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>.\n\nВосстанавливает ОЗ на 25% от урона, наносимого целям с <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупом</noparse></link></u></color>."
+      "name": "Новоиспечённый потомок",
+      "desc": "Получает на 30% меньше урона от [Laceration:`Кровотечения`]. (Округляется вниз)\n\nВосстанавливает <color=#00ff9c>ОЗ</color> на 25% от урона, наносимого целям с [Laceration:`Кровотечением`]."
     },
     {
       "id": 9014803,
-      "name": "Завзятість",
+      "name": "Живучесть",
       "desc": "Не может умереть от урона, наносимого собственными навыками."
     },
     {
       "id": 834801,
-      "name": "Борщесос",
-      "desc": "Входит в бой с половиной от максимальных ОЗ."
+      "name": "Кровосос",
+      "desc": "Входит в битву с половиной от максимальных <color=#00ff9c>ОЗ</color>."
     },
     {
       "id": 834802,
-      "name": "Сьомий Родич",
-      "desc": "Получает 1 слот навыков за каждого союзника с 1 ОЗ. (До 2 дополнительных слотов)"
+      "name": "Седьмой сородич",
+      "desc": "Получает 1 слот навыков за каждого союзника с 1 <color=#00ff9c>ОЗ</color>. (До 2 дополнительных слотов)"
     }
   ]
 }
