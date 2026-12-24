@@ -3140,19 +3140,19 @@
         {
           "level": 1,
           "name": "Threading",
-          "desc": "[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n[WhenUse] Gain +6 [ChargeNoirAlly] Count (2 times per turn)",
+          "desc": "[WhenUse] Тратит 3 счётчика [ChargeNoirAlly] для получения Финальная сила +1\n[WhenUse] Получает +6 счётчика [ChargeNoirAlly] (2 раза за ход)",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Vibration]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Vibration:*Тряски*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [ThreadDyeAlly]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [ThreadDyeAlly]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Consume 4 [Agility] on self to Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] Тратит 4 [Agility] на себе для повторного использования этой монеты (Один раз за скилл)"
                 }
               ]
             }
@@ -3161,19 +3161,19 @@
         {
           "level": 2,
           "name": "Threading",
-          "desc": "<style=\"highlight\">If this unit's Speed is faster than the target's, Clash Power +(Speed difference / 2) (max 3, rounded down)</style>\n\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n[WhenUse] Gain +6 [ChargeNoirAlly] Count (2 times per turn)",
+          "desc": "<style=\"highlight\">Если скорость этого юнита выше, чем у цели, Сила клеша +(разница в скорости / 2) (макс. 3, округляется вниз)</style>\n\n[WhenUse] Тратит 3 счётчика [ChargeNoirAlly] для получения Финальная сила +1\n[WhenUse] Получает +6 счётчика [ChargeNoirAlly] (2 раза за ход)",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict <style=\"highlight\">2</style> [Vibration]"
+                  "desc": "[OnSucceedAttack] Наносит <style=\"highlight\">2</style> [Vibration:*Тряски*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [ThreadDyeAlly]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [ThreadDyeAlly]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Consume 4 [Agility] on self to Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] Тратит 4 [Agility] на себе для повторного использования этой монеты (Один раз за скилл)"
                 }
               ]
             }
@@ -3182,19 +3182,19 @@
         {
           "level": 4,
           "name": "Threading",
-          "desc": "If this unit's Speed is faster than the target's, Clash Power +<style=\"highlight\">(Speed difference)</style> (max 3)\n\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n<style=\"highlight\">[WhenUse] At 3+ [ChargeNoirAlly] Potency, Final Power +1 and deal +20% damage</style>\n[WhenUse] Gain +6 [ChargeNoirAlly] Count (2 times per turn)",
+          "desc": "Если скорость этого юнита выше, чем у цели, Сила клеша +<style=\"highlight\">(разница в скорости)</style> (макс. 3)\n\n[WhenUse] Тратит 3 счётчика [ChargeNoirAlly] для получения Финальная сила +1\n<style=\"highlight\">[WhenUse] При 3+ силы [ChargeNoirAlly], Финальная сила +1 и наносит +20% урона</style>\n[WhenUse] Получает +6 счётчика [ChargeNoirAlly] (2 раза за ход)",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:*Тряски*]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [ThreadDyeAlly]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [ThreadDyeAlly]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Consume 4 [Agility] on self to Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] Тратит 4 [Agility] на себе для повторного использования этой монеты (Один раз за скилл)"
                 }
               ]
             }
@@ -3207,13 +3207,13 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Chainstitch and Lockstitch",
-          "desc": "[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n\n[WinDuel] Gain 1 [Agility] next turn",
+          "name": "Chainstitch и Lockstitch",
+          "desc": "[WhenUse] Тратит 3 счётчика [ChargeNoirAlly] для получения Финальная сила +1\n\n[WinDuel] Получает 1 [Agility] на следующий ход",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +8 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Получает +8 счётчика [ChargeNoirAlly]"
                 }
               ]
             },
@@ -3221,7 +3221,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] At 2+ [Agility], trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] При 2+ [Agility], [VibrationExplosion:*Трясёт сучку*]; затем, уменьшает у цели счётчик [Vibration:*Тряски*] на 1"
                 }
               ]
             }
@@ -3229,27 +3229,27 @@
         },
         {
           "level": 2,
-          "name": "Chainstitch and Lockstitch",
-          "desc": "<style=\"highlight\">If this unit's Speed is faster than the target's by 2 or more, Coin Power +1</style>\n\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n\n[WinDuel] Gain 1 [Agility] next turn",
+          "name": "Chainstitch и Lockstitch",
+          "desc": "<style=\"highlight\">Если скорость этого юнита выше, чем у цели на 2 или more, Сила монет +1</style>\n\n[WhenUse] Тратит 3 счётчика [ChargeNoirAlly] для получения Финальная сила +1\n\n[WinDuel] Получает 1 [Agility] на следующий ход",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +8 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Получает +8 счётчика [ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Inflict +1 [Vibration] Count</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит +1 счётчик [Vibration:*Тряски*]</style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] At 2+ [Agility], trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] При 2+ [Agility], [VibrationExplosion:*Трясёт сучку*]; затем, уменьшает у цели счётчик [Vibration:*Тряски*] на 1"
                 }
               ]
             }
@@ -3257,27 +3257,27 @@
         },
         {
           "level": 4,
-          "name": "Chainstitch and Lockstitch",
-          "desc": "If this unit's Speed is faster than the target's by 2 or more, Coin Power +1\n\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n<style=\"highlight\">[WhenUse] At 3+ [ChargeNoirAlly] Potency, Coin Power +1 and deal +40% damage</style>\n\n[WinDuel] Gain 1 [Agility] next turn",
+          "name": "Chainstitch и Lockstitch",
+          "desc": "Если скорость этого юнита выше, чем у цели на 2 или more, Сила монет +1\n\n[WhenUse] Тратит 3 счётчика [ChargeNoirAlly] для получения Финальная сила +1\n<style=\"highlight\">[WhenUse] При 3+ силы [ChargeNoirAlly], Сила монет +1 и наносит +40% урона</style>\n\n[WinDuel] Получает 1 [Agility] на следующий ход",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +8 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Получает +8 счётчика [ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +<style=\"highlight\">2</style> [Vibration] Count"
+                  "desc": "[OnSucceedAttack] Наносит +<style=\"highlight\">2</style> счётчика [Vibration:*Тряски*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] At 2+ [Agility], trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] При 2+ [Agility], [VibrationExplosion:*Трясёт сучку*]; затем, уменьшает у цели счётчик [Vibration:*Тряски*] на 1"
                 }
               ]
             }
@@ -3291,39 +3291,39 @@
         {
           "level": 3,
           "name": "2-needle Bottom Coverstitch Rainbow Overlock",
-          "desc": "[WideAreaRampage]\n\n[StartBattle] Gain 3 [SpreadingDyeAlly] (once per turn)\n\n[WhenUse] Consume 5 [ChargeNoirAlly] Count to gain Coin Power +1\n[WhenUse] At 2+ [ChargeNoirAlly] Potency, Coin Power +1 and deal +10% damage\n[WhenUse] Gain 1 [Agility] next turn (once per turn)\n[WhenUse] At 12+ [CompressedCylinderIgnition], apply the following effects (once per turn):\n- Deal +30% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)\n- Final Power +1\n- Convert all Coins into [SuperCoin]\n- The final Coin gains Final Power +4\n- The final Coin attacks all targets of the attack\n- [EndSkill] Consume 12 [CompressedCylinderIgnition]",
+          "desc": "[WideAreaRampage]\n\n[StartBattle] Получает 3 [SpreadingDyeAlly] (Один раз за ход)\n\n[WhenUse] Тратит 5 счётчика [ChargeNoirAlly] для получения Сила монет +1\n[WhenUse] При 2+ силы [ChargeNoirAlly], Сила монет +1 и наносит +10% урона\n[WhenUse] Получает 1 [Agility] на следующий ход (Один раз за ход)\n[WhenUse] При 12+ [CompressedCylinderIgnition], накладывает следующие эффекты (Один раз за ход):\n- Наносит +30% урона за каждые excess Вес атаки beyond the # of actual Целится на (in Focused Encounters, Parts)\n- Финальная сила +1\n- Конвертирует все монеты в в [SuperCoin]\n- Последняя монета получает Финальную силу +4\n- The final Coin attacks все Целится на of the attack\n- [EndSkill] Тратит 12 [CompressedCylinderIgnition]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +4 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Получает +4 счётчика [ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:*Тряски*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:*Тряски*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +1 [Vibration] Count"
+                  "desc": "[OnSucceedAttack] Наносит +1 счётчик [Vibration:*Тряски*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:*Трясёт сучку*]; затем, уменьшает у цели счётчик [Vibration:*Тряски*] на 1"
                 },
                 {
-                  "desc": "[OnSucceedAttack] At 2+ [Agility], trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] При 2+ [Agility], [VibrationExplosion:*Трясёт сучку*]; затем, уменьшает у цели счётчик [Vibration:*Тряски*] на 1"
                 }
               ]
             }
@@ -3332,39 +3332,39 @@
         {
           "level": 4,
           "name": "2-needle Bottom Coverstitch Rainbow Overlock",
-          "desc": "[WideAreaRampage]\n\n[StartBattle] Gain 3 [SpreadingDyeAlly] (once per turn)\n\n[WhenUse] Consume 5 [ChargeNoirAlly] Count to gain Coin Power +1\n[WhenUse] Coin Power +1 and deal +10% damage <style=\"highlight\">for every 2 [ChargeNoirAlly] Potency on self (max 2 and 20%, respectively)</style>\n[WhenUse] Gain 1 [Agility] next turn (once per turn)\n[WhenUse] At 12+ [CompressedCylinderIgnition], apply the following effects (once per turn):\n- Deal +30% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)\n- Final Power +1\n- Convert all Coins into [SuperCoin]\n- The final Coin gains Final Power +4\n- The final Coin attacks all targets of the attack\n- [EndSkill] Consume 12 [CompressedCylinderIgnition]",
+          "desc": "[WideAreaRampage]\n\n[StartBattle] Получает 3 [SpreadingDyeAlly] (Один раз за ход)\n\n[WhenUse] Тратит 5 счётчика [ChargeNoirAlly] для получения Сила монет +1\n[WhenUse] Сила монет +1 и наносит +10% урона <style=\"highlight\">за каждые 2 силы [ChargeNoirAlly] на себе (макс. 2 и 20%,, соответственно)</style>\n[WhenUse] Получает 1 [Agility] на следующий ход (Один раз за ход)\n[WhenUse] При 12+ [CompressedCylinderIgnition], накладывает следующие эффекты (Один раз за ход):\n- Наносит +30% урона за каждые excess Вес атаки beyond the # of actual Целится на (in Focused Encounters, Parts)\n- Финальная сила +1\n- Конвертирует все монеты в в [SuperCoin]\n- Последняя монета получает Финальную силу +4\n- The final Coin attacks все Целится на of the attack\n- [EndSkill] Тратит 12 [CompressedCylinderIgnition]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +4 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Получает +4 счётчика [ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:*Тряски*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vibration:*Тряски*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +<style=\"highlight\">2</style> [Vibration] Count"
+                  "desc": "[OnSucceedAttack] Наносит +<style=\"highlight\">2</style> счётчика [Vibration:*Тряски*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:*Трясёт сучку*]; затем, уменьшает у цели счётчик [Vibration:*Тряски*] на 1"
                 },
                 {
-                  "desc": "[OnSucceedAttack] At 2+ [Agility], trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] При 2+ [Agility], [VibrationExplosion:*Трясёт сучку*]; затем, уменьшает у цели счётчик [Vibration:*Тряски*] на 1"
                 }
               ]
             }
@@ -3378,12 +3378,12 @@
         {
           "level": 1,
           "name": "Revving Up",
-          "desc": "[DuelCounter]\n\n[StartBattle] Gain 3 [SpreadingDyeAlly] (once per turn)\n[StartBattle] Gain +4 [ChargeNoirAlly] Count (once per turn)\n[StartBattle] Gain 1 [Agility] next turn (once per turn)",
+          "desc": "[DuelCounter]\n\n[StartBattle] Получает 3 [SpreadingDyeAlly] (Один раз за ход)\n[StartBattle] Получает +4 счётчика [ChargeNoirAlly] (Один раз за ход)\n[StartBattle] Получает 1 [Agility] на следующий ход (Один раз за ход)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Получает +2 счётчика [ChargeNoirAlly]"
                 }
               ]
             },
@@ -3393,12 +3393,12 @@
         {
           "level": 3,
           "name": "Revving Up",
-          "desc": "[DuelCounter]\n<style=\"highlight\">If this unit's Speed is faster than the target's by 2 or more, Coin Power +1</style>\n\n[StartBattle] Gain 3 [SpreadingDyeAlly] (once per turn)\n[StartBattle] Gain +4 [ChargeNoirAlly] Count (once per turn)\n[StartBattle] Gain 1 [Agility] next turn (once per turn)\n<style=\"highlight\">[BeforeUse] At 12+ [CompressedCylinderIgnition], use \"2-needle Bottom Coverstitch Rainbow Overlock\" instead (once per turn)</style>",
+          "desc": "[DuelCounter]\n<style=\"highlight\">Если скорость этого юнита выше, чем у цели на 2 или more, Сила монет +1</style>\n\n[StartBattle] Получает 3 [SpreadingDyeAlly] (Один раз за ход)\n[StartBattle] Получает +4 счётчика [ChargeNoirAlly] (Один раз за ход)\n[StartBattle] Получает 1 [Agility] на следующий ход (Один раз за ход)\n<style=\"highlight\">[BeforeUse] При 12+ [CompressedCylinderIgnition], использует \"2-needle Bottom Coverstitch Rainbow Overlock\" вместо этого (Один раз за ход)</style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Получает +2 счётчика [ChargeNoirAlly]"
                 }
               ]
             },
@@ -3408,19 +3408,19 @@
         {
           "level": 4,
           "name": "Revving Up",
-          "desc": "[DuelCounter]\nIf this unit's Speed is faster than the target's by 2 or more, Coin Power +1\n\n[StartBattle] Gain 3 [SpreadingDyeAlly] (once per turn)\n[StartBattle] Gain +4 [ChargeNoirAlly] Count (once per turn)\n[StartBattle] Gain 1 [Agility] next turn (once per turn)\n[BeforeUse] At 12+ [CompressedCylinderIgnition], use \"2-needle Bottom Coverstitch Rainbow Overlock\" instead (once per turn)\n\n<style=\"highlight\">[WhenUse] At 3+ [ChargeNoirAlly] Potency, Coin Power +1</style>",
+          "desc": "[DuelCounter]\nЕсли скорость этого юнита выше, чем у цели на 2 или more, Сила монет +1\n\n[StartBattle] Получает 3 [SpreadingDyeAlly] (Один раз за ход)\n[StartBattle] Получает +4 счётчика [ChargeNoirAlly] (Один раз за ход)\n[StartBattle] Получает 1 [Agility] на следующий ход (Один раз за ход)\n[BeforeUse] При 12+ [CompressedCylinderIgnition], использует \"2-needle Bottom Coverstitch Rainbow Overlock\" вместо этого (Один раз за ход)\n\n<style=\"highlight\">[WhenUse] При 3+ силы [ChargeNoirAlly], Сила монет +1</style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeNoirAlly] Count"
+                  "desc": "[OnSucceedAttack] Получает +2 счётчика [ChargeNoirAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Inflict +1 [Vibration] Count</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Наносит +1 счётчик [Vibration:*Тряски*]</style>"
                 }
               ]
             }

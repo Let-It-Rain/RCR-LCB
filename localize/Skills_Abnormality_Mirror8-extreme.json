@@ -314,20 +314,20 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Наносит +3 счётчика [Laceration:*Кетчупа*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Наносит +3 счётчика [Burst:*Зелёнки*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Burst]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:*Зелёнки*]"
                 }
               ]
             }
@@ -341,7 +341,7 @@
         {
           "level": 1,
           "name": "Fleshing",
-          "desc": "<color=#ff6000><mark=#ff000040><b><u>Deal +10% damage for every surviving Tanned Prisoner</u></b></mark></color> on the field\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>Наносит +10% урона за каждого живого Tanned Prisoner</u></b></mark></color> на поле\n[DefeatDuel] Наносит -80% урона и урон нанесённый этим скиллом не может застаггерить цель",
           "coinlist": [
             {
               "coindescs": [
@@ -349,10 +349,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика [Laceration:*Кетчупа*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика [Burst:*Зелёнки*]"
                 }
               ]
             },
@@ -362,10 +362,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[OnSucceedAttack] Наносит 3 [Laceration:*Кетчупа*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Burst]"
+                  "desc": "[OnSucceedAttack] Наносит 3 [Burst:*Зелёнки*]"
                 }
               ]
             },
@@ -375,7 +375,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vulnerable] next turn"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Vulnerable] на следующий ход"
                 }
               ]
             }
@@ -389,13 +389,13 @@
         {
           "level": 1,
           "name": "Brain Tanning",
-          "desc": "[CantChangeTarget]\nThis Skill prioritizes allies that have the lowest HP\n\nIf this unit failed to attack the targeted unit, cancel this Skill",
+          "desc": "[CantChangeTarget]\nThis Skill prioritizes allies that have the lowest <color=#ADFF2F>ХП</color>\n\nЕсли этот юнит не смог атаковать цель, отменяет этот скилл",
           "flavor": "Tanning treatment technique using the brain fat of the butchered original hides. This is B3F's secret recipe.",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] If the target is an ally, apply the following effects:\n- Re-insert the target into its back\n- Heal 1% HP\n- Heal 20 SP\n- Gain 2 [AttackDmgUp] this turn and next turn"
+                  "desc": "[OnSucceedAttack] Если цель - Союзник, накладывает следующие эффекты:\n- Re-insert the target в its back\n- Хилит 1% <color=#ADFF2F>ХП</color>\n- Хилит 20 <color=#00BFFF>IQ</color>\n- Получает 2 [AttackDmgUp] в этом ходу и на следующий ход"
                 }
               ]
             }
@@ -409,7 +409,7 @@
         {
           "level": 1,
           "name": "Splitting",
-          "desc": "[EndBattle] Summon up to 2 Tanned Prisoner next turn and apply [B3FreshMob]\n\n- Summoned Tanned Prisoners cannot exceed 6 units\n- Consume 0.5% HP for every summoned Tanned Prisoner\n- <color=#ff6000><mark=#ff000040><b><u>Disable this effect if either of the following conditions is met:</u></b></mark></color>\n· If the Skill Slot using this Skill is a main target of 2+ Attack Skills\n· If there are 6 or more surviving Tanned Prisoners on the field",
+          "desc": "[EndBattle] Призывает до 2 Tanned Prisoner на следующий ход и накладывает [B3FreshMob]\n\n- Количество призванных Tanned Prisoners не может превышать 6\n- Тратит 0.5% <color=#ADFF2F>ХП</color> за каждого призванного Tanned Prisoner\n- <color=#ff6000><mark=#ff000040><b><u>Отключает этот эффект при соблюдении любого из следующих условий:</u></b></mark></color>\n· Если слот, использующий этот скилл является главной целью 2+ атакующих скиллов\n· Если на поле 6 или больше выживших Tanned Prisoners",
           "flavor": "A treatment process separating the Original Sin from the Original Hide",
           "coinlist": [
             {
@@ -429,7 +429,7 @@
         {
           "level": 1,
           "name": "Massive Splitting",
-          "desc": "[EndBattle] Summon up to 4 Tanned Prisoner next turn and apply [B3FreshMob]\n\n- Summoned Tanned Prisoners cannot exceed 6 units\n- Consume 0.5% HP for every summoned Tanned Prisoner\n\n[StartBattle] Apply 1 [AttackDmgUp] next turn on all allies",
+          "desc": "[EndBattle] Призывает до 4 Tanned Prisoner на следующий ход и накладывает [B3FreshMob]\n\n- Количество призванных Tanned Prisoners не может превышать 6\n- Тратит 0.5% <color=#ADFF2F>ХП</color> за каждого призванного Tanned Prisoner\n\n[StartBattle] Накладывает 1 [AttackDmgUp] на следующий ход всем союзникам",
           "flavor": "",
           "coinlist": [
             {
@@ -449,8 +449,8 @@
         {
           "level": 1,
           "name": "Leather Tumbling in Brain Fat: Original Sin Style",
-          "desc": "<color=#ff6000><mark=#ff000040><b><u>Deal +10% damage for every surviving Tanned Prisoner</u></b></mark></color> on the field\n[StartBattle] Apply 2 [Enhancement] on all other allies\n[WhenUse] If this unit has lower than 50% HP, gain Final Power +1 for every Tanned Prisoner on the field\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
-          "flavor": "Within its brain are the brains of sinners, tumbling and mixing as they are tanned by its cerebral fluid.",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>Наносит +10% урона за каждого живого Tanned Prisoner</u></b></mark></color> на поле\n[StartBattle] Накладывает 2 [Enhancement] on все other allies\n[WhenUse] Если у этого юнита есть lower than 50% <color=#ADFF2F>ХП</color>, получает Финальная сила +1 за каждые Tanned Prisoner на поле\n[DefeatDuel] Наносит -80% урона и урон нанесённый этим скиллом не может застаггерить цель",
+          "flavor": "Within its brain are the brains of грешников, tumbling и mixing as they are tanned на its cerebral fluid.",
           "coinlist": [
             {
               "coindescs": [
@@ -458,7 +458,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Burst]"
+                  "desc": "[OnSucceedAttack] Наносит 3 [Burst:*Зелёнки*]"
                 }
               ]
             },
@@ -468,7 +468,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Burst]"
+                  "desc": "[OnSucceedAttack] Наносит 3 [Burst:*Зелёнки*]"
                 }
               ]
             },
@@ -478,7 +478,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Burst]"
+                  "desc": "[OnSucceedAttack] Наносит 3 [Burst:*Зелёнки*]"
                 }
               ]
             }
@@ -492,28 +492,28 @@
         {
           "level": 1,
           "name": "Punishing Burnishing Finishing",
-          "desc": "[CantDuel]\nThis Skill does not trigger Defense Skills (including Clashable Defense Skills)\n\n[EndSkill] Order 3 random Tanned Prisoners to use random Skills against the target (prioritizes allies that are not Staggered)",
+          "desc": "[CantDuel]\nэтот скилл не активирует защитные скиллы (включая защиту с клешем)\n\n[EndSkill] Заставляет 3 случайных Tanned Prisoners использовать рандомные скиллы против цели (ставит в приоритет союзников без стаггера)",
           "flavor": "",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "Deal +100% damage"
+                  "desc": "Наносит +100% урона"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 10 [Vibration]"
+                  "desc": "[OnSucceedAttack] Наносит 10 [Vibration:*Тряски*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Vibration] Count"
+                  "desc": "[OnSucceedAttack] Наносит +3 счётчика [Vibration:*Тряски*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:*Трясёт сучку*]; затем, уменьшает у цели счётчик [Vibration:*Тряски*] на 1"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:*Трясёт сучку*]; затем, уменьшает у цели счётчик [Vibration:*Тряски*] на 1"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] [VibrationExplosion:*Трясёт сучку*]; затем, уменьшает у цели счётчик [Vibration:*Тряски*] на 1"
                 }
               ]
             }
@@ -532,14 +532,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Burst]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:*Зелёнки*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Reduction] next turn"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Reduction] на следующий ход"
                 }
               ]
             }
@@ -558,17 +558,17 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика [Burst:*Зелёнки*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 5 [DefenseDown] next turn"
+                  "desc": "[OnSucceedAttack] Наносит 5 [DefenseDown] на следующий ход"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Paralysis] next turn"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Paralysis] на следующий ход"
                 }
               ]
             }
@@ -587,7 +587,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Heal 1% HP to Overseer's Parts and Core"
+                  "desc": "[OnSucceedAttack] Хилит 1% <color=#ADFF2F>ХП</color> частям и ядру Overseer"
                 }
               ]
             },
@@ -597,7 +597,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Heal 1% HP to Overseer's Parts and Core"
+                  "desc": "[OnSucceedAttack] Хилит 1% <color=#ADFF2F>ХП</color> частям и ядру Overseer"
                 }
               ]
             }
@@ -611,7 +611,7 @@
         {
           "level": 1,
           "name": "WHUMP! THUMP! KRA-KOOM!",
-          "desc": "Can Clash with this Skill regardless of Speed\n[StartBattle] Gain Shield equal to 20% of this unit's max HP\nBefore Attack, Reuse the final Coin (remaining Shield HP / 50% of the Shield gained from this Skill) times (max 2 times; rounded down)\n- The remaining Shield is calculated based on the sum of this unit's total Shield HP (including Shield gained from effects such as Adversity)\n\n[WhenUse] Final Power +1 and Coin Power +1 for every 6 ([Vibration] + [Sinking]) on the main target (max 4 each)\n[DefeatDuel] Gain the following effects:\n- Deal -75% final damage\n- Damage dealt by this Skill cannot Stagger the target; On Hit, does not activate [Sinking] effect on target",
+          "desc": "С этим скиллом можно клешится независимо от скорости\n[StartBattle] Получает щит равный 20% от this unit's макс. <color=#ADFF2F>ХП</color>\nBefore Attack, Повторно подбрасывает последнюю монету (remaining Shield <color=#ADFF2F>ХП</color> / 50% от the щит, полученный from this Skill) раз (макс. 2 раза; округляется вниз)\n- The remaining Shield is calculated based on the sum of this unit's total Shield <color=#ADFF2F>ХП</color> (including щит, полученный from effects such as Adversity)\n\n[WhenUse] Финальная сила +1 и Сила монет +1 за каждые 6 ([Vibration:*Тряски*] + [Sinking:*Депрессии*]) на главной цели (макс. 4 each)\n[DefeatDuel] получает следующие эффекты:\n- Наносит -75% final урона\n- Урон, нанесённый этим скиллом не может застаггерить цель; При ударе, не активируется [Sinking:*Депрессии*] effect на цели",
           "coinlist": [
             {
               "coindescs": [
@@ -619,10 +619,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict ([UnresolvedFeelings] / 3) [Sinking] (max 10)"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит ([UnresolvedFeelings] / 3) [Sinking:*Депрессии*] (макс. 10)"
                 },
                 {
-                  "desc": "[ReUseOnSucceedAttack] If target does not have [ReliefSense], inflict 1 [Wariness]"
+                  "desc": "[ReUseOnSucceedAttack] Если на цели нет [ReliefSense], наносит 1 [Wariness]"
                 }
               ]
             }
@@ -636,7 +636,7 @@
         {
           "level": 1,
           "name": "Floorwide Echo",
-          "desc": "[CantChangeTarget]\nPrioritizes targets that are in Panic\nSinners that have [ReliefSense] can draw this Skill to itself\nThis Skill does not trigger the target's Defense Skill\nCan Clash with this Skill regardless of Speed\n[WhenUse] Gain +3 Atk Weight\n- Reduce Atk Weight gain by 1 for every 1 [ReliefSense] on the main target\n[WhenUse] Gain the following effects:\n- Final Power +1 for every 4 ([Vibration] + [Sinking]) on the main target (max 4)\n- Clash Power +1 for every 3 [Wariness] on the main target (max 3)\n- Deal +([Wariness] on target x 10)% damage (max 100%; calculated separately for each target)\n[DefeatDuel] Gain the following effects:\n- Deal -50% final damage\n- Damage dealt by this Skill cannot Stagger the target; On Hit, does not activate [Sinking] effect on target",
+          "desc": "[CantChangeTarget]\nPrioritizes Целится на that are in Panic\nSinners that have [ReliefSense] can draw this Skill to itself\nЭтот скилл не активирует защитный скилл цели\nС этим скиллом можно клешится независимо от скорости\n[WhenUse] Получает +3 Вес атаки\n- Reduce Вес атаки получает на 1 за каждые 1 [ReliefSense] на главной цели\n[WhenUse] получает следующие эффекты:\n- Финальная сила +1 за каждые 4 ([Vibration:*Тряски*] + [Sinking:*Депрессии*]) на главной цели (макс. 4)\n- Сила клеша +1 за каждые 3 [Wariness] на главной цели (макс. 3)\n- Наносит +([Wariness] на цели x 10)% урона (макс. 100%; calculated separately for each target)\n[DefeatDuel] получает следующие эффекты:\n- Наносит -50% final урона\n- Урон, нанесённый этим скиллом не может застаггерить цель; При ударе, не активируется [Sinking:*Депрессии*] effect на цели",
           "coinlist": [
             {
               "coindescs": [
@@ -644,7 +644,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict +3 [Sinking] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит +3 счётчика [Sinking:*Депрессии*]"
                 }
               ]
             },
@@ -654,7 +654,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict [Sinking] equal to [UnresolvedFeelings] (max 15)"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит [Sinking:*Депрессии*] равный [UnresolvedFeelings] (макс. 15)"
                 }
               ]
             },
@@ -664,7 +664,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict [Sinking] equal to [UnresolvedFeelings] (max 15)"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит [Sinking:*Депрессии*] равный [UnresolvedFeelings] (макс. 15)"
                 }
               ]
             }
@@ -678,7 +678,7 @@
         {
           "level": 1,
           "name": "WHUMP! THUMP! KRA-KOOM! BOOM-CRACK!",
-          "desc": "This Skill does not trigger the target's Defense Skill\nCan Clash with this Skill regardless of Speed\n[StartBattle] Gain Shield equal to 30% of this unit's max HP\n- Before Attack, Reuse the final Coin (remaining Shield HP / 25% of the Shield gained from this Skill) times (max 3 times; rounded down)\n- The remaining Shield is calculated based on the sum of this unit's total Shield HP (including Shield gained from effects such as Adversity)\n[WhenUse] Gain the following effects:\n- Final Power +1 and Coin Power +1 for every 6 ([Vibration] + [Sinking]) on the main target (max 4 each)\n- Clash Power +1 for every 2 [Wariness] on the main target (max 5)\n- Deal +([Wariness] on target x 10)% damage (max 100%; calculated separately for each target)\n[DefeatDuel] Gain the following effects:\n- Deal -75% final damage\n- Damage dealt by this Skill cannot Stagger the target; On Hit, does not activate [Sinking] effect on target",
+          "desc": "Этот скилл не активирует защитный скилл цели\nС этим скиллом можно клешится независимо от скорости\n[StartBattle] Получает щит равный 30% от this unit's макс. <color=#ADFF2F>ХП</color>\n- Before Attack, Повторно подбрасывает последнюю монету (remaining Shield <color=#ADFF2F>ХП</color> / 25% от the щит, полученный from this Skill) раз (макс. 3 раза; округляется вниз)\n- The remaining Shield is calculated based on the sum of this unit's total Shield <color=#ADFF2F>ХП</color> (including щит, полученный from effects such as Adversity)\n[WhenUse] получает следующие эффекты:\n- Финальная сила +1 и Сила монет +1 за каждые 6 ([Vibration:*Тряски*] + [Sinking:*Депрессии*]) на главной цели (макс. 4 each)\n- Сила клеша +1 за каждые 2 [Wariness] на главной цели (макс. 5)\n- Наносит +([Wariness] на цели x 10)% урона (макс. 100%; calculated separately for each target)\n[DefeatDuel] получает следующие эффекты:\n- Наносит -75% final урона\n- Урон, нанесённый этим скиллом не может застаггерить цель; При ударе, не активируется [Sinking:*Депрессии*] effect на цели",
           "coinlist": [
             {
               "coindescs": [
@@ -686,10 +686,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict ([UnresolvedFeelings] / 2) [Sinking] (max 15)"
+                  "desc": "[OnSucceedAttack] Наносит ([UnresolvedFeelings] / 2) [Sinking:*Депрессии*] (макс. 15)"
                 },
                 {
-                  "desc": "[ReUseOnSucceedAttack] If target does not have [ReliefSense], inflict 1 [Wariness]"
+                  "desc": "[ReUseOnSucceedAttack] Если на цели нет [ReliefSense], наносит 1 [Wariness]"
                 }
               ]
             }
@@ -703,7 +703,7 @@
         {
           "level": 1,
           "name": "La Jouissance",
-          "desc": "Can Clash with this Skill regardless of Speed\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Heal 15 SP and gain Clash Power +2 for every Le Rouge Senior Staff</u></b></mark></color> on the field\n[WhenUse] If <color=#ff6000><mark=#ff000040><b><u>all Le Rouge Senior Staff are defeated</u></b></mark></color>, Clash Power -3\n[DefeatDuel] \n- <color=#ff6000><mark=#ff000040><b><u>Gain 1 [BuffetDream].</u></b></mark></color>\n- Deal -80% final damage and damage dealt by this Skill cannot Stagger the target\n[EndSkill] Convert [BuffetScruple] on the main target into [BuffetResolve]",
+          "desc": "С этим скиллом можно клешится независимо от скорости\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Хилит 15 <color=#00BFFF>IQ</color> и получает Силу клеша +2 за каждые Le Rouge Senior Staff</u></b></mark></color> на поле\n[WhenUse] Если <color=#ff6000><mark=#ff000040><b><u>все Le Rouge Senior Staff are defeated</u></b></mark></color>, Сила клеша -3\n[DefeatDuel] \n- <color=#ff6000><mark=#ff000040><b><u>Получает 1 [BuffetDream].</u></b></mark></color>\n- Наносит -80% final урона и урон нанесённый этим скиллом не может застаггерить цель\n[EndSkill] Convert [BuffetScruple] на главной цели в [BuffetResolve]",
           "coinlist": [
             {
               "coindescs": [
@@ -711,7 +711,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика [Laceration:*Кетчупа*]"
                 }
               ]
             },
@@ -721,10 +721,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Laceration:*Кетчупа*]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
                 }
               ]
             },
@@ -734,10 +734,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Laceration:*Кетчупа*]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Activate [Laceration] on target 3 times. Target loses 3 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Активирует [Laceration:*Кетчупа*] на цели 3 раза. Цель теряет 3 счётчика [Laceration:*Кетчупа*]"
                 }
               ]
             }
@@ -751,7 +751,7 @@
         {
           "level": 1,
           "name": "Le Nom-du-Père",
-          "desc": "[StartBattle] <color=#ff6000><mark=#ff000040><b><u>If this unit has [BuffetRouge]</u></b></mark></color>, convert all Coins on this Skill to [SuperCoin]s\n[WhenUse] Coin Power +1 for every 4 [Laceration] on the main target (max 2)\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>If the main target has [BuffetScruple], lose 2 Atk Weight</u></b></mark></color>\n[DefeatDuel] Deal -80% final damage and damage dealt by this Skill cannot Stagger the target\n[EndSkill] Remove [BuffetScruple] on the main target",
+          "desc": "[StartBattle] <color=#ff6000><mark=#ff000040><b><u>Если у этого юнита есть [BuffetRouge]</u></b></mark></color>, Конвертирует все монеты в on this Skill to [SuperCoin:*Вечные монеты*]\n[WhenUse] Сила монет +1 за каждые 4 [Laceration:*Кетчупа*] на главной цели (макс. 2)\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если у главной цели есть [BuffetScruple], теряет 2 Вес атаки</u></b></mark></color>\n[DefeatDuel] Наносит -80% final урона и урон нанесённый этим скиллом не может застаггерить цель\n[EndSkill] Убирает [BuffetScruple] на главной цели",
           "coinlist": [
             {
               "coindescs": [
@@ -759,30 +759,30 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [BoneNail]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [BoneNail]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 1 [BoneNail]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 [BoneNail]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 1 [BoneNail]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 [BoneNail]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 1 [BoneNail]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 [BoneNail]"
                 }
               ]
             }
@@ -796,45 +796,45 @@
         {
           "level": 1,
           "name": "La Castration",
-          "desc": "Can Clash with this Skill regardless of Speed\nCannot be Staggered before using this Skill\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>If this unit has fewer than 5 [BuffetDream], convert all Coins on this Skill to [SuperCoin]</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>If the main target has [BuffetScruple]</u></b></mark></color>, Coin Power -3\n[WhenUse] Final Power +2 for every 6 [Laceration] on the main target (max 6)\n[DefeatDuel] Deal -80% final damage, damage dealt by this Skill cannot Stagger the target, <color=#ff6000><mark=#ff000040><b><u>and gain 1 [BuffetDream]</u></b></mark></color>",
+          "desc": "С этим скиллом можно клешится независимо от скорости\nНе может застаггерится пока не использует этот скилл\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если у этого юнита есть менее 5 [BuffetDream], Конвертирует все монеты в on this Skill to [SuperCoin]</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если у главной цели есть [BuffetScruple]</u></b></mark></color>, Coin Power -3\n[WhenUse] Финальная сила +2 за каждые 6 [Laceration:*Кетчупа*] на главной цели (макс. 6)\n[DefeatDuel] Наносит -80% final урона, урон нанесённый этим скиллом не может застаггерить цель, <color=#ff6000><mark=#ff000040><b><u>и получает 1 [BuffetDream]</u></b></mark></color>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика [Laceration:*Кетчупа*]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Laceration:*Кетчупа*]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Activate [Laceration] on target once. Target loses 1 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Активирует [Laceration:*Кетчупа*] на цели один раз. Цель теряет 1 счётчик [Laceration:*Кетчупа*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Laceration:*Кетчупа*]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Activate [Laceration] on target 2 times. Target loses 2 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Активирует [Laceration:*Кетчупа*] на цели 2 раза. Цель теряет 2 счётчика [Laceration:*Кетчупа*]"
                 }
               ]
             }
@@ -848,7 +848,7 @@
         {
           "level": 1,
           "name": "Le Trait unaire",
-          "desc": "[DuelCounter]\n[WhenUse] Coin Power +1 for every 4 [Laceration] on the main target (max 2)\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Gain +1 Atk Weight for every 5 total sum of [BoneNail] on all enemies</u></b></mark></color> (max 4)\n[DefeatDuel] Deal -80% final damage and damage dealt by this Skill cannot Stagger the target",
+          "desc": "[DuelCounter]\n[WhenUse] Сила монет +1 за каждые 4 [Laceration:*Кетчупа*] на главной цели (макс. 2)\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>получает +1 Вес атаки за каждые 5 total sum of [BoneNail] на всех врагов</u></b></mark></color> (макс. 4)\n[DefeatDuel] Наносит -80% final урона и урон нанесённый этим скиллом не может застаггерить цель",
           "coinlist": [
             {
               "coindescs": [
@@ -856,7 +856,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
                 }
               ]
             },
@@ -866,7 +866,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 1 [Laceration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 [Laceration:*Кетчупа*]"
                 }
               ]
             },
@@ -876,13 +876,13 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "<color=#ff6000><mark=#ff000040><b><u>Consume [BoneNail] on all enemies</u></b></mark></color>"
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>Тратит [BoneNail] на всех врагов</u></b></mark></color>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Lust damage equal to ([BoneNail] Stack consumed x 10)% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Наносит Lust урон равный ([BoneNail] стаков consumed x 10)% финального урона этой монеты"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +1 [Laceration] Count for every 4 [BoneNail] consumed (max 5)"
+                  "desc": "[OnSucceedAttack] Наносит +1 счётчик [Laceration:*Кетчупа*] за каждые 4 потраченного [BoneNail] (макс. 5)"
                 }
               ]
             }
@@ -896,7 +896,7 @@
         {
           "level": 1,
           "name": "La Jouissance",
-          "desc": "Can Clash with this Skill regardless of Speed\n\n[WhenUse] If <color=#ff6000><mark=#ff000040><b><u>the main target has [BuffetScruple]</u></b></mark></color>, lose 20 SP and Coin Power -3\n[DefeatDuel] \n- <color=#ff6000><mark=#ff000040><b><u>Gain 1 [BuffetDream].</u></b></mark></color>\n- Deal -80% final damage and damage dealt by this Skill cannot Stagger the target\n[EndSkill] Convert [BuffetScruple] on the main target into [BuffetResolve]",
+          "desc": "С этим скиллом можно клешится независимо от скорости\n\n[WhenUse] Если <color=#ff6000><mark=#ff000040><b><u>если у главной цели есть [BuffetScruple]</u></b></mark></color>, теряет 20 <color=#00BFFF>IQ</color> и Coin Power -3\n[DefeatDuel] \n- <color=#ff6000><mark=#ff000040><b><u>Получает 1 [BuffetDream].</u></b></mark></color>\n- Наносит -80% final урона и урон нанесённый этим скиллом не может застаггерить цель\n[EndSkill] Convert [BuffetScruple] на главной цели в [BuffetResolve]",
           "coinlist": [
             {
               "coindescs": [
@@ -904,7 +904,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика [Laceration:*Кетчупа*]"
                 }
               ]
             },
@@ -914,10 +914,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Laceration:*Кетчупа*]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Laceration:*Кетчупа*]"
                 }
               ]
             },
@@ -927,10 +927,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [Laceration:*Кетчупа*]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Activate [Laceration] on target 3 times. Target loses 3 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Активирует [Laceration:*Кетчупа*] на цели 3 раза. Цель теряет 3 счётчика [Laceration:*Кетчупа*]"
                 }
               ]
             }
@@ -944,19 +944,19 @@
         {
           "level": 1,
           "name": "Condemnation",
-          "desc": "Can Clash with this Skill regardless of Speed\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>Gain +(# of Candle of Retribution on the field) Atk Weight (max 2)</u></b></mark></color>\n[WhenUse]\n- If the main target <color=#ff6000><mark=#ff000040><b><u>has 1 Speed</u></b></mark></color>, deal +50% damage\n- <color=#ff6000><mark=#ff000040><b><u>Final Power +3 for every Candle of Retribution on the field (max 12)</u></b></mark></color>\n- At 15+ [ChargeNoir] Count, consume 10 [ChargeNoir] Count to gain Coin Power +1\n[DefeatDuel] Gain 3 [Paralysis], deal -70% final damage and damage dealt by this Skill cannot Stagger the target",
+          "desc": "С этим скиллом можно клешится независимо от скорости\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>получает +(# of Candle of Retribution на поле) Вес атаки (макс. 2)</u></b></mark></color>\n[WhenUse]\n- Если главная цель <color=#ff6000><mark=#ff000040><b><u>есть 1 Speed</u></b></mark></color>, наносит +50% урона\n- <color=#ff6000><mark=#ff000040><b><u>Финальная сила +3 за каждые Candle of Retribution на поле (макс. 12)</u></b></mark></color>\n- При 15+ счётчика [ChargeNoir], Тратит 10 счётчика [ChargeNoir] для получения Сила монет +1\n[DefeatDuel] Получает 3 [Paralysis], наносит -70% final урона и урон нанесённый этим скиллом не может застаггерить цель",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Sinking] and +1 [Sinking] Count"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Sinking:*Депрессии*] и +1 счётчик [Sinking:*Депрессии*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Sinking] and +2 [Sinking] Count"
+                  "desc": "[OnSucceedAttack] Наносит 3 [Sinking:*Депрессии*] и +2 счётчика [Sinking:*Депрессии*]"
                 }
               ]
             },
@@ -966,11 +966,11 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Inflict 2 [Binding]</u></b></mark></color> next turn\n- <color=#ff6000><mark=#ff000040><b><u>Inflict 4 [Binding]</u></b></mark></color> instead to the main target",
-                  "summary": "Inflict 2 [Binding] next turn; 4 instead on the main target"
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Наносит 2 [Binding]</u></b></mark></color> на следующий ход\n- <color=#ff6000><mark=#ff000040><b><u>Наносит 4 [Binding]</u></b></mark></color> вместо этого to the main target",
+                  "summary": "Наносит 2 [Binding] на следующий ход; 4 вместо этого на главной цели"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 3 [Sinking] and +3 [Sinking] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 3 [Sinking:*Депрессии*] и +3 счётчика [Sinking:*Депрессии*]"
                 }
               ]
             }
@@ -984,7 +984,7 @@
         {
           "level": 1,
           "name": "Your sinfulness shall constrict you.",
-          "desc": "Can Clash with this Skill regardless of Speed\n[BeforeAttack] Gain +(# of Candle of Retribution on the field) Atk Weight (max 4)\n[WhenUse]\n- If the main target <color=#ff6000><mark=#ff000040><b><u>has 1 Speed</u></b></mark></color>, deal +100% damage\n- <color=#ff6000><mark=#ff000040><b><u>Final Power +3 for every Candle of Retribution on the field (max 12)</u></b></mark></color>\n- If there are no Candle of Retribution on the field, Clash Power -6\n- At 15+ [ChargeNoir] Count, consume 10 [ChargeNoir] Count to gain Final Power +1 and Coin Power +1\n[DefeatDuel] Gain 4 [Paralysis], deal -70% final damage, and damage dealt by this Skill cannot Stagger the target",
+          "desc": "С этим скиллом можно клешится независимо от скорости\n[BeforeAttack] Получает +(# of Candle of Retribution на поле) Вес атаки (макс. 4)\n[WhenUse]\n- Если главная цель <color=#ff6000><mark=#ff000040><b><u>есть 1 Speed</u></b></mark></color>, наносит +100% урона\n- <color=#ff6000><mark=#ff000040><b><u>Финальная сила +3 за каждые Candle of Retribution на поле (макс. 12)</u></b></mark></color>\n- Если there are no Candle of Retribution на поле, Сила клеша -6\n- При 15+ счётчика [ChargeNoir], Тратит 10 счётчика [ChargeNoir] для получения Финальная сила +1 и Сила монет +1\n[DefeatDuel] Получает 4 [Paralysis], наносит -70% final урона, и урон нанесённый этим скиллом не может застаггерить цель",
           "flavor": "\"Mannequins are singing...\"",
           "coinlist": [
             {
@@ -993,11 +993,11 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Inflict 1 [Binding]</u></b></mark></color> next turn\n- <color=#ff6000><mark=#ff000040><b><u>Inflict 3 [Binding]</u></b></mark></color> instead to main targets",
-                  "summary": "Inflict 1 [Binding] next turn; 3 instead on the main target"
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Наносит 1 [Binding]</u></b></mark></color> на следующий ход\n- <color=#ff6000><mark=#ff000040><b><u>Наносит 3 [Binding]</u></b></mark></color> вместо этого to main targets",
+                  "summary": "Наносит 1 [Binding] на следующий ход; 3 вместо этого на главной цели"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict +2 [Sinking] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит +2 счётчика [Sinking:*Депрессии*]"
                 }
               ]
             },
@@ -1007,11 +1007,11 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Inflict 1 [Binding]</u></b></mark></color> next turn\n- <color=#ff6000><mark=#ff000040><b><u>Inflict 3 [Binding]</u></b></mark></color> instead to main targets",
-                  "summary": "Inflict 1 [Binding] next turn; 3 instead on the main target"
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Наносит 1 [Binding]</u></b></mark></color> на следующий ход\n- <color=#ff6000><mark=#ff000040><b><u>Наносит 3 [Binding]</u></b></mark></color> вместо этого to main targets",
+                  "summary": "Наносит 1 [Binding] на следующий ход; 3 вместо этого на главной цели"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 2 [Sinking]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Sinking:*Депрессии*]"
                 }
               ]
             },
@@ -1021,7 +1021,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 2 [Sinking] and +2 [Sinking] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Sinking:*Депрессии*] и +2 счётчика [Sinking:*Депрессии*]"
                 }
               ]
             },
@@ -1031,7 +1031,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [BlackStigmata] next turn"
+                  "desc": "[OnSucceedAttack] Наносит 2 [BlackStigmata] на следующий ход"
                 }
               ]
             }
@@ -1045,7 +1045,7 @@
         {
           "level": 1,
           "name": "Divine Retribution",
-          "desc": "Can Clash with this Skill regardless of Speed\n[WhenUse]\n- If the main target has <color=#ff6000><mark=#ff000040><b><u>1 Speed</u></b></mark></color>, deal +100% damage\n- <color=#ff6000><mark=#ff000040><b><u>Final Power +2 for every Candle of Retribution on the field (max 8)</u></b></mark></color>\n- If there are no Candle of Retribution on the field, Clash Power -5\n- If this unit has [ChargeNoir] Count, consume all [ChargeNoir] Count on self to gain Coin Power +2\n[DefeatDuel] Gain 4 [Paralysis], deal -70% final damage, and damage dealt by this Skill cannot Stagger the target",
+          "desc": "С этим скиллом можно клешится независимо от скорости\n[WhenUse]\n- Если у главной цели есть <color=#ff6000><mark=#ff000040><b><u>1 Speed</u></b></mark></color>, наносит +100% урона\n- <color=#ff6000><mark=#ff000040><b><u>Финальная сила +2 за каждые Candle of Retribution на поле (макс. 8)</u></b></mark></color>\n- Если there are no Candle of Retribution на поле, Сила клеша -5\n- Если у этого юнита есть счётчика [ChargeNoir], тратит весь счётчик [ChargeNoir] на себе для получения Сила монет +2\n[DefeatDuel] Получает 4 [Paralysis], наносит -70% final урона, и урон нанесённый этим скиллом не может застаггерить цель",
           "coinlist": [
             {
               "coindescs": [
@@ -1092,7 +1092,7 @@
         {
           "level": 1,
           "name": "Judgement",
-          "desc": "Can Clash with this Skill regardless of Speed\nIf the main target has <color=#ff6000><mark=#ff000040><b><u>3+/6+/9+ [ConfessionSecondPhase], Final Power +2/+3/+5</u></b></mark></color>\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>If the main target has 5+/9+ [ConfessionSecondPhase], gain +1/+3 Atk Weight</u></b></mark></color>\n[WhenUse] If this unit has [ChargeNoir] Count, consume all [ChargeNoir] Count on self to gain Coin Power +2\n[DefeatDuel] Gain 3 [Paralysis], deal -70% final damage, and damage dealt by this Skill cannot Stagger the target",
+          "desc": "С этим скиллом можно клешится независимо от скорости\nЕсли у главной цели есть <color=#ff6000><mark=#ff000040><b><u>3+/6+/9+ [ConfessionSecondPhase], Финальная сила +2/+3/+5</u></b></mark></color>\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>Если у главной цели есть 5+/9+ [ConfessionSecondPhase], получает +1/+3 Вес атаки</u></b></mark></color>\n[WhenUse] Если у этого юнита есть счётчика [ChargeNoir], тратит весь счётчик [ChargeNoir] на себе для получения Сила монет +2\n[DefeatDuel] Получает 3 [Paralysis], наносит -70% final урона, и урон нанесённый этим скиллом не может застаггерить цель",
           "coinlist": [
             {
               "coindescs": [
@@ -1117,10 +1117,10 @@
                   "desc": "This Coin <color=#ff6000><mark=#ff000040><b><u>attacks only the main target</u></b></mark></color>"
                 },
                 {
-                  "desc": "Deal +(missing HP percentage on self)% damage (max 100%)"
+                  "desc": "Наносит +(missing <color=#ADFF2F>ХП</color> percentage на себе)% урона (макс. 100%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Inflict 4 [ExecutionNailSecondPhase]</u></b></mark></color>"
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Наносит 4 [ExecutionNailSecondPhase]</u></b></mark></color>"
                 }
               ]
             }
@@ -1134,7 +1134,7 @@
         {
           "level": 1,
           "name": "Shift + Delete",
-          "desc": "Does not trigger the target's Defense Skill\nIf target has <color=#ff6000><mark=#ff000040><b><u>[GoldenHideWarderThirdPhase] or [GoldenFabricWarderThirdPhase],</u></b></mark></color>, Clash Power -20\nCannot be Staggered before using this Skill\n[DefeatDuel] Gain 10 [Vulnerable] this turn and next turn; damage dealt by this Skill cannot Stagger the target or bring their HP below 1\n[EndSkill] If the Chaplain lost the Clash, <color=#ff6000><mark=#ff000040><b><u>the Chaplain loses 50% of its current Shield</u></b></mark></color> (min 0)",
+          "desc": "не активирует защитный скилл цели\nЕсли на цели есть <color=#ff6000><mark=#ff000040><b><u>[GoldenHideWarderThirdPhase] или [GoldenFabricWarderThirdPhase],</u></b></mark></color>, Сила клеша -20\nНе может застаггерится пока не использует этот скилл\n[DefeatDuel] Получает 10 [Vulnerable] в этом ходу и на следующий ход; урон нанесённый этим скиллом не может застаггерить цель или bring their <color=#ADFF2F>ХП</color> below 1\n[EndSkill] Если the Chaplain lost the Clash, <color=#ff6000><mark=#ff000040><b><u>the Chaplain loses 50% от its current Shield</u></b></mark></color> (мин. 0)",
           "coinlist": [
             {
               "coindescs": [
@@ -1142,7 +1142,7 @@
                   "desc": "[ExtractCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Deal fixed damage equal to 50% of target's current HP</u></b></mark></color> (min 0)"
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Наносит фиксированный урон равный 50% от target's current <color=#ADFF2F>ХП</color></u></b></mark></color> (мин. 0)"
                 }
               ]
             },
@@ -1152,7 +1152,7 @@
                   "desc": "[ExtractCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Deal fixed damage equal to 50% of target's current HP</u></b></mark></color> (min 0)"
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Наносит фиксированный урон равный 50% от target's current <color=#ADFF2F>ХП</color></u></b></mark></color> (мин. 0)"
                 }
               ]
             },
@@ -1162,7 +1162,7 @@
                   "desc": "[ExtractCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Deal fixed damage equal to 200% of target's max HP</u></b></mark></color>"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Наносит фиксированный урон равный 200% от target's макс. <color=#ADFF2F>ХП</color></u></b></mark></color>"
                 }
               ]
             }
@@ -1176,7 +1176,7 @@
         {
           "level": 1,
           "name": "Judgment... Sentencing... Condemnation!",
-          "desc": "Can Clash with this Skill regardless of Speed\nThis Skill does not trigger the target's Defense Skill\nCannot be Staggered before using this Skill\nIf the main target has <color=#ff6000><mark=#ff000040><b><u>3+/6+/9+ [ConfessionSecondPhase], Final Power +2/+3/+5</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>If the main target has [GoldenFabricWarderSecondPhase]:</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- Final Power -10, Clash Power -10</u></b></mark></color>\n[WhenUse] Consume up to 40 [SpreadingVoiceSecondPhase] to:\n- Gain Final Power +3\n- Deal +50% damage\n[WhenUse] Deal +([SpreadingVoiceSecondPhase] Stack)% damage; at Attack End, consume all [SpreadingVoiceSecondPhase] on self\n- <color=#ff6000><mark=#ff000040><b><u>On Clash Lose, this effect does not activate</u></b></mark></color>\n[WhenUse] If this unit has [ChargeNoir] Count, consume all [ChargeNoir] Count on self to gain Coin Power +2\n[DefeatDuel] Gain 5 [Paralysis], deal -75% final damage, and damage dealt by this Skill cannot Stagger the target\n[EndSkill]\n- Gain 2 [Vulnerable] next turn\n- End this turn",
+          "desc": "С этим скиллом можно клешится независимо от скорости\nЭтот скилл не активирует защитный скилл цели\nНе может застаггерится пока не использует этот скилл\nЕсли у главной цели есть <color=#ff6000><mark=#ff000040><b><u>3+/6+/9+ [ConfessionSecondPhase], Финальная сила +2/+3/+5</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если у главной цели есть [GoldenFabricWarderSecondPhase]:</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- Финальная сила -10, Сила клеша -10</u></b></mark></color>\n[WhenUse] Тратит до 40 [SpreadingVoiceSecondPhase] to:\n- Получает Финальная сила +3\n- Наносит +50% урона\n[WhenUse] Наносит +([SpreadingVoiceSecondPhase] стаков)% урона; в конце атаки, тратит все [SpreadingVoiceSecondPhase] на себе\n- <color=#ff6000><mark=#ff000040><b><u>При клеше Теряет, Этот эффект не активируется</u></b></mark></color>\n[WhenUse] Если у этого юнита есть счётчика [ChargeNoir], тратит весь счётчик [ChargeNoir] на себе для получения Сила монет +2\n[DefeatDuel] Получает 5 [Paralysis], наносит -75% final урона, и урон нанесённый этим скиллом не может застаггерить цель\n[EndSkill]\n- Получает 2 [Vulnerable] на следующий ход\n- Заканчивает этот ход",
           "coinlist": [
             {
               "coindescs": []
@@ -1190,17 +1190,17 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Activate the effects of [ConfessionSecondPhase] on target, then consume them all</u></b></mark></color>"
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Активирует the effects of [ConfessionSecondPhase] на цели, then Тратит them все</u></b></mark></color>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "On <color=#ff6000><mark=#ff000040><b><u>Clash Lose</u></b></mark></color>, this Coin <color=#ff6000><mark=#ff000040><b><u>attacks only the main target</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] Inflict 9 [RestrainingNailSecondPhase]</u></b></mark></color>"
+                  "desc": "On <color=#ff6000><mark=#ff000040><b><u>Clash Теряет</u></b></mark></color>, this Coin <color=#ff6000><mark=#ff000040><b><u>attacks only the main target</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] Наносит 9 [RestrainingNailSecondPhase]</u></b></mark></color>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] If it is the main target, inflict 3 [BlackStigmata]"
+                  "desc": "[OnSucceedAttack] Если бьёт по главной цели, наносит 3 [BlackStigmata]"
                 }
               ]
             }
@@ -1214,7 +1214,7 @@
         {
           "level": 1,
           "name": "\"Judgment.\"",
-          "desc": "Can Clash with this Skill regardless of Speed\nIf the main target has <color=#ff6000><mark=#ff000040><b><u>3+/6+/9+ [ConfessionThirdPhase], Final Power +2/+3/+5</u></b></mark></color>\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>If the main target has 5+/9+ [ConfessionThirdPhase], gain +1/+3 Atk Weight</u></b></mark></color>\n[WhenUse] If this unit has [ChargeNoir] Count, consume all [ChargeNoir] Count on self to gain Coin Power +2\n[DefeatDuel] Gain 3 [Paralysis], deal -75% final damage, and damage dealt by this Skill cannot Stagger the target",
+          "desc": "С этим скиллом можно клешится независимо от скорости\nЕсли у главной цели есть <color=#ff6000><mark=#ff000040><b><u>3+/6+/9+ [ConfessionThirdPhase], Финальная сила +2/+3/+5</u></b></mark></color>\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>Если у главной цели есть 5+/9+ [ConfessionThirdPhase], получает +1/+3 Вес атаки</u></b></mark></color>\n[WhenUse] Если у этого юнита есть счётчика [ChargeNoir], тратит весь счётчик [ChargeNoir] на себе для получения Сила монет +2\n[DefeatDuel] Получает 3 [Paralysis], наносит -75% final урона, и урон нанесённый этим скиллом не может застаггерить цель",
           "coinlist": [
             {
               "coindescs": [
@@ -1239,10 +1239,10 @@
                   "desc": "This Coin <color=#ff6000><mark=#ff000040><b><u>attacks only the main target</u></b></mark></color>"
                 },
                 {
-                  "desc": "Deal +(missing HP percentage on self)% damage (max 100%)"
+                  "desc": "Наносит +(missing <color=#ADFF2F>ХП</color> percentage на себе)% урона (макс. 100%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Inflict 4 [ExecutionNailThirdPhase]</u></b></mark></color>"
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Наносит 4 [ExecutionNailThirdPhase]</u></b></mark></color>"
                 }
               ]
             }
@@ -1256,7 +1256,7 @@
         {
           "level": 1,
           "name": "Do you seriously mean to break the Sisyphe System?",
-          "desc": "Can Clash with this Skill regardless of Speed\nThis Skill does not trigger the target's Defense Skill\nCannot be Staggered before using this Skill\nDeal +5% damage for every [ConfessionThirdPhase] on target (against each target separately)\n<color=#ff6000><mark=#ff000040><b><u>If the main target has 3+/6+/9+ [ConfessionThirdPhase], Final Power +2/+3/+5</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>If the main target has [GoldenFabricWarderThirdPhase]:\n- Final Power -10\n- Clash Power -10</u></b></mark></color>\n- All targets of this Skill <color=#ff6000><mark=#ff000040><b><u>gain Shield equal to 50% of their max HP, respectively</u></b></mark></color>; Shield gained from this effect is removed from the Sinner's total Shield at Attack End\n[WhenUse] Consume up to 40 [SpreadingVoiceThirdPhase] to:\n- Gain Final Power +3\n- Deal +50% damage\n[WhenUse] Deal +([SpreadingVoiceThirdPhase] Stack)% damage; at Attack End, consume all [SpreadingVoiceThirdPhase] on self\n- <color=#ff6000><mark=#ff000040><b><u>On Clash Lose, this effect does not activate</u></b></mark></color>\n[WhenUse] If this unit has [ChargeNoir] Count, consume all [ChargeNoir] Count on self to gain Coin Power +2\n[DefeatDuel] Gain 5 [Paralysis], deal -90% final damage, and damage dealt by this Skill cannot Stagger the target\n[EndSkill]\n- Gain 2 [Vulnerable] next turn\n- End this turn",
+          "desc": "С этим скиллом можно клешится независимо от скорости\nЭтот скилл не активирует защитный скилл цели\nНе может застаггерится пока не использует этот скилл\nНаносит +5% урона за каждые [ConfessionThirdPhase] на цели (against each target separately)\n<color=#ff6000><mark=#ff000040><b><u>Если у главной цели есть 3+/6+/9+ [ConfessionThirdPhase], Финальная сила +2/+3/+5</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если у главной цели есть [GoldenFabricWarderThirdPhase]:\n- Финальная сила -10\n- Сила клеша -10</u></b></mark></color>\n- Все Целится на of this Skill <color=#ff6000><mark=#ff000040><b><u>получает щит равный 50% от their макс. <color=#ADFF2F>ХП</color>,, соответственно</u></b></mark></color>; щит, полученный from этот эффект is removed from the Sinner's total Shield в конце атаки\n[WhenUse] Тратит до 40 [SpreadingVoiceThirdPhase] to:\n- Получает Финальная сила +3\n- Наносит +50% урона\n[WhenUse] Наносит +([SpreadingVoiceThirdPhase] стаков)% урона; в конце атаки, тратит все [SpreadingVoiceThirdPhase] на себе\n- <color=#ff6000><mark=#ff000040><b><u>При клеше Теряет, Этот эффект не активируется</u></b></mark></color>\n[WhenUse] Если у этого юнита есть счётчика [ChargeNoir], тратит весь счётчик [ChargeNoir] на себе для получения Сила монет +2\n[DefeatDuel] Получает 5 [Paralysis], наносит -90% final урона, и урон нанесённый этим скиллом не может застаггерить цель\n[EndSkill]\n- Получает 2 [Vulnerable] на следующий ход\n- Заканчивает этот ход",
           "coinlist": [
             {
               "coindescs": []
@@ -1267,24 +1267,24 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Trigger [Switch_Vibration] into [VibrationFocusing]</u></b></mark></color>"
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>ебашит [Switch_Vibration] в [VibrationFocusing]</u></b></mark></color>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Activate the effects of [ConfessionThirdPhase] on target, then consume them all</u></b></mark></color>"
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Активирует the effects of [ConfessionThirdPhase] на цели, then Тратит them все</u></b></mark></color>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "On <color=#ff6000><mark=#ff000040><b><u>Clash Lose</u></b></mark></color>, this Coin <color=#ff6000><mark=#ff000040><b><u>attacks only the main target</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] Inflict 9 [RestrainingNailThirdPhase]</u></b></mark></color>"
+                  "desc": "On <color=#ff6000><mark=#ff000040><b><u>Clash Теряет</u></b></mark></color>, this Coin <color=#ff6000><mark=#ff000040><b><u>attacks only the main target</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] Наносит 9 [RestrainingNailThirdPhase]</u></b></mark></color>"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Trigger [VibrationExplosion] 2 times; then, reduce target's [Vibration] Count by 2"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [VibrationExplosion:*Трясёт сучку*] 2 раза; затем, уменьшает у цели счётчик [Vibration:*Тряски*] на 2"
                 }
               ]
             }
@@ -1298,25 +1298,25 @@
         {
           "level": 1,
           "name": "Give It Back...",
-          "desc": "If target has equipped Defense Skills, deal -90% damage\nClash Power +1 for every [HeavyBlackYarn] on self\n[WhenUse] Base Power +1 for every 5 [TangleBlackYarn] on target (max 2)",
+          "desc": "Если на цели есть экипированные защитные скиллы, наносит -90% урона\nСила клеша +1 за каждые [HeavyBlackYarn] на себе\n[WhenUse] Базовая сила +1 за каждые 5 [TangleBlackYarn] на цели (макс. 2)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Burst]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:*Зелёнки*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [TangleBlackYarn]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [TangleBlackYarn]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Burst]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:*Зелёнки*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [TangleBlackYarn]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [TangleBlackYarn]"
                 }
               ]
             }
@@ -1330,28 +1330,28 @@
         {
           "level": 1,
           "name": "Hand It Over...",
-          "desc": "<color=#ff6000><mark=#ff000040><b><u>Can Clash with this Skill regardless of Speed</u></b></mark></color>\nGain Clash Power equal to [HeavyBlackYarn] on self\n[WhenUse] Clash Power +1 for every 3 [TangleBlackYarn] on the main target (max 8)",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>С этим скиллом можно клешится независимо от скорости</u></b></mark></color>\nПолучает силу клеша, равную [HeavyBlackYarn] на себе\n[WhenUse] Сила клеша +1 за каждые 3 [TangleBlackYarn] на главной цели (макс. 8)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Burst]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:*Зелёнки*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [TangleBlackYarn]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [TangleBlackYarn]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Burst]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:*Зелёнки*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [TangleBlackYarn]"
+                  "desc": "[OnSucceedAttack] Наносит 3 [TangleBlackYarn]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] If target <color=#ff6000><mark=#ff000040><b><u>has 15+ [TangleBlackYarn], Stagger target</u></b></mark></color>"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Если у цели <color=#ff6000><mark=#ff000040><b><u>есть 15+ [TangleBlackYarn], стаггерит цель</u></b></mark></color>"
                 }
               ]
             }
@@ -1364,16 +1364,16 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Don't Take It Away From Me...",
-          "desc": "Gain Clash Power equal to [HeavyBlackYarn] on self\n[WhenUse] Base Power +1 for every 5 [TangleBlackYarn] on the main target (max 2)",
+          "name": "Don't Получает It Away From Me...",
+          "desc": "Получает силу клеша, равную [HeavyBlackYarn] на себе\n[WhenUse] Базовая сила +1 за каждые 5 [TangleBlackYarn] на главной цели (макс. 2)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Наносит +3 счётчика [Burst:*Зелёнки*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [TangleBlackYarn]"
+                  "desc": "[OnSucceedAttack] Наносит 3 [TangleBlackYarn]"
                 }
               ]
             }
@@ -1386,45 +1386,45 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Coiled and Tangled",
-          "desc": "<color=#ff6000><mark=#ff000040><b><u>Can Clash with this Skill regardless of Speed</u></b></mark></color>\nGain Clash Power equal to [HeavyBlackYarn] on self\n[WhenUse] Clash Power +1 for every 3 [TangleBlackYarn] on target (max 8)",
+          "name": "Coiled и Tangled",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>С этим скиллом можно клешится независимо от скорости</u></b></mark></color>\nПолучает силу клеша, равную [HeavyBlackYarn] на себе\n[WhenUse] Сила клеша +1 за каждые 3 [TangleBlackYarn] на цели (макс. 8)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +4 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Наносит +4 счётчика [Burst:*Зелёнки*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [TangleBlackYarn]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [TangleBlackYarn]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 1 [TangleBlackYarn]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 [TangleBlackYarn]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Burst]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:*Зелёнки*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [TangleBlackYarn]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [TangleBlackYarn]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 1 [TangleBlackYarn]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 [TangleBlackYarn]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Burst]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:*Зелёнки*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [TangleBlackYarn]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [TangleBlackYarn]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] If target <color=#ff6000><mark=#ff000040><b><u>has 15+ [TangleBlackYarn], Stagger target</u></b></mark></color>"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Если у цели <color=#ff6000><mark=#ff000040><b><u>есть 15+ [TangleBlackYarn], стаггерит цель</u></b></mark></color>"
                 }
               ]
             }
@@ -1438,28 +1438,28 @@
         {
           "level": 1,
           "name": "Thrashing of an Elden Being",
-          "desc": "<color=#ff6000><mark=#ff000040><b><u>Can Clash with this Skill regardless of Speed</u></b></mark></color>\nLose Clash Power equal to [HeavyBlackYarn] on self\n[WhenUse] Base Power +1 for every 3 [TangleBlackYarn] on the main target (max 3)\n[WhenUse] If the main target has 15+ [TangleBlackYarn], Base Power +3",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>С этим скиллом можно клешится независимо от скорости</u></b></mark></color>\nТеряет Сила клеша равный [HeavyBlackYarn] на себе\n[WhenUse] Базовая сила +1 за каждые 3 [TangleBlackYarn] на главной цели (макс. 3)\n[WhenUse] Если у главной цели есть 15+ [TangleBlackYarn], Базовая сила +3",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Burst]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:*Зелёнки*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [TangleBlackYarn]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [TangleBlackYarn]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Burst]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Burst:*Зелёнки*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [TangleBlackYarn]"
+                  "desc": "[OnSucceedAttack] Наносит 3 [TangleBlackYarn]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] If target <color=#ff6000><mark=#ff000040><b><u>has 15+ [TangleBlackYarn], Stagger target</u></b></mark></color>"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Если у цели <color=#ff6000><mark=#ff000040><b><u>есть 15+ [TangleBlackYarn], стаггерит цель</u></b></mark></color>"
                 }
               ]
             }
@@ -1473,25 +1473,25 @@
         {
           "level": 1,
           "name": "Tangling",
-          "desc": "<color=#ff6000><mark=#ff000040><b><u>Can Clash with this Skill regardless of Speed</u></b></mark></color>\nLose Clash Power equal to [HeavyBlackYarn] on self\n[WhenUse] Base Power +1 for every 3 [TangleBlackYarn] on the main target (max 3)\n[WhenUse] If the main target has 15+ [TangleBlackYarn], Base Power +3",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>С этим скиллом можно клешится независимо от скорости</u></b></mark></color>\nТеряет Сила клеша равный [HeavyBlackYarn] на себе\n[WhenUse] Базовая сила +1 за каждые 3 [TangleBlackYarn] на главной цели (макс. 3)\n[WhenUse] Если у главной цели есть 15+ [TangleBlackYarn], Базовая сила +3",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика [Burst:*Зелёнки*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 5 [TangleBlackYarn]"
+                  "desc": "[OnSucceedAttack] Наносит 5 [TangleBlackYarn]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Burst]"
+                  "desc": "[OnSucceedAttack] Наносит 3 [Burst:*Зелёнки*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 5 [TangleBlackYarn]"
+                  "desc": "[OnSucceedAttack] Наносит 5 [TangleBlackYarn]"
                 }
               ]
             }
@@ -1505,21 +1505,21 @@
         {
           "level": 1,
           "name": "Abyssal Maw",
-          "desc": "<color=#ff6000><mark=#ff000040><b><u>Can Clash with this Skill regardless of Speed</u></b></mark></color>\n[StartBattle] Base Power +1 and deal +10% damage for every 2 [TangleBlackYarn] on target",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>С этим скиллом можно клешится независимо от скорости</u></b></mark></color>\n[StartBattle] Базовая сила +1 и наносит +10% урона за каждые 2 [TangleBlackYarn] на цели",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 5 [TangleBlackYarn]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 5 [TangleBlackYarn]"
                 },
                 {
-                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>Remove 10 [TangleBlackYarn]</u></b></mark></color> on target"
+                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>Убирает 10 [TangleBlackYarn]</u></b></mark></color> на цели"
                 },
                 {
-                  "desc": "[OnSucceedAttack] If target is <color=#ff6000><mark=#ff000040><b><u>Staggered</u></b></mark></color> or if target <color=#ff6000><mark=#ff000040><b><u>has 20+ [TangleBlackYarn]</u></b></mark></color>, Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] Если у цели is <color=#ff6000><mark=#ff000040><b><u>Staggered</u></b></mark></color> или Если у цели <color=#ff6000><mark=#ff000040><b><u>есть 20+ [TangleBlackYarn]</u></b></mark></color>, Повторно использует эту монету (Один раз за скилл)"
                 },
                 {
-                  "desc": "[ReUseOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Deal fixed damage equal to 150% of target's max HP</u></b></mark></color>"
+                  "desc": "[ReUseOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Наносит фиксированный урон равный 150% от target's макс. <color=#ADFF2F>ХП</color></u></b></mark></color>"
                 }
               ]
             }
@@ -1533,16 +1533,16 @@
         {
           "level": 1,
           "name": "Cleansing",
-          "desc": "[DuelCounter]\n[WhenUse] Base Power +1 for every 2 [TangleBlackYarn] on target\n[WinDuel] <color=#ff6000><mark=#ff000040><b><u>Remove all [TangleBlackYarn] on target</u></b></mark></color>, then remove all [SickBlackYarn] from the Part that used this Skill\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>Remove all [TangleBlackYarn] on target</u></b></mark></color>, then halve the [SickBlackYarn] from the Part that used this Skill (rounded up)",
+          "desc": "[DuelCounter]\n[WhenUse] Базовая сила +1 за каждые 2 [TangleBlackYarn] на цели\n[WinDuel] <color=#ff6000><mark=#ff000040><b><u>Убирает все [TangleBlackYarn] на цели</u></b></mark></color>, затем убирает все [SickBlackYarn] с части, которая использовала этот скилл\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>Убирает все [TangleBlackYarn] на цели</u></b></mark></color>, затем убирает половину [SickBlackYarn] с части, которая использовала этот скилл (округляется вверх)",
           "flavor": "Alas, the remnants of the elden age cannot be cleansed away in the Age of the Department Store.",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Burst]"
+                  "desc": "[OnSucceedAttack] Наносит 3 [Burst:*Зелёнки*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Binding] next turn"
+                  "desc": "[OnSucceedAttack] Наносит 3 [Binding] на следующий ход"
                 }
               ]
             }
@@ -1556,19 +1556,19 @@
         {
           "level": 1,
           "name": "Thou hast sinned...",
-          "desc": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>Final Power +2 for every Candle of Retribution on the field</u></b></mark></color> (max 8)\n- At 10+ [ChargeNoir] Count, Clash Power +1\n[WhenUse] Gain +3 [ChargeNoir] Count\n[DefeatDuel] Damage dealt by this Skill cannot Stagger the target",
+          "desc": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>Финальная сила +2 за каждые Candle of Retribution на поле</u></b></mark></color> (макс. 8)\n- При 10+ счётчика [ChargeNoir], Сила клеша +1\n[WhenUse] Получает +3 счётчика [ChargeNoir]\n[DefeatDuel] Урон, нанесённый этим скиллом не может застаггерить цель",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Sinking]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Sinking:*Депрессии*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Sinking]"
+                  "desc": "[OnSucceedAttack] Наносит 2 [Sinking:*Депрессии*]"
                 }
               ]
             }
@@ -1582,12 +1582,12 @@
         {
           "level": 1,
           "name": "Atone.",
-          "desc": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>Final Power +3 for every Candle of Retribution on the field</u></b></mark></color> (max 12)\n- At 15+ [ChargeNoir] Count, consume 5 [ChargeNoir] Count to gain Final Power +2\n[WhenUse] Gain +5 [ChargeNoir] Count\n[DefeatDuel] Damage dealt by this Skill cannot Stagger the target",
+          "desc": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>Финальная сила +3 за каждые Candle of Retribution на поле</u></b></mark></color> (макс. 12)\n- При 15+ счётчика [ChargeNoir], Тратит 5 счётчика [ChargeNoir] для получения Финальная сила +2\n[WhenUse] Получает +5 счётчика [ChargeNoir]\n[DefeatDuel] Урон, нанесённый этим скиллом не может застаггерить цель",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Sinking] Count"
+                  "desc": "[OnSucceedAttack] Наносит +3 счётчика [Sinking:*Депрессии*]"
                 }
               ]
             },
@@ -1597,10 +1597,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 2 [Sinking]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Sinking:*Депрессии*]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Inflict 1 [Binding]</u></b></mark></color> next turn"
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Наносит 1 [Binding]</u></b></mark></color> на следующий ход"
                 }
               ]
             }
@@ -1614,32 +1614,32 @@
         {
           "level": 1,
           "name": "Repent.",
-          "desc": "If target has <color=#ff6000><mark=#ff000040><b><u>9 [ConfessionSecondPhase], Final Power +2</u></b></mark></color>\n[WhenUse] Consume up to 15 [SpreadingVoiceSecondPhase]\n- Final Power +1, deal +15% damage\n[WhenUse] Gain +4 [ChargeNoir] Count\n[DefeatDuel] Deal -70% final damage and damage dealt by this Skill cannot Stagger the target",
+          "desc": "Если на цели есть <color=#ff6000><mark=#ff000040><b><u>9 [ConfessionSecondPhase], Финальная сила +2</u></b></mark></color>\n[WhenUse] Тратит до 15 [SpreadingVoiceSecondPhase]\n- Финальная сила +1, наносит +15% урона\n[WhenUse] Получает +4 счётчика [ChargeNoir]\n[DefeatDuel] Наносит -70% final урона и урон нанесённый этим скиллом не может застаггерить цель",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [MarkingNail]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [MarkingNail]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 2 [Sinking]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Sinking:*Депрессии*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [MarkingNail]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [MarkingNail]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 3 [Sinking]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 3 [Sinking:*Депрессии*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [MarkingNail]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [MarkingNail]"
                 }
               ]
             }
@@ -1653,32 +1653,32 @@
         {
           "level": 1,
           "name": "Receive thy punishment.",
-          "desc": "If target has <color=#ff6000><mark=#ff000040><b><u>6+/9+ [ConfessionSecondPhase], Final Power +2/+3</u></b></mark></color>\n[WhenUse] Consume up to 15 [SpreadingVoiceSecondPhase]\n- Final Power +2, deal +30% damage\n[WhenUse] Gain +4 [ChargeNoir] Count\n[DefeatDuel] Deal -70% final damage and damage dealt by this Skill cannot Stagger the target",
+          "desc": "Если на цели есть <color=#ff6000><mark=#ff000040><b><u>6+/9+ [ConfessionSecondPhase], Финальная сила +2/+3</u></b></mark></color>\n[WhenUse] Тратит до 15 [SpreadingVoiceSecondPhase]\n- Финальная сила +2, наносит +30% урона\n[WhenUse] Получает +4 счётчика [ChargeNoir]\n[DefeatDuel] Наносит -70% final урона и урон нанесённый этим скиллом не может застаггерить цель",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [CeremonialNail]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [CeremonialNail]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict +2 [Sinking] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит +2 счётчика [Sinking:*Депрессии*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [CeremonialNail]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [CeremonialNail]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict +3 [Sinking] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит +3 счётчика [Sinking:*Депрессии*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [CeremonialNail]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [CeremonialNail]"
                 }
               ]
             }
@@ -1692,35 +1692,35 @@
         {
           "level": 1,
           "name": "\"Repent.\"",
-          "desc": "If target has <color=#ff6000><mark=#ff000040><b><u>9 [ConfessionThirdPhase], Final Power +2</u></b></mark></color>\n[WhenUse] Consume up to 15 [SpreadingVoiceThirdPhase]\n- Final Power +1, deal +15% damage\n[WhenUse] Gain +5 [ChargeNoir] Count\n[DefeatDuel] Deal -70% final damage and damage dealt by this Skill cannot Stagger the target",
+          "desc": "Если на цели есть <color=#ff6000><mark=#ff000040><b><u>9 [ConfessionThirdPhase], Финальная сила +2</u></b></mark></color>\n[WhenUse] Тратит до 15 [SpreadingVoiceThirdPhase]\n- Финальная сила +1, наносит +15% урона\n[WhenUse] Получает +5 счётчика [ChargeNoir]\n[DefeatDuel] Наносит -70% final урона и урон нанесённый этим скиллом не может застаггерить цель",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [GoldenNail]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [GoldenNail]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 [Vibration:*Тряски*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [GoldenNail]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [GoldenNail]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 3 [Vibration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 3 [Vibration:*Тряски*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [GoldenNail]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [GoldenNail]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [VibrationExplosion:*Трясёт сучку*]; затем, уменьшает у цели счётчик [Vibration:*Тряски*] на 1"
                 }
               ]
             }
@@ -1734,35 +1734,35 @@
         {
           "level": 1,
           "name": "\"Receive thy punishment.\"",
-          "desc": "If target has <color=#ff6000><mark=#ff000040><b><u>6+/9+ [ConfessionThirdPhase], Final Power +2/+3</u></b></mark></color>\n[WhenUse] Consume up to 15 [SpreadingVoiceThirdPhase]\n- Final Power +2, deal +30% damage\n[WhenUse] Gain +6 [ChargeNoir] Count\n[DefeatDuel] Deal -70% final damage and damage dealt by this Skill cannot Stagger the target",
+          "desc": "Если на цели есть <color=#ff6000><mark=#ff000040><b><u>6+/9+ [ConfessionThirdPhase], Финальная сила +2/+3</u></b></mark></color>\n[WhenUse] Тратит до 15 [SpreadingVoiceThirdPhase]\n- Финальная сила +2, наносит +30% урона\n[WhenUse] Получает +6 счётчика [ChargeNoir]\n[DefeatDuel] Наносит -70% final урона и урон нанесённый этим скиллом не может застаггерить цель",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [GoldenNail]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [GoldenNail]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict +2 [Vibration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит +2 счётчика [Vibration:*Тряски*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [GoldenNail]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [GoldenNail]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict +3 [Vibration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит +3 счётчика [Vibration:*Тряски*]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [GoldenNail]"
+                  "desc": "[OnSucceedAttack] Наносит 1 [GoldenNail]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [VibrationExplosion:*Трясёт сучку*]; затем, уменьшает у цели счётчик [Vibration:*Тряски*] на 1"
                 }
               ]
             }
@@ -1776,7 +1776,7 @@
         {
           "level": 1,
           "name": "Systemwide Ban",
-          "desc": "<color=#ff6000><mark=#ff000040><b><u>[CantChangeTarget]</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>Sinners that have [GoldenHideWarderThirdPhase] can Clash with this Skill</u></b></mark></color> regardless of Speed\nPrioritizes Sinners that have [RestrainingNailThirdPhase]\nDoes not trigger the target's Defense Skill\nCannot be Staggered before using this Skill\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>If target has [GoldenHideWarderThirdPhase], Clash Power -25</u></b></mark></color>\n[DefeatDuel] Gain 5 [Vulnerable] next turn\n[EndBattle] Consume all [SpreadingVoiceThirdPhase] on self",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>[CantChangeTarget]</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>Sinners that have [GoldenHideWarderThirdPhase] can Clash with this Skill</u></b></mark></color> независимо от Speed\nPrioritizes грешников that have [RestrainingNailThirdPhase]\nне активирует защитный скилл цели\nНе может застаггерится пока не использует этот скилл\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если на цели есть [GoldenHideWarderThirdPhase], Сила клеша -25</u></b></mark></color>\n[DefeatDuel] Получает 5 [Vulnerable] на следующий ход\n[EndBattle] тратит все [SpreadingVoiceThirdPhase] на себе",
           "coinlist": [
             {
               "coindescs": [
@@ -1784,7 +1784,7 @@
                   "desc": "[ExtractCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Deal fixed damage equal to 200% of target's max HP</u></b></mark></color>"
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Наносит фиксированный урон равный 200% от target's макс. <color=#ADFF2F>ХП</color></u></b></mark></color>"
                 }
               ]
             }
