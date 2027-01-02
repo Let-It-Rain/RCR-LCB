@@ -1,0 +1,974 @@
+﻿{
+  "dataList": [
+    {
+      "id": 128801,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Копьё, пронзающее прилив",
+          "desc": "[WhenUse] Сила в столкновении +1 за каждых двух противников с <sprite name=\"ColdAirDOQ\"><color=#e30000><u><link=\"ColdAirDOQ\">Холодом</link></u></color> на поле боя (До 2)\n[WhenUse] Итоговая сила +1 за каждый <sprite name=\"ColdAirDOQ\"><color=#e30000><u><link=\"ColdAirDOQ\">Холод</link></u></color> на цели (До 2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 128802,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Копьё, разрушающее волны",
+          "desc": "[WhenUse] Базовая сила +1 за каждых двух противников с <sprite name=\"ColdAirDOQ\"><color=#e30000><u><link=\"ColdAirDOQ\">Холодом</link></u></color> на поле боя (До 2)\n[WhenUse] Если на цели есть <sprite name=\"ColdAirDOQ\"><color=#e30000><u><link=\"ColdAirDOQ\">Холод</link></u></color>, Количество целей повышается на 1\n[WhenUse] Итоговая сила +1 за каждый <sprite name=\"ColdAirDOQ\"><color=#e30000><u><link=\"ColdAirDOQ\">Холод</link></u></color> на главной цели (До 2)\n[DefeatDuel] Наносит на 50% меньше урона и не может Оглушить целей",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 2\n- Если на цели есть <sprite name=\"ColdAirDOQ\"><color=#e30000><u><link=\"ColdAirDOQ\">Холод</link></u></color>, также наносит ей 1 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 3 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 128803,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Охота за волнами",
+          "desc": "※ Нацеливается на противников с <sprite name=\"FreezingDOQ\"><color=#e30000><u><link=\"FreezingDOQ\">Обморожением</link></u></color>\n\n[nxCenterLine]\n\n[WhenUse] Если главная цель в состоянии <sprite name=\"FreezingDOQ\"><color=#e30000><u><link=\"FreezingDOQ\">Обморожения</link></u></color>, Количество целей повышается на 2\n[WhenUse] Сила монет +1 за каждых двух противников с <sprite name=\"ColdAirDOQ\"><color=#e30000><u><link=\"ColdAirDOQ\">Холодом</link></u></color> на поле боя (До 2)\n[DefeatDuel] Наносит на 50% меньше урона и не может Оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttackHead] Получает 3 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> (Единожды за ход)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[TargetKill] Восстанавливает себе 20 <color=#80c9ff>СД</color>, если цель находилась в состоянии <sprite name=\"FreezingDOQ\"><color=#e30000><u><link=\"FreezingDOQ\">Обморожения</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 128804,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Убить океан, убить океан!!",
+          "desc": "[CantDuel]\n[WhenUse] Наносит на 5% больше урона за каждого противника с <sprite name=\"ColdAirDOQ\"><color=#e30000><u><link=\"ColdAirDOQ\">Холодом</link></u></color> на поле боя (До 30%)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 5 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttackHead] Получает 3 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> (Единожды за ход)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит (10 × (<sprite name=\"ColdAirDOQ\"><color=#e30000><u><link=\"ColdAirDOQ\">Холод</link></u></color> цели + 1)) дополнительного урона <color=#1cc7f1>Унынием</color>"
+                },
+                {
+                  "desc": "[TargetKill] Восстанавливает себе 20 <color=#80c9ff>СД</color>, если цель находилась в состоянии <sprite name=\"FreezingDOQ\"><color=#e30000><u><link=\"FreezingDOQ\">Обморожения</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 128805,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Убить океан, убить океан!!",
+          "desc": "※ Нацеливается на противников с <sprite name=\"FreezingDOQ\"><color=#e30000><u><link=\"FreezingDOQ\">Обморожением</link></u></color>\n\n[nxCenterLine]\n\n[WhenUse] Наносит на 5% больше урона за каждого противника с <sprite name=\"ColdAirDOQ\"><color=#e30000><u><link=\"ColdAirDOQ\">Холодом</link></u></color> на поле боя (До 30%)\n[WhenUse] Сила монет +1 за каждых двух противников с <sprite name=\"ColdAirDOQ\"><color=#e30000><u><link=\"ColdAirDOQ\">Холодом</link></u></color> на поле боя (До 3)\n[DefeatDuel] Наносит на 80% меньше урона и не может Оглушить целей",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 5 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 1"
+                },
+                {
+                  "desc": "[OnSucceedAttackHead] Получает 3 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> (Единожды за ход)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит (10 × (<sprite name=\"ColdAirDOQ\"><color=#e30000><u><link=\"ColdAirDOQ\">Холод</link></u></color> цели + 1)) дополнительного урона <color=#1cc7f1>Унынием</color>"
+                },
+                {
+                  "desc": "[TargetKill] Восстанавливает себе 20 <color=#80c9ff>СД</color>, если цель находилась в состоянии <sprite name=\"FreezingDOQ\"><color=#e30000><u><link=\"FreezingDOQ\">Обморожения</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 128806,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Неукротимый рыцарь",
+          "desc": "<sprite name=\"CanDuelGuard\"><color=#9f6a3a><u><link=\"CanDuelGuard\">Блок столкновением</link></u></color>\n[WhenUse] Получает 2 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешки</link></u></color> на следующий ход (Единожды за ход)\n[WinDuel] Восстанавливает 15 <color=#80c9ff>СД</color>\n[DefeatDuel] Теряет 10 <color=#80c9ff>СД</color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 128901,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Инъекция клеток моря",
+          "desc": "[OnDirectAttack] Сила монет +2",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 5 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 <sprite name=\"SeaTerrorCell\"><color=#e30000><u><link=\"SeaTerrorCell\">Ассимиляцию с морем</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 128902,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Раздирающий срез",
+          "desc": "Итоговая сила +1 за каждые 6 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на цели (До 2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color> на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 128903,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Качающийся срез",
+          "desc": "[WhenUse] Сила монет +1 за каждое <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color> на цели (До 2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Paralysis\"><color=#e30000><u><link=\"Paralysis\">Паралича</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 128904,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Множественные удары",
+          "desc": "Итоговая сила +1 за каждые 6 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на цели (До 2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит урон <color=#1cc7f1>Унынием</color> в количестве <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color> на цели"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 129101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Единая воля",
+          "desc": "Сила монет +1 за каждые 6 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на цели (До 2)\n[StartBattle] Даёт 2 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешки</link></u></color> на следующий ход Культисту с наименьшей Скоростью",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражение нервов</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color> на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 129102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Распространяющий блаженство",
+          "desc": "Сила монет +1 за каждые 6 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на цели (До 2)\n[StartBattle] Даёт 2 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышения силы атаки</link></u></color> на следующий ход Культисту с наибольшей Скоростью",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 129103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Обряд освобождения",
+          "desc": "Сила монет +1 за каждые 6 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на цели (До 2)\n[WhenUse] Итоговая сила +2 против целей со <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связыванием</link></u></color>\n[WinDuel] Наносит 6 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> цели",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывания</link></u></color> на следующий ход"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 129104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Адаптация к окружению",
+          "desc": "Итоговая сила +1 за каждые 6 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на цели (До 2)\n[StartBattle] Получает 50 <color=#366ffb>OЗ Щита</color>\n[EndBattle] Если щит не истощён, получает 2 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышения силы атаки</link></u></color> на следующий ход",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 129105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Для привязанных к земле сородичей",
+          "desc": "[WhenUse] Итоговая сила +3, если находится на территории <sprite name=\"NetherseaBrandUnit\"><color=#e30000><u><link=\"NetherseaBrandUnit\">Заражения подморья</link></u></color>\n- Итоговая сила повышается ещё на 1 с каждой стадией <sprite name=\"NetherseaBrandUnit\"><color=#e30000><u><link=\"NetherseaBrandUnit\">Заражения подморья</link></u></color>\n[WhenUse] Сила монет +1 за каждые 6 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на главной цели (До 2)\n[BeforeAttack] Если <sprite name=\"NetherseaBrandUnit\"><color=#e30000><u><link=\"NetherseaBrandUnit\">Заражения подморья</link></u></color> достигло 2 стадии и выше, наносит на 1 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражение нервов</link></u></color> больше этой атакой",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 <sprite name=\"SeaTerrorCell\"><color=#e30000><u><link=\"SeaTerrorCell\">Ассимиляцию с морем</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 <sprite name=\"SeaTerrorCell\"><color=#e30000><u><link=\"SeaTerrorCell\">Ассимиляцию с морем</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 <sprite name=\"SeaTerrorCell\"><color=#e30000><u><link=\"SeaTerrorCell\">Ассимиляцию с морем</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_comment": "/* ДО НЕРФА */",
+      "id": 129701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Путь поспешного ЭГО",
+          "desc": "[CantDuel]\nНе наносит урона целям\n[EndSkill] Получает 100 <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color>",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "_comment": "/* ДО НЕРФА */",
+      "id": 129702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Отголоски передышки",
+          "desc": "[CantIdentify]\nНацеливается в первую очередь на союзников с наименьшими текущими <color=#00ff9c>ОЗ</color>\nНе наносит урона союзникам\nСила в столкновении +1 за каждые 3 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на цели (До 4)\n[StartBattle] Если среди целей есть союзники, восстанавливает им 20% от максимальных <color=#00ff9c>ОЗ</color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Если целью является союзник, даёт ему по 1 <sprite name=\"DefenseUp\"><color=#f8c200><u><link=\"DefenseUp\">Повышению уровня защиты</link></u></color> на этот и следующий ход за каждые 4 <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color>, потраченной на его призыв (До 5)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если целью является противник, наносит ему 3 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> и 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_comment": "/* ДО НЕРФА */",
+      "id": 129703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Отголоски вознесения",
+          "desc": "[CantIdentify]\nНацеливается в первую очередь на союзников с наибольшими текущими <color=#00ff9c>ОЗ</color>\nНе наносит урона союзникам\nСила в столкновении +1 за каждые 3 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на цели (До 4)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Если целью является союзник, даёт ему по 1 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышению уровня атаки</link></u></color> на этот и следующий ход за каждые 4 <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color>, потраченной на его призыв (До 5)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если целью является противник, наносит ему 3 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> и 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_comment": "/* ДО НЕРФА */",
+      "id": 129704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Цикличная экосистема",
+          "desc": "<sprite name=\"CanDuelGuard\"><color=#9f6a3a><u><link=\"CanDuelGuard\">Блок столкновением</link></u></color>\n[EndBattle] Тратит <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинную адаптацию</link></u></color> за каждого живого союзника и даёт им всем <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышение урона</link></u></color> на следующий ход в количестве ходов, которые они живы (До 3)\n[DefeatDuel] Не даёт <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышение урона</link></u></color> союзникам от эффекта выше",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_comment": "/* ДО НЕРФА */",
+      "id": 129705,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "С глубоким сними милосердием.",
+          "desc": "[CantIdentify]\n[nxCenterLine]\nНе наносит урона союзникам\nБазовая сила +1 за каждые 3 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color> на главной цели (До 9)\n\n[DefeatDuel]\n- Получает 3 <sprite name=\"ResultReduction\"><color=#e30000><u><link=\"ResultReduction\">Понижения силы</link></u></color> и 3 <sprite name=\"Paralysis\"><color=#e30000><u><link=\"Paralysis\">Паралича</link></u></color>\n- Наносит на 80% меньше урона и не может Оглушить целей\n- Наносит вдвое меньше <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color> этой атакой, а также не наносит <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color> и не повышает его счётчик\n- Получает вдвое меньше <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color> от эффекта ниже\n\n[EndSkill] Получает 100 <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color>\n[EndBattle] Создаёт <sprite name=\"NetherseaBrandUnit\"><color=#e30000><u><link=\"NetherseaBrandUnit\">Заражение подморья</link></u></color> первой стадии в следующем ходе",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если целью является союзник, восстанавливает ему 10% от максимальных <color=#00ff9c>ОЗ</color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если целью является противник, наносит ему 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если целью является союзник, восстанавливает ему 10% от максимальных <color=#00ff9c>ОЗ</color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если целью является противник, наносит ему 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если целью является союзник, восстанавливает ему 10% от максимальных <color=#00ff9c>ОЗ</color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если целью является противник, наносит ему 4 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>\n[OnSucceedAttack] Если целью является противник, наносит ему 4 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> и повышает его счётчик на 4"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_comment": "/* ДО НЕРФА */",
+      "id": 129706,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Движение волн",
+          "desc": "[WhenUse] При 50 и более <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color> тратит 5 её единиц, чтобы нанести на 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color> больше монетами этой атаки\n[WhenUse] Тратит по 1 <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color> за каждые 5 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color> на цели, чтобы получить +1 к Силе в столкновении (До 5)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 4 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_comment": "/* ДО НЕРФА */",
+      "id": 129707,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Агрессивные течения",
+          "desc": "[WhenUse] При 50 и более <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color> тратит 4 её единицы, чтобы получить +1 к Силе монет\n[WhenUse] Тратит по 3 <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color> за каждые 10 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color> на цели, чтобы получить +1 к Силе монет <nobr>(До 2)</nobr>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> <nobr>на 3</nobr>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_comment": "/* ДО НЕРФА */",
+      "id": 129708,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Колышущиеся волны",
+          "desc": "[WhenUse] Сила монет +1 за каждые 3 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color> на цели (До 9)\n[EndBattle] Тратит до 10 <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color> и получает половину от потраченного значения в виде <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышений уровня атаки</link></u></color> на следующий ход (До 5; округляется вверх)\n[DefeatDuel] Не получает <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышение уровня атаки</link></u></color> на следующий ход от эффекта выше",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 3 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> и повышает его счётчик на 2"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 6 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 129709,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Прежде чем сострадание, в которое они верят… станет совершенно бесполезным.",
+          "desc": "※ Нацеливается на противника с наибольшим <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражением нервов</link></u></color>\n\n[nxCenterLine]\n\nБазовая сила +1 за каждые 3 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color> на главной цели (До 9)\n\n[DefeatDuel]\n- Получает 3 <sprite name=\"ResultReduction\"><color=#e30000><u><link=\"ResultReduction\">Понижения силы</link></u></color> и 3 <sprite name=\"Paralysis\"><color=#e30000><u><link=\"Paralysis\">Паралича</link></u></color>\n- Наносит на 80% меньше урона и не может Оглушить целей\n- Наносит вдвое меньше <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color> этой атакой, а также не наносит <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color> и не повышает его счётчик\n- Получает вдвое меньше <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color> и <color=#366ffb>OЗ Щита</color> от эффектов ниже\n\n[EndSkill] Получает 100 <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color> и <color=#366ffb>OЗ Щита</color> в размере 20% от своих максимальных <color=#00ff9c>ОЗ</color>, а затем заканчивает этот ход\n[EndBattle] Создаёт <sprite name=\"NetherseaBrandUnit\"><color=#e30000><u><link=\"NetherseaBrandUnit\">Заражение подморья</link></u></color> первой стадии в следующем ходе",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 4 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 4"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 4 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> и повышает его счётчик на 4"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 6 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 130301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Путь поспешного ЭГО",
+          "desc": "[CantDuel]\nНе наносит урона целям\n[EndSkill] Получает 100 <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color>",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 130302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Отголоски передышки",
+          "desc": "[CantIdentify]\nНацеливается в первую очередь на союзников с наименьшими текущими <color=#00ff9c>ОЗ</color>\nНе наносит урона союзникам\nСила в столкновении +1 за каждые 3 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на цели (До 4)\n[StartBattle] Если среди целей есть союзники, восстанавливает им 20% от максимальных <color=#00ff9c>ОЗ</color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Если целью является союзник, даёт ему по 1 <sprite name=\"DefenseUp\"><color=#f8c200><u><link=\"DefenseUp\">Повышению уровня защиты</link></u></color> на этот и следующий ход за каждые 4 <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color>, потраченной на его призыв (До 5)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если целью является противник, наносит ему 3 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> и 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 130303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Отголоски вознесения",
+          "desc": "[CantIdentify]\nНацеливается в первую очередь на союзников с наибольшими текущими <color=#00ff9c>ОЗ</color>\nНе наносит урона союзникам\nСила в столкновении +1 за каждые 3 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на цели (До 4)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Если целью является союзник, даёт ему по 1 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышению уровня атаки</link></u></color> на этот и следующий ход за каждые 4 <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color>, потраченной на его призыв (До 5)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если целью является противник, наносит ему 3 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> и 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 130304,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Цикличная экосистема",
+          "desc": "<sprite name=\"CanDuelGuard\"><color=#9f6a3a><u><link=\"CanDuelGuard\">Блок столкновением</link></u></color>\n[EndBattle] Тратит <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинную адаптацию</link></u></color> за каждого живого союзника и даёт им всем <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышение урона</link></u></color> на следующий ход в количестве ходов, которые они живы (До 3)\n[DefeatDuel] Не даёт <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышение урона</link></u></color> союзникам от эффекта выше",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 130305,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "С глубоким сними милосердием.",
+          "desc": "[CantIdentify]\n[nxCenterLine]\nНе наносит урона союзникам\nБазовая сила +1 за каждые 3 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color> на главной цели (До 9)\n\n[DefeatDuel]\n- Получает 3 <sprite name=\"ResultReduction\"><color=#e30000><u><link=\"ResultReduction\">Понижения силы</link></u></color> и 3 <sprite name=\"Paralysis\"><color=#e30000><u><link=\"Paralysis\">Паралича</link></u></color>\n- Наносит на 80% меньше урона и не может Оглушить целей\n- Наносит вдвое меньше <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color> этой атакой, а также не наносит <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color> и не повышает его счётчик\n- Получает вдвое меньше <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color> от эффекта ниже\n\n[EndSkill] Получает 100 <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color>\n[EndBattle] Создаёт <sprite name=\"NetherseaBrandUnit\"><color=#e30000><u><link=\"NetherseaBrandUnit\">Заражение подморья</link></u></color> первой стадии в следующем ходе",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если целью является союзник, восстанавливает ему 10% от максимальных <color=#00ff9c>ОЗ</color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если целью является противник, наносит ему 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если целью является союзник, восстанавливает ему 10% от максимальных <color=#00ff9c>ОЗ</color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если целью является противник, наносит ему 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если целью является союзник, восстанавливает ему 10% от максимальных <color=#00ff9c>ОЗ</color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если целью является противник, наносит ему 4 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>\n[OnSucceedAttack] Если целью является противник, наносит ему 4 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> и повышает его счётчик на 4"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 130306,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Движение волн",
+          "desc": "[WhenUse] При 50 и более <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color> тратит 5 её единиц, чтобы нанести на 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color> больше монетами этой атаки\n[WhenUse] Тратит по 1 <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color> за каждые 10 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color> на цели, чтобы получить +1 к Силе в столкновении (До 2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 130307,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Агрессивные течения",
+          "desc": "[WhenUse] При 50 и более <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color> тратит 4 её единицы, чтобы получить +1 к Силе монет\n[WhenUse] Тратит по 3 <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color> за каждые 10 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color> на цели, чтобы получить +1 к Силе монет <nobr>(До 2)</nobr>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> <nobr>на 3</nobr>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 130308,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Колышущиеся волны",
+          "desc": "[WhenUse] Сила монет +1 за каждые 5 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color> на цели (До 5)\n[EndBattle] Тратит до 10 <sprite name=\"AbyssalVitality\"><color=#f8c200><u><link=\"AbyssalVitality\">Глубинной адаптации</link></u></color> и получает половину от потраченного значения в виде <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышений уровня атаки</link></u></color> на следующий ход (До 5; округляется вверх)\n[DefeatDuel] Не получает <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышение уровня атаки</link></u></color> на следующий ход от эффекта выше",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 3 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> и повышает его счётчик на 2"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

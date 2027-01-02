@@ -1,0 +1,387 @@
+﻿{
+  "dataList": [
+    {
+      "id": 9284,
+      "name": "Вышедшая из моды одежда Ле Руж",
+      "desc": "Усиливает восстановление <color=#00ff9c>ОЗ</color> от эффектов <link=\"ATL_Breath\"><u>Б</u>азовых</link> Атакующих навыков и их монет на 50%. (До 3 раз за ход; округляется вних)\n\n\n[Эффекты ниже активируются для <b>「От-кутюр::Бутик дю «Руж»」</b> Измаил]\n\nНачало хода: если Измаил до этого момнента не входила в состояние <sprite name=\"RougeIshmaelCocoon\"><color=#a16a3b><u><link=\"RougeIshmaelCocoon\">Примерочной</link></u></color> и на поле боя присутствует <b>「От-кутюр::Багряный бог «Ле Руж»」</b> Синклер, то Измал сразу входит в состояние <sprite name=\"RougeIshmaelCocoon\"><color=#a16a3b><u><link=\"RougeIshmaelCocoon\">Примерочной</link></u></color>. (Единожды за битву)\n- Вызывающие вход в состояние <sprite name=\"RougeIshmaelCocoon\"><color=#a16a3b><u><link=\"RougeIshmaelCocoon\">Примерочной</link></u></color> эффекты из её пассивных умений не активируются после этого.",
+      "simpleDesc": [
+        {
+          "abilityID": 9284,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 92841,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9285,
+      "name": "Газировка",
+      "desc": "Для Идентичностей, восстанавливавших <color=#00ff9c>ОЗ</color> эффектами навыков или их монет в течение хода:\n- Увеличивает наносимый в следующем ходе урон на 10%;\n- Даёт на следующий ход (Сумма восстановленных Идентичностью <color=#00ff9c>ОЗ</color> в течение хода / 10) <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышений уровня атаки</link></u></color> на следующий ход. (До 6; не учитывая излишнее восстановление; округляется вниз)\n\nКонец хода: если на поле боя присутствуют другие Идентичности той же фракции, что и активировавшая эффект выше, то даёт им на следующий ход половину от полученных этой Идентичностью <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышений уровня атаки</link></u></color>. (Минимум 1; до 3 на всех других Идентичностей в сумме; округляется вниз)",
+      "simpleDesc": [
+        {
+          "abilityID": 9285,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9286,
+      "name": "Брюки «Мезон дю Нуар»",
+      "desc": "Когда Идентичность, чья сила <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> равна 2 и более, <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провоцирует Тремор</link></u></color> на противнике:\n- Наносит противнику (Сила × счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> этой Идентичности) урона <color=#9808de>Завистью</color>; (До 100 урона за раз; до 2 раз за навык Идентичности)\n- При каждом втором срабатывании этого эффекта наносит противнику 3 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывания</link></u></color> на следующий ход.\n\nПри каждой <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провокации Тремора</link></u></color> используя навыки: даёт сделавшей это Идентичности (Сила её <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> / 3) <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышений уровня атаки</link></u></color> на следующий ход. (До 5 за ход; округляется вниз)",
+      "simpleDesc": [
+        {
+          "abilityID": 9286,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 92861,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9287,
+      "name": "Туфли Ле Нуар с ремешком",
+      "desc": "Когда противник получает удар от Идентичности, имеющей наибольшие среди других Идентичностей <color=#366ffb>OЗ Щита</color>: наносит противнику (Текущие <color=#366ffb>OЗ Щита</color> этой Идентичности / 2) урона <color=#fed133>Леностью</color>. (До 100 урона за раз; до 2 раз за навык Идентичности; округляется вниз)\n- Если на поле боя 2 Идентичности с одинаковым количеством <color=#366ffb>OЗ Щита</color>, то эффект активируется для той, которая имеет самый ранний порядковый номер в команде.\n\nЕсли активирующая эффект выше Идентичность способна использовать <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряд</link></u></color>, то наносимый противнику урон <color=#fed133>Леностью</color> увеличивается вдвое и может быть активирован до 3 раз за навык вместо 2.",
+      "simpleDesc": [
+        {
+          "abilityID": 9287,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9288,
+      "name": "Булавка Короля иглоделия",
+      "desc": "Начало хода: если никто из противников не имеет <sprite name=\"NiddleExpected\"><color=#e30000><u><link=\"SewingKingMark\">Метки Короля иглоделия</link></u></color>, то наносит её случайному противнику. (Части в фокусированных битвах)",
+      "simpleDesc": [
+        {
+          "abilityID": 9288,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9289,
+      "name": "Хрящ",
+      "desc": "Урон навыков, которые тратят счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особый Заряд</u></color>, повышается на (Сила своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> × 2)%. (До 10%)\n\nКонец хода: Идентичности, тратившие счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особый Заряд</u></color> в течение хода, получают 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> на следующий ход.\n\nПовышает Силу в столкновении против более медленных противников на 1.\n- Идентичности Сизифов (Гран-магазэна «Сизиф») получают +1 к Итоговой силе вместо этого.",
+      "simpleDesc": [
+        {
+          "abilityID": 9289,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9290,
+      "name": "Одеяло",
+      "desc": "Начало боевой фазы: Идентичности, экипировавшие Защитные навыки, получают на 20% меньше урона в течение хода.\n\nКонец боевой фазы: если затронутая эффектом выше Идетичность способна использовать <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряд</link></u></color>, то даёт ей 2 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> на следующий ход;\n- Если Идентичность также является Сизифом (Принадлежит Гран-магазэну «Сизиф»), то даёт ей 1 <sprite name=\"ResultEnhancement\"><color=#f8c200><u><link=\"ResultEnhancement\">Повышение силы</link></u></color> на следующий ход вместе с этим.",
+      "simpleDesc": [
+        {
+          "abilityID": 9290,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9291,
+      "name": "Ножницы цветения",
+      "desc": "[Эффекты активируются для #1 Выбранной Идентичности]\n\nЕсли эта Идентичность способна использовать <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряд</link></u></color> или является Сизифом (Принадлежит Гран-магазэну «Сизиф»): при попадании последней монетой своего <link=\"ATL_Breath\"><u>Б</u>азового</link> навыка наносит главной цели дополнительный Рубящий урон, равный 5% от итогового урона этой монеты. (Единожды за навык)",
+      "simpleDesc": [
+        {
+          "abilityID": 9291,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 19291,
+      "name": "Ножницы цветения+",
+      "desc": "[Эффекты активируются для #1 Выбранной Идентичности]\n\nЕсли эта Идентичность способна использовать <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряд</link></u></color> или является Сизифом (Принадлежит Гран-магазэну «Сизиф»): при попадании последней монетой своего <link=\"ATL_Breath\"><u>Б</u>азового</link> навыка наносит главной цели дополнительный Рубящий урон, равный <style=\"upgradeHighlight\">10%</style> от итогового урона этой монеты. (Единожды за навык)",
+      "simpleDesc": [
+        {
+          "abilityID": 19291,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 29291,
+      "name": "Ножницы цветения++",
+      "desc": "[Эффекты активируются для #1 Выбранной Идентичности]\n\nЕсли эта Идентичность способна использовать <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряд</link></u></color> или является Сизифом (Принадлежит Гран-магазэну «Сизиф»): при попадании последней монетой своего <link=\"ATL_Breath\"><u>Б</u>азового</link> навыка наносит главной цели дополнительный Рубящий урон, равный <style=\"upgradeHighlight\">15%</style> от итогового урона этой монеты. (Единожды за навык)",
+      "simpleDesc": [
+        {
+          "abilityID": 29291,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9301,
+      "name": "Грозовой перевал",
+      "desc": "Конец хода: если одна из Идентичностей в Оглушении, то восстанавливает её от Оглушения, а также наносит 4 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> и повышает его счётчик на 4 всем противникам (Частям противников в фокусированных битвах) в начале следующего хода. (Единожды за битву)\n- Лимит активаций этого эффекта увеличивается на ((Количество выбранных для битвы Идентичностей Грозового перевала и Рода Эдгар) / 2). (Не более 4 раз за битву в итоге; учитывая запасных)\n\nПри убийстве противника: повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 2 противнику с его наименьшим счётчиком. (Части противника в фокусированных битвах)\n\nПри попадании по противнику, имеющему <color=#80c9ff>Силу Духа</color>: если его текущая <color=#80c9ff>СД</color> равна -45, то наносит этому противнику урон <color=#1cc7f1>Унынием</color>, равный силе его <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>.\n\nПри попадании в фокусированных битвах по противнику, чья сумма силы и счётчика <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> равна 10 и более: наносит этому противнику урон <color=#1cc7f1>Унынием</color>, равный ((Сила его <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>) / 2). (Единожды за навык)\n- Если навык наносит <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color>, повышает его счётчик или наносит <sprite name=\"PersonalitySinking\"><color=#a16a3b><u>Особое Утопание</u></color>, то урон <color=#1cc7f1>Унынием</color> удваивается. (Каждый ход это действует только на первый за ход навык, наносящий <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color>, который попал по противнику)\n\n\n[Эффекты ниже активируются для <b>「Дикaя охота」</b> Хитклифа]\n\nНачало хода: если Хитклиф не в седле <sprite name=\"NightPathfinding\"><color=#f8c200><u><link=\"NightPathfinding\">Дуллахана</link></u></color>, то он седлает <sprite name=\"NightPathfinding\"><color=#f8c200><u><link=\"NightPathfinding\">Дуллахана</link></u></color>.\n- При 5/10 <sprite name=\"Coffin\"><color=#f8c200><u><link=\"Coffin\">Гроба</link></u></color>, значение <sprite name=\"NightPathfinding\"><color=#f8c200><u><link=\"NightPathfinding\">Дуллахана</link></u></color> повышается до 2/3 соответственно вместе с этим.\n- Даёт 1 <sprite name=\"SoundOfStorm\"><color=#f8c200><u><link=\"SoundOfStorm\">Раскат грома</link></u></color> всем Идентичностям Грозового перевала и Рода Эдгар на поле боя. (До 3 раз на Идентичность за битву)\n\nПолучает вдвое больше <sprite name=\"Coffin\"><color=#f8c200><u><link=\"Coffin\">Гробов</link></u></color> от эффектов своих пассивных умений.\n- Получает 2 <sprite name=\"Coffin\"><color=#f8c200><u><link=\"Coffin\">Гроба</link></u></color>, когда Идентичность Грозового перевала или Рода Эдгар убивает противника.\n\nАльтернативный третий навык <color=#1cc7f1>「Горе, плач, погибель」</color> получает следующие эффекты:\n- Эффект потери <color=#80c9ff>СД</color> <color=#26cfff>[При использовании]</color> не опускает <color=#80c9ff>СД</color> ниже -40;\n- Теряет вдвое больше СД от эффекта <color=#26cfff>[При использовании]</color>;\n- При попадании последней монетой: если сила <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> цели равна 20 и более, то наносит ей дополнительный урон <color=#1cc7f1>Унынием</color>, равный 100% от итогового урона этой монеты.",
+      "simpleDesc": [
+        {
+          "abilityID": 9432,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 94321,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 9436,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 94361,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93011,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93012,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93013,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93014,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93015,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9302,
+      "name": "Предел замерзания",
+      "desc": "Начало хода: даёт 1 <sprite name=\"GainSinStockAdder\"><color=#f8c200><u><link=\"GainSinStockAdder\">Множитель ЭГО Ресурсов</link></u></color> Идентичностям, чья текущая <color=#80c9ff>СД</color> равна +40 и более или -40 и менее.\n\n\n[Эффекты ниже активируются для Идентичностей с 2 и более навыками, имеющими отрицательные монеты]\n\nНачало хода: теряет 15 <color=#80c9ff>СД</color>. (Этот эффект не опускает <color=#80c9ff>СД</color> ниже -40)\n\nПри получении урона, который должен опустить свою <color=#80c9ff>СД</color> до -45, она сохранится на -44 до конца хода. (Единожды за битву; не распространяется на трату <color=#80c9ff>СД</color> или использование ЭГО навыков, учитывается только урон по <color=#80c9ff>СД</color>)\n\nПеред атакой третьим навыком Идентичности или ЭГО Навком: тратит до 5 ЭГО Ресурсов греха этого навыка, чтобы нанести на (Потраченные ЭГО Ресурсы × 10)% больше урона.",
+      "simpleDesc": [
+        {
+          "abilityID": 9302,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93021,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93022,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93023,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9303,
+      "name": "Вывернутая чешуя: Клин для похорон цветов",
+      "desc": "[Эффекты активируются для #1 Выбранной Идентичности]\n\nПолучает <sprite name=\"YesDragonGift\"><color=#f8c200><u><link=\"YesDragonGift\">Клин для похорон цветов</link></u></color> при входе в битву.\n\nНаносит на 1% больше урона за каждый 1% своих потерянных <color=#00ff9c>ОЗ</color>.\n\nПри получении смертельного урона (Единожды за битву):\n- <sprite name=\"YesDragonGift\"><color=#f8c200><u><link=\"YesDragonGift\">Клин для похорон цветов</link></u></color> исчезает, а <color=#00ff9c>ОЗ</color> не могут упасть ниже 1 до конца хода;\n- Выходит из Оглушения;\n- Получает <color=#366ffb>OЗ Щита</color> в размере 50% от своих максимальных <color=#00ff9c>ОЗ</color>. (Этот щит не спадает в конце хода)\n\nЕсли этой #1 Идентичностью является <b>「Владыка Хунъюаня」</b> Хон Лу, то он получает <sprite name=\"YesDragonHostility\"><color=#f8c200><u><link=\"YesDragonHostility\">Вывернутую чешую</link></u></color> в начале каждого хода.\n- При получении урона от противника: <sprite name=\"YesDragonHostility\"><color=#f8c200><u><link=\"YesDragonHostility\">Вывернутая чешуя</link></u></color> исчезает, а навыки всех Идентичностей на поле боя получают +2 к Итоговой силе и наносят на 20% больше урона до конца хода.",
+      "simpleDesc": [
+        {
+          "abilityID": 9303,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93031,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93032,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93033,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93034,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9304,
+      "name": "Безопасные ножницы",
+      "desc": "Идентичность на поле боя с самым ранним порядковым номером в команде получает следующие эффекты:\n- Во время столкновения навыком с <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечными монетами</link></u></color>: если противник раскалывает <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечную монету</link></u></color>, то Сила в столкновении повышается на 2 во время этого столкновения; (До 5 раз за столкновение)\n- Во время атаки расколотыми <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечными монетами</link></u></color>: Итоговая сила монеты +2 и на 50% больше урона.",
+      "simpleDesc": [
+        {
+          "abilityID": 9304,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93041,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9305,
+      "name": "Пустое Катанакакэ",
+      "desc": "[Этот ЭГО Дар активируется в течение хода только при наличии в команде 5 и более Идентичностей Дома Пауков]\n\nНавыки всех Идентичностей наносят на 20% больше урона.\n\nНавыки Идентичностей Дома Пауков получают следующие эффекты:\n- Первый навык: Сила в столкновении +1;\n- Второй навык: Базовая сила +1;\n- Третий навык: Сила монет +(3 / Количество монет навыка). (Округляется вниз)\n\nДля Идентичностей Учеников Пальцев из Дома Пауков: если в команде присутствует Отец-воспитатель из того же Пальца, то третий навык получает +2 к Итоговой силе и наносит на 20% больше урона.\n\nДля Идентичностей Отцов-воспитателей Пальцев из Дома Пауков: если в команде присутствует Ученик из того же Пальца, то третий навык наносит на 40% больше урона.\n\n\n[Эффекты ниже активируются для <b>「Клинка Дома Пауков」</b> Рёшу]\n\nНаносит на 40% больше урона, если в команде не осталось других живых Идентичностей.\n\nПри попадании последней монетой альтернативного третьего навыка <color=#fe0101>「Разделение пространства - Рассечение эха 【空間斬 - 殘】」</color>: наносит дополнительный Рубящий урон, равный 40% от итогового урона этой монеты.",
+      "simpleDesc": [
+        {
+          "abilityID": 9305,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93051,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93055,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93052,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93053,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93054,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9306,
+      "name": "УстройствоВыдачиВознагражденийПоЦиклическомуПринципу",
+      "desc": "Начало хода: все Идентичности получают (Номер текущего этажа + Номер текущего хода) <sprite name=\"RailWayTwoGift\"><color=#f8c200><u><link=\"RailWayTwoGift\">Циклов</link></u></color>.\n\nНаличие <sprite name=\"RailWayTwoGift\"><color=#f8c200><u><link=\"RailWayTwoGift\">Цикла</link></u></color> у Идентичности повышает наносимый ею урон на 10% для случайного греха. (До 15 раз за битву)",
+      "simpleDesc": [
+        {
+          "abilityID": 9306,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9307,
+      "name": "Яйцо аномалии, разбросавшее розовые лепестки",
+      "desc": "Когда Идентичность на поле боя с самым ранним порядковым номером в команде попадает по противнику, ему наносится <sprite name=\"AlriuneGift\"><color=#f8c200><u><link=\"AlriuneGift\">Едва уловимый аромат розового букета</link></u></color>. (Единожды за ход; Части противника в фокусированных битвах)\n- <link=\"ATL_Breath\"><u>Б</u>азовые</link> Атакующие навыки этой Идентичности получают +1 к Итоговой силе и наносят на 10% больше урона, когда используются на противниках с <sprite name=\"AlriuneGift\"><color=#f8c200><u><link=\"AlriuneGift\">Едва уловимым ароматом розового букета</link></u></color>.\n\nКогда противник с <sprite name=\"AlriuneGift\"><color=#f8c200><u><link=\"AlriuneGift\">Едва уловимым ароматом розового букета</link></u></color> умирает, другому случайному противнику наносится 1~500 урона <color=#a5fe06>Чревоугодием</color> 3 раза. (Единожды за ход; в фокусированных битвах также активируется при повреждении или отсечении Части противников с этим эффектом)",
+      "simpleDesc": [
+        {
+          "abilityID": 9307,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93071,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 93072,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9314,
+      "name": "Obey My Oversight, Please",
+      "desc": "Allies' Plus Coin Skills: Gain Coin Power +(8 / # of Coins) (gains at least 1 Coin Power, includes E.G.O Skills; rounded down)\n\nAllies' Minus Coin Skills: Gain Final Power +(8 / # of Coins) (gains at least 1 Final Power, includes E.G.O Skills; rounded down)\n\nOn Hit using Blunt Skills, inflict 1 [DefenseDown]\nBlunt Skills deal +50% damage against enemy Shield\n\nCombat End: Launch <noparse>Tanned Prisoner</noparse> at 1 random enemy and deal 30~120 Blunt damage\n- Repeat the above effect (current Turn Count) times (max 6)\n\nCombat End: Inflict 1 [RestrictDeniedExtreme] on the enemy that dealt the most damage to allies\nCombat End: At 3+ (sum of [RestrictDeniedExtreme] on all enemies), the Overseer enters the Encounter. Then, on all enemies, it deals 360~1080 Blunt damage, inflicts 2 [Vulnerable] next turn, and removes [RestrictDeniedExtreme] on all targets (2 times per Encounter)",
+      "simpleDesc": [
+        {
+          "abilityID": 9314,
+          "simpleDesc": "Inflict [DefenseDown]"
+        },
+        {
+          "abilityID": 93141,
+          "simpleDesc": "Deal more damage against Shield"
+        },
+        {
+          "abilityID": 93142,
+          "simpleDesc": "Launch Tanned Prisoner"
+        },
+        {
+          "abilityID": 93143,
+          "simpleDesc": "Inflict [RestrictDeniedExtreme]"
+        },
+        {
+          "abilityID": 93144,
+          "simpleDesc": "Enter the Overseer"
+        }
+      ]
+    },
+    {
+      "id": 9315,
+      "name": "Whip Sword of the Crimson God",
+      "desc": "Allies' Plus Coin Skills: Gain Coin Power +(8 / # of Coins) (gains at least 1 Coin Power, includes E.G.O Skills; rounded down)\n\nAllies' Minus Coin Skills: Gain Final Power +(8 / # of Coins) (gains at least 1 Final Power, includes E.G.O Skills; rounded down)\n\n<Le Rouge> allies gain the following effects:\n- For every 1% missing HP, take -1% damage (max -80%) and Base Attack Skills deal +1% damage\n- Units that have [BuffetSinclair] gain Base Skill Final Power +1\n- On Lust A-Reson., lose 10% HP and gain Final Power +2\n\nThe Identity with the earliest Deployment Order gains the following effects:\n- On Hit using a Pierce Base Attack Skill that gains or consumes [Charge] Count or Unique Charge, inflict 1 [BuffetSwordMirror]\n  · Skills that inflict [Laceration] Potency, Count, or Unique Bleed inflict 2 [BuffetSwordMirror] instead\n- On the Skill's final Coin Hit, if the main target has max [BuffetSwordMirror], deal Lust damage equal to (10 + [Laceration] Potency / 2)% of the final damage (rounded up). Then, [BuffetSwordMirror] expires\n\n[Haute Couture::The Crimson God of Le Rouge exclusive effect]\n- Upon entering the Encounter for the first time, gain 3 [BuffetSinclair]",
+      "simpleDesc": [
+        {
+          "abilityID": 9315,
+          "simpleDesc": "Take less damage, deal more damage"
+        },
+        {
+          "abilityID": 93151,
+          "simpleDesc": "Lose HP, gain Final Power"
+        },
+        {
+          "abilityID": 93152,
+          "simpleDesc": "Inflict [BuffetSwordMirror]"
+        },
+        {
+          "abilityID": 93153,
+          "simpleDesc": "Deal Lust damage to the main target"
+        },
+        {
+          "abilityID": 93154,
+          "simpleDesc": "Gain [BuffetSinclair]"
+        }
+      ]
+    },
+    {
+      "id": 9316,
+      "name": "Liberated Voice",
+      "desc": "Allies' Plus Coin Skills: Gain Coin Power +(8 / # of Coins) (gains at least 1 Coin Power, includes E.G.O Skills; rounded down)\n\nAllies' Minus Coin Skills: Gain Final Power +(8 / # of Coins) (gains at least 1 Final Power, includes E.G.O Skills; rounded down)\n\nEncounter Start: Apply 30 [UnresolvedFeelingsMirror] on all allies (including Backup Units)\n\nApply 1 [BirdFree] on 1 random ally on the field\n\nInflict 6 [WarinessMirror] on all enemies",
+      "simpleDesc": [
+        {
+          "abilityID": 9316,
+          "simpleDesc": "Apply [UnresolvedFeelingsMirror]"
+        },
+        {
+          "abilityID": 93161,
+          "simpleDesc": "Apply [BirdFree]"
+        },
+        {
+          "abilityID": 93162,
+          "simpleDesc": "Inflict [WarinessMirror]"
+        }
+      ]
+    },
+    {
+      "id": 9317,
+      "name": "Sisyphean Bible",
+      "desc": "Allies' Plus Coin Skills: Gain Coin Power +(8 / # of Coins) (gains at least 1 Coin Power, includes E.G.O Skills; rounded down)\n\nAllies' Minus Coin Skills: Gain Final Power +(8 / # of Coins) (gains at least 1 Final Power, includes E.G.O Skills; rounded down)\n\nOn Clash Win using a Base Skill that inflicts [Vibration] Potency, Count, or Unique Tremor, trigger [Switch_Vibration] into [VibrationFocusing] on the main target, then trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1 (once per turn per target)\n- This effect does not activate if the target has Unique Tremors other than [VibrationFocusing] (except [FusionVibration])\n\nOn Clash Win using a Base Skill that consumes or gains [Charge] Count or Unique Charge, trigger [VibrationExplosion] once (once per Skill, 3 times per turn)\n\n<Sisyphe> allies gain the following effects:\n- A-Reson Skills deal +(# of Skills in the A-Reson. chain x 4)% damage (max 28%)\n  · <Le Noir> allies deal +(# of Skills in the A-Reson. chain x 7)% damage instead (max 49%)\n\n<Le Noir> allies gain the following effects:\n- On Skill Use, for every 2 [ChargeNoirAlly] Potency, gain Final Power +1 and deal +8% damage (max 5, 40% respectively)\n- When this unit takes damage that drops its HP to 33% or lower for the first time in this Encounter, HP does not drop below 33%; then, immediately gain Shield equal to 25% of this unit's max HP (once per Identity per Encounter)",
+      "simpleDesc": [
+        {
+          "abilityID": 9317,
+          "simpleDesc": "Trigger [Switch_Vibration] into [VibrationFocusing]; then, trigger [VibrationExplosion]"
+        },
+        {
+          "abilityID": 93171,
+          "simpleDesc": "Trigger [VibrationExplosion]"
+        },
+        {
+          "abilityID": 93172,
+          "simpleDesc": "Deal more damage"
+        },
+        {
+          "abilityID": 93173,
+          "simpleDesc": "Gain Final Power, deal more damage, and gain Shield"
+        }
+      ]
+    }
+  ]
+}

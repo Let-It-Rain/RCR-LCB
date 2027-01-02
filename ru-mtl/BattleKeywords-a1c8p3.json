@@ -1,0 +1,322 @@
+﻿{
+  "dataList": [
+    {
+      "id": "Bothersome",
+      "name": "Разрубающий разрез<nobr>【切斬】</nobr>",
+      "desc": "· <link=\"MDHcFaBd\"><u>С</u>опротивление</link> целей к Рубящему урону считается за <color=#fe8f8f><b>x1.5</b></color> (\"Слабое\"), если оно сильнее этого значения\n· Истекает в конце хода",
+      "summary": ""
+    },
+    {
+      "id": "VibrationIgnition",
+      "name": "Тремор — Ожог",
+      "desc": "<line-height=134%><size=90%><b>Является <sprite name=\"PersonalityVibration\"><color=#a16a3b><u>Особым Тремором</u></color></b></size>\n<line-height=100%>· <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провокация</link></u></color> этого <sprite name=\"VibrationIgnition\"><color=#e30000><u><link=\"VibrationIgnition\">Тремора</link></u></color> <b>наносит урон <color=#fe0101>Гневом</color></b> в количестве (Сумма силы <sprite name=\"VibrationIgnition\"><color=#e30000><u><link=\"VibrationIgnition\">Тремора</link></u></color> и <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color> / 2), понижая счётчик <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color> на 1\n※ Сохраняет все остальные свойства обычного <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color>",
+      "summary": ""
+    },
+    {
+      "id": "BulletPropellant",
+      "name": "Патроны тигровой метки",
+      "desc": "<line-height=134%><size=90%><b>Являются <color=#a16a3b><u>Особыми Патронами</u></color></b></size>\n<line-height=100%>Максимальное количество: 6",
+      "summary": ""
+    },
+    {
+      "id": "BulletPropellantSpecial",
+      "name": "Патроны свирепой тигровой метки",
+      "desc": "<line-height=134%><size=90%><b>Являются <color=#a16a3b><u>Особыми Патронами</u></color></b></size>\n<line-height=100%>· Тратятся определёнными навыками Лэй Хэна (В других случаях могут использоваться, как <sprite name=\"BulletPropellant\"><color=#ff1919><u><link=\"BulletPropellant\">Патроны тигровой метки</link></u></color>)\n· Сила и счётчик эффекта определяют количество \"Заряженных\" и \"Оставшихся\" патронов соответственно\n· Максимальная сила (Значение Заряженных): 6\n· Монеты, что тратят <sprite name=\"BulletPropellantSpecial\"><color=#f01313><u><link=\"BulletPropellantSpecial\">Патроны свирепой тигровой метки</link></u></color>, наносят на 30% больше урона и вдвое больше силы и счётчика <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color>\n· Когда все Заряженные и Оставшиеся <sprite name=\"BulletPropellantSpecial\"><color=#f01313><u><link=\"BulletPropellantSpecial\">Патроны свирепой тигровой метки</link></u></color> будут израсходованы, Лэй Хэн снова будет использовать обычные <sprite name=\"BulletPropellant\"><color=#ff1919><u><link=\"BulletPropellant\">Патроны тигровой метки</link></u></color> ",
+      "summary": ""
+    },
+    {
+      "id": "Prey",
+      "name": "Добыча",
+      "desc": "Сила в столкновении -5 против Лэй Хэна\nНачало боевой фазы:\n· Если используется Атакующий навык, наносит им на 50% меньше урона Лэй Хэну\n· Если используется Защитный навык, получает на 75% меньше урона от Лэй Хэна\n· Если удалось победить в столкновении против Лэй Хэна при наличии этого эффекта, добавляет 3 ЭГО Ресурса к наименее имеющемуся греху\n· Истекает в конце хода, а Грешник восстанавливает 10 <color=#80c9ff>СД</color>",
+      "summary": ""
+    },
+    {
+      "id": "Complacency",
+      "name": "Перегрев",
+      "desc": "Максимальное значение: 5\n· В начале хода получает <sprite name=\"ParryingResultDown\"><color=#e30000><u><link=\"ParryingResultDown\">Понижение силы в столкновении</link></u></color> и <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> в количестве значения этого эффекта\n· Истекает в конце хода",
+      "summary": ""
+    },
+    {
+      "id": "BattleSense",
+      "name": "Внутренняя сила<nobr>【底力】</nobr>",
+      "desc": "Максимальное значение: 25\n· Используется определёнными навыками\n· В конце хода восстанавливает <color=#80c9ff>СД</color> на потраченную к его концу <sprite name=\"BattleSense\"><color=#d61713><u><link=\"BattleSense\">Внутреннюю силу</link></u></color>\n· Значение повышается на 1 за каждое комбо в столкновениях (До 5 за навык), при поражении в столкновении теряет полученное в нём значение\n· Значение повышается на 2 при попадании по противнику Односторонней атакой (До 10 за навык)\n· В конце хода получает 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> на следующий ход за каждые 25 потраченной в нём <sprite name=\"BattleSense\"><color=#d61713><u><link=\"BattleSense\">Внутренней силы</link></u></color> (До 2)",
+      "summary": ""
+    },
+    {
+      "id": "RestoredBattleSense",
+      "name": "Экстремальная сила<nobr>【極力】</nobr>",
+      "desc": "Максимальное значение: 50\nСчитается за <sprite name=\"BattleSense\"><color=#d61713><u><link=\"BattleSense\">Внутреннюю силу</link></u></color>\n· Используется определёнными навыками\n· В конце хода восстанавливает <color=#80c9ff>СД</color> на потраченную к его концу <sprite name=\"RestoredBattleSense\"><color=#dc0804><u><link=\"RestoredBattleSense\">Внутреннюю силу</link></u></color>\n· Значение повышается на 2 за каждое комбо в столкновениях (До 10 за навык), при поражении в столкновении теряет полученное в нём значение\n· Значение повышается на 3 при попадании по противнику Односторонней атакой (До 15 за навык)\n· В конце хода получает 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> на следующий ход за каждые 25 потраченной в нём <sprite name=\"RestoredBattleSense\"><color=#dc0804><u><link=\"RestoredBattleSense\">Внутренней силы</link></u></color> (До 5)",
+      "summary": ""
+    },
+    {
+      "id": "Irritation",
+      "name": "Неумолимый дух<nobr>【剛氣】</nobr>",
+      "desc": "<color=#ef4d39>[Звезда Тяньтуй]</color>\n· Получает 1 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышение урона</link></u></color> и 1 <sprite name=\"ResultEnhancement\"><color=#f8c200><u><link=\"ResultEnhancement\">Повышение силы</link></u></color> в начале хода за каждые 20% потерянных <color=#00ff9c>ОЗ</color> (До 3 каждого)\n· Наносит ещё 2 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> своими навыками\n· Если своя Скорость выше Скорости цели на 3 и более, наносит на (Разница в Скорости × 5)% больше урона (До 20%)\n· Последняя монета атаки <color=#9800df>「Тройное рассечение — Гром 【爆】」</color> становится <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечной</link></u></color>\n· Превращается в <sprite name=\"HugeIrritation\"><color=#f8c200><u><link=\"HugeIrritation\">Неумолимый дух — Шин</link></u></color> при изменени поведения",
+      "summary": ""
+    },
+    {
+      "id": "HugeIrritation",
+      "name": "Неумолимый дух — Шин<nobr>【剛氣-心】</nobr>",
+      "desc": "<color=#f7a663>[Звезда Тяньтуй]</color>\n· Получает 1 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышение урона</link></u></color> и 1 <sprite name=\"ResultEnhancement\"><color=#f8c200><u><link=\"ResultEnhancement\">Повышение силы</link></u></color> в начале хода за каждые 15% потерянных <color=#00ff9c>ОЗ</color> (До 5 каждого)\n· Наносит ещё 3 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> и 1 его счётчик своими навыками\n· Если своя Скорость выше Скорости цели на 3 и более, наносит на (Разница в Скорости × 5)% больше урона (До 20%)\n· Последние монеты атак <color=#014fd6>「Двойное рассечение — Гром 【爆】」</color> и <color=#9800df>「Тройное рассечение — Гром 【爆】」</color> становятся <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечными</link></u></color>",
+      "summary": ""
+    },
+    {
+      "id": "ReloadKeepAmmo",
+      "name": "Тактическая перезарядка",
+      "desc": "Восполняет свои патроны до максимума, не сбрасывая имеющиеся",
+      "summary": ""
+    },
+    {
+      "id": "BeastEyes_LowMorale",
+      "name": "Beastly Instinct - Low Morale",
+      "desc": "- Deals +(HP percentage difference / 2)% damage to targets with higher HP percentages that this unit's (max 10%)\n- Turn Start: gain 1 Final Power Up, 1 Damage Up, and 1 Fragile",
+      "summary": ""
+    },
+    {
+      "id": "BeastEyes_Panic",
+      "name": "Beastly Instinct - Panic",
+      "desc": "- Deals +(HP percentage difference)% damage to targets with higher HP percentages that this unit's (max 25%)\n- Turn Start: gain 1 Coin Power Up, 2 Damage Up, and 2 Fragile\n- Next Turn Start: heal SP equal to this unit's missing HP percentage (max 25)",
+      "summary": ""
+    },
+    {
+      "id": "DisengageCombat",
+      "name": "Отступление из боя",
+      "desc": "Восстанавливается от Оглушения в конце хода и <link=\"ATL_Agility\"><u>О</u>тступает</link> с поля боя (Не считается смертью)",
+      "summary": ""
+    },
+    {
+      "id": "Chesed_Mercy",
+      "name": "Chesed's Mercy",
+      "desc": "- Averages the Offense Level and Defense Level of all units\n- After the Chesed effect activates, allied Identities gain 3 Offense Levels and 6 Defense Levels\n- First-time Unleashing Effect: \"Chesed's Mercy\" lasts for the duration of this Encounter",
+      "summary": ""
+    },
+    {
+      "id": "Ryoshu_Attackup",
+      "name": "Mutilated Memory",
+      "desc": "[Ryōshū Exclusive Effect]\n- Deal +(Current Turn Count x 2.5)% damage against Lei Heng in this Encounter (max 30%)",
+      "summary": ""
+    },
+    {
+      "id": "Honglu_EGOResourceup",
+      "name": "My Heart, My Own Thoughts...",
+      "desc": "[Hong Lu Exclusive Effect]\n- For this Encounter: after using a Skill Attack, gain 2 additional E.G.O resources of the Skill's Affinity (once per turn)",
+      "summary": ""
+    },
+    {
+      "id": "BudgetBulletPropellant",
+      "name": "Зажигательные патроны",
+      "desc": "<line-height=134%><size=90%><b>Являются <color=#a16a3b><u>Особыми Патронами</u></color></b></size>\n<line-height=100%>Максимальное количество: 4",
+      "summary": ""
+    },
+    {
+      "id": "NEgoFleshSpatula_LowMorale",
+      "name": "Flesh Scoop",
+      "desc": "- Low Morale\nTurn Start: Gain 5 Bleed and 1 Attack Power Up",
+      "summary": ""
+    },
+    {
+      "id": "NEgoFleshSpatula_Panic",
+      "name": "Flesh Scoop",
+      "desc": "- Low Morale\nTurn Start: Gain 10 Bleed and 2 Attack Power Up",
+      "summary": ""
+    },
+    {
+      "id": "LeRegole_LowMorale",
+      "name": "Le Regole",
+      "desc": "- Low Morale\n- If this unit inflicted 2+ Tremor last turn, gain 1 Sloth DMG Up\n- If this unit inflicted 2+ Burn last turn, gain 1 Wrath DMG Up\n- If this unit failed to inflict anything, gain 2 Defense Level Down",
+      "summary": ""
+    },
+    {
+      "id": "LeRegole_Panic",
+      "name": "Le Regole",
+      "desc": "- Low Morale\n- If this unit inflicted 2+ Tremor last turn, gain 2 Sloth DMG Up\n- If this unit inflicted 2+ Burn last turn, gain 2 Wrath DMG Up\n- If this unit failed to inflict anything, gain 3 Defense Level Down",
+      "summary": ""
+    },
+    {
+      "id": "GazeReplica",
+      "name": "Взор",
+      "desc": "Максимальное значение: 7\n· Наносит на 10% больше урона Цзя Хуаню и получает на 10% больше урона от него же\n· Когда значение достигает 7, превращается в <sprite name=\"ContemptReplica\"><color=#e30000><u><link=\"ContemptReplica\">Презрение</link></u></color>",
+      "summary": ""
+    },
+    {
+      "id": "ContemptReplica",
+      "name": "Презрение",
+      "desc": "· Наносит на 50% меньше урона Цзя Хуаню и получает на 50% меньше урона от него же\n· Не может получить эффект <sprite name=\"GazeReplica\"><color=#e30000><u><link=\"GazeReplica\">Взора</link></u></color>\n· Истекает в конце хода",
+      "summary": ""
+    },
+    {
+      "id": "GraspReplica",
+      "name": "Хватка",
+      "desc": "Максимальное значение: 4\n· Конец хода: получает 10 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывания</link></u></color> на следующий ход, а значение понижается на 1",
+      "summary": ""
+    },
+    {
+      "id": "EgoErodeReplica",
+      "name": "Коррозия ЭГО — Корп. N",
+      "desc": "Максимальное значение: 10\nАктивируется в начале каждого хода:\n· Теряет <color=#80c9ff>СД</color> в количестве значения эффекта\n· Получает 1 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышение силы атаки</link></u></color> за каждые 3 накопленного значения\n· При достижении максимального значения наносит урон в размере 5% от максимальных <color=#00ff9c>ОЗ</color>, а эффект истекает в конце хода",
+      "summary": ""
+    },
+    {
+      "id": "BoseProjektilReplica",
+      "name": "Разорванные воспоминания",
+      "desc": "Максимальное значение: 7\n· Используется навыками Губо",
+      "summary": ""
+    },
+    {
+      "id": "EgoErodeContempt_LowMorale",
+      "name": "Soft Goldcasted Heart",
+      "desc": "- Low Morale\n- Turn Start: Gain 1 Attack Power Up and 1 Fragile",
+      "summary": ""
+    },
+    {
+      "id": "EgoErodeContempt_Panic",
+      "name": "Soft Goldcasted Heart",
+      "desc": "- Panic\n- Turn Start: Gain 2 Attack Power Up and 2 Fragile",
+      "summary": ""
+    },
+    {
+      "id": "EgoErodeMemory_LowMorale",
+      "name": "Heart Toward the New Era",
+      "desc": "- Low Morale\n- On Hit, consume 3 SP on self to inflict 2 Sinking",
+      "summary": ""
+    },
+    {
+      "id": "EgoErodeMemory_Panic",
+      "name": "Heart Toward the New Era",
+      "desc": "- Low Morale\n- On Hit, inflict 3 Sinking and gain 1 Sinking",
+      "summary": ""
+    },
+    {
+      "id": "PileObedient",
+      "name": "Накопленное послушание",
+      "desc": "Когда значение достигает 3 к концу хода, превращается в <sprite name=\"Obedient\"><color=#e30000><u><link=\"Obedient\">Пустое послушание</link></u></color> ",
+      "summary": ""
+    },
+    {
+      "id": "Obedient",
+      "name": "Пустое послушание",
+      "desc": "· Сила в столкновении -2 против Цзя Му\n· Исчезает, когда <color=#80c9ff>СД</color> достигает 45\n· Понижается на 1 в конце хода",
+      "summary": "Сила в столкновении -2 против Цзя Му"
+    },
+    {
+      "id": "ExpensiveJade",
+      "name": "Колыбель драгоценного нефрита",
+      "desc": "<size=90%><b>Является <u>Неснимаемым Оглушением</u></b></size>\n· Оглушается в этом состоянии и не подвергается влиянию статусных эффектов",
+      "summary": ""
+    },
+    {
+      "id": "FamilyTreasure",
+      "name": "Взрывное развлечение",
+      "desc": "Базовое значение: 1\n· Значение повышается на 1 в конце хода, а Грешник внутри восстанавливает 25% <color=#00ff9c>ОЗ</color> и теряет 20 <color=#80c9ff>СД</color>\n· Использует самоуничтожающую атаку, когда значение достигает 3, после чего наносит высвободившемуся Грешнику 3 <sprite name=\"Obedient\"><color=#e30000><u><link=\"Obedient\">Пустого послушания</link></u></color> на следующий ход",
+      "summary": ""
+    },
+    {
+      "id": "OutpouringAnger",
+      "name": "Буйство",
+      "desc": "Если главной целью атаки <color=#fe0101>「Вы не можете постичь сил этого глаза, его особой природы!」</color> становится Хон Лу, все её монеты становятся <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечными</link></u></color>, а их эффекты не наносятся",
+      "summary": ""
+    },
+    {
+      "id": "Honglu_Xi",
+      "name": "Счастье",
+      "desc": "Сила Хон Лу в столкновении +1\n· Пока остаётся хотя бы один живой союзник, Хон Лу не может получить смертельный урон, а вместо этого восстанавливается до 50% <color=#00ff9c>ОЗ</color> после получения атаки\n· Единожды игнорирует эффект заточения себя <sprite name=\"ExpensiveJade\"><color=#e30000><u><link=\"ExpensiveJade\">Колыбель драгоценного нефрита</link></u></color>, а Сила в столкновении против атак Цзя Му, которые используют этот эффект, повышается на 5\n· Заточение в <sprite name=\"ExpensiveJade\"><color=#e30000><u><link=\"ExpensiveJade\">Колыбель драгоценного нефрита</link></u></color> не срабатывает, если Хон Лу побеждает в столкновении против атак Цзя Му, которые его используют; после этого <color=#80c9ff>СД</color> Цзя Му снижается на 10, ей наносится 2 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color>, а также даётся по 1 случайному ЭГО Ресурсу для 3 наименее имеющихся грехов",
+      "summary": ""
+    },
+    {
+      "id": "Honglu_Le",
+      "name": "Счастье, Радость",
+      "desc": "Итоговая сила Хон Лу +1\n· Пока остаётся хотя бы один живой союзник, Хон Лу не может получить смертельный урон, а вместо этого восстанавливается до 50% <color=#00ff9c>ОЗ</color> после получения атаки\n· Восстанавливает 5 <color=#80c9ff>СД</color> союзнику с наименьшей <color=#80c9ff>СД</color> (Включая себя) при победе в столкновении\n· После победы в столкновении  против Цзя Му даёт по 1 случайному ЭГО Ресурсу для 3 наименее имеющихся грехов",
+      "summary": ""
+    },
+    {
+      "id": "Honglu_Ai",
+      "name": "Счастье, Радость, Печаль",
+      "desc": "Итоговая сила Хон Лу +3\n· Пока остаётся хотя бы один живой союзник, Хон Лу не может получить смертельный урон, а вместо этого восстанавливается до 50% <color=#00ff9c>ОЗ</color> после получения атаки\n· Восстанавливает 5 <color=#80c9ff>СД</color> союзнику с наименьшей <color=#80c9ff>СД</color> (Включая себя) при победе в столкновении\n· Когда умирает союзник, все оставшиеся получают 1 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышение силы атаки</link></u></color> в следующем ходе (Единожды за ход)\n· После столкновения против Цзя Му даёт по 1 случайному ЭГО Ресурсу для 3 наименее имеющихся грехов",
+      "summary": ""
+    },
+    {
+      "id": "Honglu_Nu",
+      "name": "Счастье, Радость, Печаль, Гнев",
+      "desc": "Итоговая сила Хон Лу +5\n· Пока остаётся хотя бы один живой союзник, Хон Лу не может получить смертельный урон, а вместо этого восстанавливается до 50% <color=#00ff9c>ОЗ</color> после получения атаки\n· Все союзники восстанавливают 5 <color=#80c9ff>СД</color> в начале каждого хода\n· Когда умирает союзник, все оставшиеся получают 1 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышение силы атаки</link></u></color> в следующем ходе (Единожды за ход)\n· Повышает наносимый урон на 30% от итогового процента потерянных <color=#00ff9c>ОЗ</color> за всю эту битву (До 100%)\n· После столкновения против Цзя Му даёт по 1 случайному ЭГО Ресурсу для 3 наименее имеющихся грехов",
+      "summary": ""
+    },
+    {
+      "id": "SupremeEternalLife",
+      "name": "Возвышенное бессмертие",
+      "desc": "Даёт всем частям и ядру Цзя Му 5% от их максимальных <color=#00ff9c>ОЗ</color> в качестве <color=#366ffb>OЗ Щита</color>",
+      "summary": ""
+    },
+    {
+      "id": "ImperfectEternalLife",
+      "name": "Несовершенное бессмертие",
+      "desc": "· Поглощается определёнными атаками Цзя Му\n· Если этот эффект перенёсся на Цзя Му, она получает 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> за каждую единицу значения, а когда оно достигает 5, она Оглушается",
+      "summary": ""
+    },
+    {
+      "id": "GoldenBoughSync",
+      "name": "Влияние Золотой ветви",
+      "desc": "Уровень Атаки повышается на 2\nУровень Защиты понижается на 2",
+      "summary": ""
+    },
+    {
+      "id": "GoldenBoughSyncDistorted",
+      "name": "Прогрессирующее влияние Золотой ветви",
+      "desc": "Уровень Атаки и Защиты повышается на 4",
+      "summary": ""
+    },
+    {
+      "id": "LastingHongwonWill_LowMorale",
+      "name": "Inherited Will of Hongyuan",
+      "desc": "- Low Morale\n- Gain 2 Attack Power Up and 1 Bind\n- When the Body Part loses a Clash against Hong Lu: the Body Part gains 1 Damage Up and 1 Fragile next turn (once per turn)",
+      "summary": ""
+    },
+    {
+      "id": "LastingHongwonWill_Panic",
+      "name": "Inherited Will of Hongyuan",
+      "desc": "- Panic\n- Gain 2 Attack Power Up and 2 Bind\n- When the Body Part loses a Clash against Hong Lu: the Body Part gains 2 Damage Up and 2 Fragile next turn (once per turn)",
+      "summary": ""
+    },
+    {
+      "id": "LongLastingHongwonWill_LowMorale",
+      "name": "Infinitely Bequeathing Will of Hongyuan",
+      "desc": "- Low Morale\n- Gain 2 Attack Power Up and 1 Fragile\n- Units generated by this unit gain 3 Defense Level Down\n- Deal +20% damage. If the Palanquin Part's HP drops to 0, deal -10% damage instead",
+      "summary": ""
+    },
+    {
+      "id": "LongLastingHongwonWill_Panic",
+      "name": "Infinitely Bequeathing Will of Hongyuan",
+      "desc": "- Panic\n- Gain 2 Attack Power Up and 2 Fragile\n- Units generated by this unit gain 6 Defense Level Down\n- Deal +30% damage. If the Palanquin Part's HP drops to 0, deal -15% damage instead",
+      "summary": ""
+    },
+    {
+      "id": "YisangParryGubo",
+      "name": "Ответственность",
+      "desc": "Сила в столкновении +2 против Губо",
+      "summary": ""
+    },
+    {
+      "id": "HongluParryGahwan",
+      "name": "Воля противостоять",
+      "desc": "Сила в столкновении +2 против Цзя Хуаня",
+      "summary": ""
+    },
+    {
+      "id": "GahwanEgoContempt",
+      "name": "Настройка нестабильного ЭГО - Спираль презрения",
+      "desc": "ЭГО снаряжение, извлечённое Корпорацией N\n<i>Несмотря на то, что носитель соответствует требованиям к способностям, отсутствие опыта может вызвать проблемы.</i>\nМаксимальное значение: 5\n· Уровень Атаки и Защиты -7\n· Повышается на 1 при победе в столкновении\n· Теряет Уровни Атаки и Защиты в количестве накопленного значения\n· При достижении максимального значения оно сбрасывается до 0 в следующем ходе, а Цзя Хуань получает 2 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённости</link></u></color>",
+      "summary": ""
+    },
+    {
+      "id": "GuboEgoShooter",
+      "name": "Настройка нестабильного ЭГО - Роковая пуля",
+      "desc": "ЭГО снаряжение, извлечённое Корпорацией N\n<i>Несмотря на то, что носитель соответствует требованиям к способностям, отсутствие опыта может вызвать проблемы.</i>\nМаксимальное значение: 5\n· Уровень Атаки и Защиты -2\n· Повышается на 1 при поражении в столкновении\n· Теряет Уровни Атаки и Защиты в количестве накопленного значения\n· При достижении максимального значения оно сбрасывается до 0 в следующем ходе, а Губо получает 2 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышения урона</link></u></color>",
+      "summary": ""
+    },
+    {
+      "id": "FellBulletMarkReplica",
+      "name": "Стигматизирован",
+      "desc": "· Является целью Губо\n· Истекает в конце хода",
+      "summary": ""
+    }
+  ]
+}

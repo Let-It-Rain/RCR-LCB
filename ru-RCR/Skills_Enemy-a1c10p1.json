@@ -1,0 +1,714 @@
+{
+  "dataList": [
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Сломление",
+          "desc": "Если на цели есть 4+ <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>, Финальная сила +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9105901"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Удар Телом",
+          "desc": "Если на цели есть 4+ <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>, Финальная сила +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если у этого юнита есть <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color>, наносит (силы <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на себе / 2) счётчика <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на цели (макс. 5; один раз за ход; округляется вниз)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9105902"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Прихлопнуть",
+          "desc": "Если на цели есть 4+ <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>, Финальная сила +1\n[WhenUse] Наносит +1% урона за каждые <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> на себе (макс. 20%)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Если у этого юнита есть <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color>, наносит (силы <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на себе) счётчика <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на цели (макс. 8; один раз за ход)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\"><noparse>Трясёт сучку</noparse></link></u></color>; затем, уменьшает у цели счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9105903"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Защита",
+          "desc": "[StartBattle] Хилит 5 <color=#00BFFF>IQ</color>\n[StartBattle] Получает 1 [ResultEnhancement] на следующий ход",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ],
+      "id": "9105904"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Удар",
+          "desc": "Если на цели есть 4+ <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>, Финальная сила +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит +3 счётчика <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106001"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Проверка Тела",
+          "desc": "Если на цели есть 4+ <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>, Финальная сила +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит +3 счётчика <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если у этого юнита есть <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color>, наносит (силы <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на себе / 2) счётчика <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на цели (макс. 5; один раз за ход; округляется вниз)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106002"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Прихлопнуть",
+          "desc": "Если на цели есть 4+ <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>, Финальная сила +1\n[WhenUse] Наносит +1% урона за каждые <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> на себе (макс. 20%)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Если у этого юнита есть <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color>, наносит (силы <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на себе) счётчика <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на цели (макс. 8; один раз за ход)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\"><noparse>Трясёт сучку</noparse></link></u></color>; затем, уменьшает у цели счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106003"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Блок",
+          "desc": "[StartBattle] Хилит 5 <color=#00BFFF>IQ</color>\n[StartBattle] Получает 1 [ResultEnhancement] на следующий ход",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ],
+      "id": "9106004"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Не трогай меня...!",
+          "desc": "[WhenUse]\n- Если на цели есть 6+ <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>, Сила монет +1\n- При 10+ счётчика [ChargeNoir], Сила монет +1\n\n[WhenUse] Получает +2 счётчика [ChargeNoir]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряску</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряску</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика [ChargeNoir]"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106601"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Руки прочь от меня...!",
+          "desc": "[WhenUse]\n- Если на цели есть 6+ <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>, Сила монет +1\n- При 10+ счётчика [ChargeNoir], Сила монет +1\n\n[WhenUse] Получает +4 счётчика [ChargeNoir]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получает +2 счётчика [ChargeNoir]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106602"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Мы не должны ничего делать...!",
+          "desc": "Наносит +4% урона за каждую силу [ChargeNoir] На себе (макс. 20%)\n\n[WhenUse] При 10+ счётчика [ChargeNoir], Тратит 10 счётчика [ChargeNoir] для получения Силы монет +1 и наносит +20% урона",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит +3 счётчика <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\"><noparse>Трясёт сучку</noparse></link></u></color>; затем, уменьшает у цели счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106603"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Рыться",
+          "desc": "Если на цели есть 6+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>, Финальная сила +1",
+          "flavor": "Здесь должно быть что-то... что-то ценное...",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106101"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Схватить",
+          "desc": "Финальная сила +1 за каждые 3 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на цели (макс. 2)",
+          "flavor": "Этот мой!",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106102"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Схватила один!",
+          "desc": "Финальная сила +1 за каждые 3 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на цели (макс. 3)\n[WhenUse] При менее 50% <color=#ADFF2F>ХП</color>, или если на цели есть 10+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>, конвертирует все монеты в <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\"><noparse>Вечные монеты</noparse></link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Наносит +30% урона при раскумаре"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106103"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Нет! Этот мой!",
+          "desc": "[WhenUse] Получает 2  <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> за каждые 2 типа эффектов на цели (макс. 5)\n[WhenUse] Если на цели есть 4+ эффектов, получает +1 счётчик  <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106104"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Копаться",
+          "desc": "Если на цели есть 6+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>, Финальная сила +1",
+          "flavor": "Здесь должно быть что-то... что-то ценное...",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит +3 счётчика <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106201"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Схватить",
+          "desc": "Финальная сила +1 за каждые 3 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на цели (макс. 2)",
+          "flavor": "Этот мой!",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106202"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Схватила один!",
+          "desc": "Финальная сила +1 за каждые 3 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на цели (макс. 3)\n[WhenUse] При менее чем 50% <color=#ADFF2F>ХП</color>, или если на цели есть 10+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>, конвертирует все монеты в <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\"><noparse>Вечные монеты</noparse></link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Наносит +30% урона при раскумаре"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит +3 счётчика <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106203"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Нет! Этот мой!",
+          "desc": "[WhenUse] Получает 2  <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> за каждые 2 типа эффектов на цели (макс. 5)\n[WhenUse] Если на цели есть 4+ эффектов, получает +1 счётчик  <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит +2 счётчика <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106204"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Шов Вперёд - Основа",
+          "desc": "Если на цели есть 4+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>, Финальная сила +1\n\n[WhenUse] Если на цели есть 6+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>, конвертирует все монеты в <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\"><noparse>Вечные монеты</noparse></link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [PenetrateResistDown] на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106301"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Наметочный Стежок - Основа",
+          "desc": "Если на цели есть 4+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>, Финальная сила +1 ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [NiddlePin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\"><noparse>Поноса</noparse></link></u></color> на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106302"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Стежок Назад - Основа",
+          "desc": "Финальная сила +1 за каждые 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на цели (макс. 2)\n\n[WhenUse] Наносит +1% урона за каждые <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> на цели (макс. 20%)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> и +2 счётчика <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повторно использует эту монету один раз (Один раз за скилл)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит пронзающий урон равный силе <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на цели (макс. 30)"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Наносит 1 [NiddlePin]"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106303"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Слепой Стежок - Основа",
+          "desc": "[StartBattle] Получает 1 [PenetrateResultUp] на следующий ход",
+          "coinlist": []
+        }
+      ],
+      "id": "9106304"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Шов Вперёд - Основа",
+          "desc": "Если на цели есть 4+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>, Финальная сила +1\n\n[WhenUse] Если на цели есть 6+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>, конвертирует все монеты в <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\"><noparse>Вечные монеты</noparse></link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит +3 счётчика <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [PenetrateTakeDamageUp] на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106401"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Наметочный Стежок - Основа",
+          "desc": "Если на цели есть 4+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>, Финальная сила +1 ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит +3 счётчика <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 [NiddlePin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\"><noparse>Поноса</noparse></link></u></color> на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106402"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Стежок Назад - Основа",
+          "desc": "Финальная сила +1 за каждые 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на цели (макс. 2)\n\n[WhenUse] Наносит +1% урона за каждый <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> на цели (макс. 20%)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> и +2 счётчика <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повторно использует эту монету один раз (Один раз за скилл)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит пронзающий урон равный силе <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на цели (макс. 30)"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Наносит 1 [NiddlePin]"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "9106403"
+    },
+    {
+      "levelList": [
+        {
+          "level": "1",
+          "name": "Слепой Стежок - Основа",
+          "desc": "[StartBattle] Получает 1 [PenetrateResultUp] на следующий ход",
+          "coinlist": []
+        }
+      ],
+      "id": "9106404"
+    }
+  ]
+}

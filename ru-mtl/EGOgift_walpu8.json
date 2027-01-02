@@ -1,0 +1,219 @@
+﻿{
+  "dataList": [
+    {
+      "id": 9233,
+      "name": "Статичное двустороннее радио",
+      "desc": "Даёт 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> и 2 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> на следующий ход при использовании навыков, которые тратят <sprite name=\"Bullet\"><color=#9f6a3a><u><link=\"Bullet\">Патроны</link></u></color>. (Единожды за ход на Идентичность)\n- Если навык при этом наносит <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color>, повышает его счётчик или наносит <sprite name=\"PersonalitySinking\"><color=#a16a3b><u>Особое Утoпание</u></color>: увеличивает его урон в этот момент на (20 / количество монет навыка)%.",
+      "simpleDesc": [
+        {
+          "abilityID": 9233,
+          "simpleDesc": "Даёт <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> и <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышение уровня атаки</link></u></color>"
+        },
+        {
+          "abilityID": 92331,
+          "simpleDesc": "Увеличивает наносимый урон"
+        }
+      ]
+    },
+    {
+      "id": 9234,
+      "name": "Ожерелье в форме клюва",
+      "desc": "Даёт 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> и 1 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышение силы атаки</link></u></color> на следующий ход при использовании навыков, которые тратят <sprite name=\"Bullet\"><color=#9f6a3a><u><link=\"Bullet\">Патроны</link></u></color>. (Единожды за ход на Идентичность)\n- Если навык при этом наносит <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>, повышает его счётчик или наносит <sprite name=\"PersonalityLaceration\"><color=#a16a3b><u>Особое Крoвотечение</u></color>: увеличивает его урон в этот момент на (20 / количество монет навыка)%.",
+      "simpleDesc": [
+        {
+          "abilityID": 9234,
+          "simpleDesc": "Даёт <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> and <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышение силы атаки</link></u></color>"
+        },
+        {
+          "abilityID": 92341,
+          "simpleDesc": "Увеличивает наносимый урон"
+        }
+      ]
+    },
+    {
+      "id": 9235,
+      "name": "Десперадо",
+      "desc": "ЭГО Дар усиливается в зависимости от количества Идентичностей в текущей команде, которые своими <link=\"ATL_Breath\"><u>Б</u>азовыми</link> Атакующими навыками тратят <sprite name=\"Bullet\"><color=#9f6a3a><u><link=\"Bullet\">Патроны</link></u></color>:\n\n- При 2 и более:\n  · Даёт на следующий ход 2 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешки</link></u></color> и 4 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> при использовании навыков, которые тратят <sprite name=\"Bullet\"><color=#9f6a3a><u><link=\"Bullet\">Патроны</link></u></color>. (Единожды за ход на Идентичность)\n  \n  \n- При 5 и более:\n  · Все навыки вышеописанных Идентичностей, получают +1 к Силе в столкновении и наносят на 10% больше урона;\n  \n  · Навыки, которые тратят <sprite name=\"Bullet\"><color=#9f6a3a><u><link=\"Bullet\">Патроны</link></u></color>, наносят на (100 / количество монет навыка)% больше урона;\n  \n  · Если кончаются <sprite name=\"Bullet\"><color=#9f6a3a><u><link=\"Bullet\">Патроны</link></u></color>, то даёт 4 <sprite name=\"Bullet\"><color=#9f6a3a><u><link=\"Bullet\">Патрона</link></u></color> в начале следующего хода. (Единожды за битву на Иденичность)\n\n\n- При 8 и более:\n  · Начало хода: даёт 1 <sprite name=\"DesperadoBuff\"><color=#f8c200><u><link=\"DesperadoBuff\">Десперадо</link></u></color> вышеописанным Идентичностям; (Даёт ещё 1 <sprite name=\"DesperadoBuff\"><color=#f8c200><u><link=\"DesperadoBuff\">Десперадо</link></u></color>, если затронутая Идентичность не тратила <sprite name=\"Bullet\"><color=#9f6a3a><u><link=\"Bullet\">Патроны</link></u></color> в прошлом ходе)\n  \n  · Конец боевой фазы: наносит (Сумма значения <sprite name=\"DesperadoBuff\"><color=#f8c200><u><link=\"DesperadoBuff\">Десперадо</link></u></color> на всех союзниках × 3) Пронзающего урона случайному противнику. Этот эффект повторяется ещё (Количество тратящих <sprite name=\"Bullet\"><color=#9f6a3a><u><link=\"Bullet\">Патроны</link></u></color> Идентичностей в команде - 1) раз. (До 30 Пронзающего урона за раз)",
+      "simpleDesc": [
+        {
+          "abilityID": 9235,
+          "simpleDesc": "Даёт <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> и <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышение уровня атаки</link></u></color> на следующий ход"
+        },
+        {
+          "abilityID": 92351,
+          "simpleDesc": "Повышает Силу в столкновении и урон"
+        },
+        {
+          "abilityID": 92352,
+          "simpleDesc": "Повышает урон"
+        },
+        {
+          "abilityID": 92353,
+          "simpleDesc": "Даёт <sprite name=\"Bullet\"><color=#9f6a3a><u><link=\"Bullet\">Патроны</link></u></color> в начале хода"
+        },
+        {
+          "abilityID": 92354,
+          "simpleDesc": "Даёт <sprite name=\"DesperadoBuff\"><color=#f8c200><u><link=\"DesperadoBuff\">Десперадо</link></u></color>"
+        },
+        {
+          "abilityID": 92355,
+          "simpleDesc": "Наносит Пронзающий урон случайному противнику"
+        }
+      ]
+    },
+    {
+      "id": 9236,
+      "name": "Гармоника",
+      "desc": "Когда союзник или противник умирает, наносит 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> на следующий ход всем участникам битвы. (Единожды за волну)\n\nЕсли союзник побеждает в столкновении с противником в следующем ходе после активации этого эффекта: снимает 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> со всех союзников, а затем наносит 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> и повышает его счётчик на 2 всем противникам. (Единожды за ход)",
+      "simpleDesc": [
+        {
+          "abilityID": 9236,
+          "simpleDesc": "Наносит <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> всем участникам битвы"
+        },
+        {
+          "abilityID": 92361,
+          "simpleDesc": "Снимает <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> с союзников и наносит <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> на противников"
+        }
+      ]
+    },
+    {
+      "id": 19236,
+      "name": "Гармоника+",
+      "desc": "Когда союзник или противник умирает, наносит <style=\"upgradeHighlight\">2</style> <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color> всем участникам битвы на следующий ход. (Единожды за волну)\n\nЕсли союзник побеждает в столкновении с противником в следующем ходе после активации этого эффекта: снимает 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> со всех союзников, а затем наносит 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> и повышает его счётчик на 2 всем противникам. (До <style=\"upgradeHighlight\">2</style> раз за ход)",
+      "simpleDesc": [
+        {
+          "abilityID": 19236,
+          "simpleDesc": "Наносит <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> всем участникам битвы"
+        },
+        {
+          "abilityID": 192361,
+          "simpleDesc": "Снимает <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> с союзников и наносит <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> на противников"
+        }
+      ]
+    },
+    {
+      "id": 29236,
+      "name": "Гармоника++",
+      "desc": "Когда союзник или противник умирает, наносит <style=\"upgradeHighlight\">3</style> <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color> всем участникам битвы на следующий ход. (Единожды за волну)\n\nЕсли союзник побеждает в столкновении с противником в следующем ходе после активации этого эффекта: снимает 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> со всех союзников, а затем наносит 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> и повышает его счётчик на 2 всем противникам. (До <style=\"upgradeHighlight\">3</style> раз за ход)",
+      "simpleDesc": [
+        {
+          "abilityID": 29236,
+          "simpleDesc": "Наносит <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> всем участникам битвы"
+        },
+        {
+          "abilityID": 292361,
+          "simpleDesc": "Снимает <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> с союзников и наносит <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> на противников"
+        }
+      ]
+    },
+    {
+      "id": 9237,
+      "name": "Шагающий бас",
+      "desc": "[Эффекты активируются для #3 Выбранной Идентичности]\n\nДаёт 1 <sprite name=\"TensionUp\"><color=#9f6a3a><u><link=\"TensionUp\">Взвинченность</link></u></color> в начале каждого хода.\n\nПри попадании по цели с шансом в 25% даёт ещё 1 <sprite name=\"TensionUp\"><color=#9f6a3a><u><link=\"TensionUp\">Взвинченность</link></u></color>, а также накладывает её на другого случайного союзника.\n- Если использованный в этот момент навык наносит <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> или <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color>, то шанс увеличивается до 50%. (Учитывая силу и счётчик, а также Особые версии эффектов)",
+      "simpleDesc": [
+        {
+          "abilityID": 9237,
+          "simpleDesc": "Даёт <sprite name=\"TensionUp\"><color=#9f6a3a><u><link=\"TensionUp\">Взвинченность</link></u></color>"
+        },
+        {
+          "abilityID": 92371,
+          "simpleDesc": "Даёт <sprite name=\"TensionUp\"><color=#9f6a3a><u><link=\"TensionUp\">Взвинченность</link></u></color> себе и другому союзнику"
+        }
+      ]
+    },
+    {
+      "id": 19237,
+      "name": "Шагающий бас+",
+      "desc": "[Эффекты активируются для #3 <style=\"upgradeHighlight\">и #4</style> Выбранных Идентичностей]\n\nДаёт 1 <sprite name=\"TensionUp\"><color=#9f6a3a><u><link=\"TensionUp\">Взвинченность</link></u></color> в начале каждого хода.\n\nПри попадании по цели с шансом в 25% даёт ещё 1 <sprite name=\"TensionUp\"><color=#9f6a3a><u><link=\"TensionUp\">Взвинченность</link></u></color>, а также накладывает её на другого случайного союзника.\n- Если использованный в этот момент навык наносит <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> или <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color>, то шанс увеличивается до <style=\"upgradeHighlight\">75%</style>. (Учитывая силу и счётчик, а также Особые версии эффектов)",
+      "simpleDesc": [
+        {
+          "abilityID": 19237,
+          "simpleDesc": "Даёт <sprite name=\"TensionUp\"><color=#9f6a3a><u><link=\"TensionUp\">Взвинченность</link></u></color>"
+        },
+        {
+          "abilityID": 192371,
+          "simpleDesc": "Даёт <sprite name=\"TensionUp\"><color=#9f6a3a><u><link=\"TensionUp\">Взвинченность</link></u></color> себе и другому союзнику"
+        }
+      ]
+    },
+    {
+      "id": 29237,
+      "name": "Шагающий бас++",
+      "desc": "[Эффекты активируются для #3 и #4 Выбранных Идентичностей]\n\nДаёт 1 <sprite name=\"TensionUp\"><color=#9f6a3a><u><link=\"TensionUp\">Взвинченность</link></u></color> в начале каждого хода.\n\nПри попадании по цели с шансом в 25% даёт ещё 1 <sprite name=\"TensionUp\"><color=#9f6a3a><u><link=\"TensionUp\">Взвинченность</link></u></color>, а также накладывает её на <style=\"upgradeHighlight\">двух</style> других случайных союзников.\n- Если использованный в этот момент навык наносит <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> или <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color>, то шанс увеличивается до <style=\"upgradeHighlight\">100%</style>. (Учитывая силу и счётчик, а также Особые версии эффектов)",
+      "simpleDesc": [
+        {
+          "abilityID": 29237,
+          "simpleDesc": "Даёт <sprite name=\"TensionUp\"><color=#9f6a3a><u><link=\"TensionUp\">Взвинченность</link></u></color>"
+        },
+        {
+          "abilityID": 292371,
+          "simpleDesc": "Даёт <sprite name=\"TensionUp\"><color=#9f6a3a><u><link=\"TensionUp\">Взвинченность</link></u></color> себе и другим союзникм"
+        }
+      ]
+    },
+    {
+      "id": 9238,
+      "name": "Розовые лепестки",
+      "desc": "Наносит противнику 1 <sprite name=\"PinkPetals\"><color=#e30000><u><link=\"PinkPetals\">Розовые лепестки</link></u></color> при попадании по нему навыком, который наносит <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color>, повышает его счётчик или наносит <sprite name=\"PersonalitySinking\"><color=#a16a3b><u>Особое Утoпание</u></color>.\n- Наносит на 1 <sprite name=\"PinkPetals\"><color=#e30000><u><link=\"PinkPetals\">Розовые лепестки</link></u></color> больше за каждые 5 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на противнике в этот момент. (До 4)",
+      "simpleDesc": [
+        {
+          "abilityID": 9238,
+          "simpleDesc": "Наносит <sprite name=\"PinkPetals\"><color=#e30000><u><link=\"PinkPetals\">Розовые лепестки</link></u></color>"
+        }
+      ]
+    },
+    {
+      "id": 9239,
+      "name": "Розовый букет",
+      "desc": "Даёт 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> и 1 <sprite name=\"PenetrateDamageUp\"><color=#f8c200><u><link=\"PenetrateDamageUp\">Повышение Пронзающего урона</link></u></color> на следующий ход при попадании по противнику Пронзающим навыком. (До 2 раз за ход на Идентичность)\n- Если противник был убит при этом, даёт ещё 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> и ещё 2 <sprite name=\"PenetrateDamageUp\"><color=#f8c200><u><link=\"PenetrateDamageUp\">Повышения Пронзающего урона</link></u></color>. (Единожды за ход на Идентичность)\n\nПри попадании по противнику навыком, который наносит <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color>, повышает его счётчик или наносит <sprite name=\"PersonalitySinking\"><color=#a16a3b><u>Особое Утoпание</u></color>:\n- Наносит 2 <sprite name=\"PinkPetals\"><color=#e30000><u><link=\"PinkPetals\">Розовых лепестка</link></u></color>;\n- Наносит ещё 1 <sprite name=\"PinkPetals\"><color=#e30000><u><link=\"PinkPetals\">Розовый лепесток</link></u></color> за каждые 5 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на противнике в этот момент;\n- Если противник имеет 10 и более <sprite name=\"PinkPetals\"><color=#e30000><u><link=\"PinkPetals\">Розовых лепестков</link></u></color> в этот момент, наносит ему 2 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color>. (До 3 раз за ход)\n\nКонец хода: наносит на следующий ход 2 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывания</link></u></color> и 3 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижения уровня защиты</link></u></color> противникам (Частям в фокусированных битвах), чья сумма силы <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> и <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> равна 5 и более.\n- Если сумма равна 10 и более, то наносит 2 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывания</link></u></color>, 1 <sprite name=\"Paralysis\"><color=#e30000><u><link=\"Paralysis\">Паралич</link></u></color> и 4 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижения уровня защиты</link></u></color> вместо этого.\n\nКонец хода: если все противники имеют <sprite name=\"PinkPetals\"><color=#e30000><u><link=\"PinkPetals\">Розовые лепестки</link></u></color>, даёт всем союзникам 1 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышение силы атаки</link></u></color> на следующий ход.",
+      "simpleDesc": [
+        {
+          "abilityID": 9239,
+          "simpleDesc": "Даёт <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> и <sprite name=\"PenetrateDamageUp\"><color=#f8c200><u><link=\"PenetrateDamageUp\">Повышение Пронзающего урона</link></u></color>"
+        },
+        {
+          "abilityID": 92391,
+          "simpleDesc": "Даёт <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> и <sprite name=\"PenetrateDamageUp\"><color=#f8c200><u><link=\"PenetrateDamageUp\">Повышение Пронзающего урона</link></u></color>"
+        },
+        {
+          "abilityID": 92392,
+          "simpleDesc": "Наносит <sprite name=\"PinkPetals\"><color=#e30000><u><link=\"PinkPetals\">Розовые лепестки</link></u></color>\nПри выполнении условий наносит <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремор</link></u></color>"
+        },
+        {
+          "abilityID": 92393,
+          "simpleDesc": "Наносит <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color> и <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижение уровня защиты</link></u></color>\nПри выполнении условий наносит <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color>, <sprite name=\"Paralysis\"><color=#e30000><u><link=\"Paralysis\">Паралич</link></u></color> и <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижение уровня защиты</link></u></color> вместо этого"
+        },
+        {
+          "abilityID": 92394,
+          "simpleDesc": "Даёт <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышение силы атаки</link></u></color> на следующий ход всем союзникам"
+        }
+      ]
+    },
+    {
+      "id": 9240,
+      "name": "Духи с маточным молочком",
+      "desc": "[Эффекты активируются для #6 Выбранной Идентичности]\n\nДаёт <sprite name=\"QueenBeepheromone\"><color=#f8c200><u><link=\"QueenBeepheromone\">Феромон</link></u></color> в начале каждой битвы.\n\nЕсли атакующий имеет Огонь, входящий урон уменьшается на 15%.\n\nКонец хода: наносит <sprite name=\"QueenBeeMark\"><color=#e30000><u><link=\"QueenBeeMark\">Феромонную метку</link></u></color> на следующий ход противнику (Части в фокусированных битвах), который нанёс больше всего урона этой Идентичности.\n- Если Идентичность не получала урон от противников, то <sprite name=\"QueenBeeMark\"><color=#e30000><u><link=\"QueenBeeMark\">Феромонная метка</link></u></color> наносится случайному противнику или Части вместо этого.",
+      "simpleDesc": [
+        {
+          "abilityID": 9240,
+          "simpleDesc": "Даёт <sprite name=\"QueenBeepheromone\"><color=#f8c200><u><link=\"QueenBeepheromone\">Феромон</link></u></color>"
+        },
+        {
+          "abilityID": 92401,
+          "simpleDesc": "Наносит <sprite name=\"QueenBeeMark\"><color=#e30000><u><link=\"QueenBeeMark\">Феромонную метку</link></u></color>"
+        }
+      ]
+    },
+    {
+      "id": 9241,
+      "name": "Ещё тёплый кофе",
+      "desc": "[Эффекты активируются для #1 Выбранной Идентичности]\n\nКонец хода после использования Атакующего навыка:\n- Восстанавливает 5 <color=#80c9ff>СД</color>;\n- Если текущие <color=#00ff9c>ОЗ</color> этой Идентичности максимальны и она принадлежит к Корпорации \"Лоботомия\", даёт ей 1 <sprite name=\"PlusCoinValueUp\"><color=#f8c200><u><link=\"PlusCoinValueUp\">Усиление положительных монет</link></u></color> на следующий ход.",
+      "simpleDesc": [
+        {
+          "abilityID": 9241,
+          "simpleDesc": "Восстанавливает <color=#80c9ff>СД</color>; даёт <sprite name=\"PlusCoinValueUp\"><color=#f8c200><u><link=\"PlusCoinValueUp\">Усиление положительных монет</link></u></color> при выполнении условий"
+        }
+      ]
+    }
+  ]
+}

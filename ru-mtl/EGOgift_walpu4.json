@@ -1,0 +1,85 @@
+﻿{
+  "dataList": [
+    {
+      "id": 9744,
+      "name": "Cыновняя любовь",
+      "desc": "Повышает счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> цели на 2 при нанесении ей <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> или <sprite name=\"PersonalityLaceration\"><color=#a16a3b><u>Особого Кровотечения</u></color> эффектами <link=\"ATL_Breath\"><u>Б</u>азовых</link> Атакующих навыков. (До 3 раз за ход)\n\nУвеличивает наносимый навыками урон на (Сила <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> цели)%. (До 20%)",
+      "simpleDesc": [
+        {
+          "abilityID": 9744,
+          "simpleDesc": "Повышет счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> и наносимый урон"
+        }
+      ]
+    },
+    {
+      "id": 9745,
+      "name": "Погнутый транзистор",
+      "desc": "<link=\"ATL_Breath\"><u>Б</u>азовые</link> Атакующие навыки, которые тратят счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряд</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>, тратят его в полтора раза больше.\n\nНа 2% больше наносимого урона за каждую потраченную <link=\"ATL_Breath\"><u>Б</u>азовыми</link> Атакующими навыками единицу счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>. (До 20%)",
+      "simpleDesc": [
+        {
+          "abilityID": 9745,
+          "simpleDesc": "Увеличивает трату счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> для повышения урона"
+        }
+      ]
+    },
+    {
+      "id": 9746,
+      "name": "Психоразлагающий газ",
+      "desc": "При нанесении урона после победы в столкновении Атакующими навыками, которые наносят Утопание, повышают его счётчик или наносят <sprite name=\"PersonalitySinking\"><color=#a16a3b><u>Особое Утопaние</u></color>: наносит <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color>, равное числу комбо в этом столкновении. (До 3 на противника за столкновение; до 3 раз за ход)",
+      "simpleDesc": [
+        {
+          "abilityID": 9746,
+          "simpleDesc": "Наносит <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color>"
+        }
+      ]
+    },
+    {
+      "id": 9747,
+      "name": "Протёкший энкефалин",
+      "desc": "Когда противник собирается потерять или потратить счётчик своего <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> от получения удара: с шансом (Его сила <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>)% повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 1 перед этим. (До 3 раз за ход)\n- Поднимает <link=\"ATL_Breath\"><u>Б</u>азовый</link> шанс на (Число грехов в наибольшем резонансе × 2)%; (До 12%)\n- Если грехом наибольшего резонанса является <color=#1cc7f1>Уныние</color> или <color=#9808de>Зависть</color>, то повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> ещё на 1.",
+      "simpleDesc": [
+        {
+          "abilityID": 9747,
+          "simpleDesc": "С некоторым шансом не тратит счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+        }
+      ]
+    },
+    {
+      "id": 9748,
+      "name": "Трудность",
+      "desc": "После победы в столкновении восстанавливает <color=#80c9ff>СД</color>, равную числу комбо в нём. (До 3)\n- Если <color=#80c9ff>СД</color> уже максимальна, то также даёт (Число комбо / 2) <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышений уровня атаки</link></u></color> на следующий ход. (До 3)",
+      "simpleDesc": [
+        {
+          "abilityID": 9748,
+          "simpleDesc": "Восстанавливает <color=#80c9ff>СД</color> при победе в столкновении"
+        }
+      ]
+    },
+    {
+      "id": 9749,
+      "name": "Терновый венец",
+      "desc": "Начало хода: восстанавливает 8 <color=#80c9ff>СД</color> союзнику с наименьшей <color=#80c9ff>СД</color>. (За исключением союзников в Панике или <sprite name=\"EgoErode\"><color=#9f6a3a><u>Коррозии ЭГО</u></color>)\n- Если <color=#80c9ff>СД</color> уже максимальная, то даёт +1 к Силе в столкновении на протяжении хода вместо этого.\n\n<sprite name=\"MentalSystemResultIncrease_Typo\"><color=#9f6a3a><u><link=\"MentalSystemResultIncrease_Typo\">Эффективность восстановления СД</link></u></color> +1, <sprite name=\"MentalSystemResultDecrease_Typo\"><color=#9f6a3a><u><link=\"MentalSystemResultDecrease_Typo\">Эффективность потери СД</link></u></color> -1.",
+      "simpleDesc": [
+        {
+          "abilityID": 9749,
+          "simpleDesc": "Восстанавливает 8 <color=#80c9ff>СД</color> союзнику с наименьшей <color=#80c9ff>СД</color>"
+        }
+      ]
+    },
+    {
+      "id": 9750,
+      "name": "Упокой",
+      "desc": "На 1 теряемую единицу <color=#80c9ff>СД</color> меньше при её потере от эффектов своих же <link=\"ATL_Breath\"><u>Б</u>азовых</link> Атакующих навыков.\n- Если цель навыка имеет <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color>: на 2% больше урона за каждый выпавший при атаке орёл. (До 16%)",
+      "simpleDesc": [
+        {
+          "abilityID": 9750,
+          "simpleDesc": "Уменьшает потерю <color=#80c9ff>СД</color> от эффектов своих навыков"
+        },
+        {
+          "abilityID": 97501,
+          "simpleDesc": "Больше урона целям с <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопанием</link></u></color>"
+        }
+      ]
+    }
+  ]
+}

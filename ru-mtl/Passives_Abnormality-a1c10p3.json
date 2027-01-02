@@ -1,0 +1,300 @@
+﻿{
+  "dataList": [
+    {
+      "id": 148511,
+      "name": "...Невозможно!",
+      "desc": "Мерсо входит в битву с эффектом <sprite name=\"MeursaultBuffWarderFirstPhase\"><color=#f8c200><u><link=\"MeursaultBuffWarderFirstPhase\">Постороннего</link></u></color>.\n\nНачало хода: двое случайных Грешников получают <sprite name=\"GoldenHideWarderFirstPhase\"><color=#f8c200><u><link=\"GoldenHideWarderFirstPhase\">Гулкий пульс</link></u></color> и <sprite name=\"GoldenFabricWarderFirstPhase\"><color=#f8c200><u><link=\"GoldenFabricWarderFirstPhase\">Безмолвие</link></u></color> по отдельности.",
+      "flavor": "«То, что знаменует покой и перемены... уготовано лишь одному только Богу!..»"
+    },
+    {
+      "id": 148501,
+      "name": "Наместник бога【Vicarius Dei】",
+      "desc": "Имеет <sprite name=\"PanicChangeLock\"><color=#9f6a3a><u><link=\"PanicChangeLock\">Неизменный тип паники</link></u></color>.\nЕсли в Панике к концу хода, то восстанавливается от неё и сбрасывает <color=#80c9ff>СД</color> до 30.\n\nВходит в битву с 50% <color=#00ff9c>ОЗ</color> и <sprite name=\"UnstableConnection\"><color=#e30000><u><link=\"UnstableConnection\">Зыбким богоявлением</link></u></color>.\n\nИспользует мощный навык в третьем ходе.\n- Во время этого хода получает <color=#ff6000><mark=#ff000040><b><u><sprite name=\"ParryingResultDown\"><color=#e30000><u><link=\"ParryingResultDown\">Понижение силы в столкновении</link></u></color> при получении урона</u></b></mark></color> от Грешников. (Единожды за ход на Грешника)\n\nКогда <color=#00ff9c>ОЗ</color> <b>Надзирателя</b> падают до 1 или заканчивается третий ход, бой переходит в следующую фазу.",
+      "flavor": "Наместник Обсидианового бога, карающий заблудших духом."
+    },
+    {
+      "id": 148502,
+      "name": "Священные свечи воздаяния",
+      "desc": "Начало хода: призывает 2 <b>Свечи воздаяния</b>.\n- Призывает на 1 <b>Свечу воздаяния</b> больше с каждым проходящим ходом. (На поле боя может присутствовать не более 4 <b>Свечей воздаяния</b>)\n\nКаждый раз, когда <b>Свеча воздаяния</b> уничтожается, <b>Надзиратель</b> получает 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color>.\n\nКогда <b>Надзиратель</b> использует свой навык:\n- <color=#ff6000><mark=#ff000040><b><u>Если Скорость главной цели равна 1</u></b></mark></color>: Итоговая сила +2, на 100% больше урона, все монеты навыка становятся <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечными</link></u></color>;\n- Если на поле боя нет <b>Свечей воздаяния</b>, Сила в столкновении -1.",
+      "flavor": "Свеча, карающая тех грешных, что дерзнули воспротивиться судьбе, предначертанной торговым центром."
+    },
+    {
+      "id": 148503,
+      "name": "Слёзы пропитают ткань насквозь",
+      "desc": "Эффект <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> работает на <b>Надзирателе</b> <color=#ff6000><mark=#ff000040><b><u>как на противнике, который не имеет Силы Духа</u></b></mark></color>. (Получает урон <color=#1cc7f1>Унынием</color> вместо потери <color=#80c9ff>СД</color>)\n\nКогда получает урон от Грешника, счётчик его <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> повышается на 1. (До 2 раз за ход на Грешника)",
+      "summary": "Получает урон <color=#1cc7f1>Унынием</color> вместо потери <color=#80c9ff>СД</color>\nСчётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> атаковавшего повышается"
+    },
+    {
+      "id": 148504,
+      "name": "Совершенная консервация",
+      "desc": "Получает 1 силу <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> каждый раз, когда тратит 10-ую единицу счётчика <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color>.\n\nНачало хода: если счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> ниже 10, а сила ниже 3, то повышает её счётчик 5.\n\nНе теряет счётчик <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> в конце хода.",
+      "flavor": "Внутри Системы Сизифа сама презервация сохраняется безупречно."
+    },
+    {
+      "id": 152001,
+      "name": "Наказывающие узы",
+      "desc": "Конец хода: наносит всем Грешникам <color=#ff6000><mark=#ff000040><b><u>2 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывания</link></u></color></u></b></mark></color> на следующий ход. (Не активируется во второй фазе)",
+      "flavor": "Да будут скованы грешные."
+    },
+    {
+      "id": 152002,
+      "name": "Пылающий грех",
+      "desc": "Если является дополнительной целью навыка Грешника, то получает на 50% меньше урона от этого навыка.\n\nПри уничтожении <b>Свечи воздаяния</b>:\n- Добавляет 1 ЭГО Ресурс ко всем грехам;\n- Последний атаковавший <b>Свечу воздаяния</b> Грешник восстанавливает 5 <color=#80c9ff>СД</color>.\n   · Если этот Грешник имеет Связывание, то всстанавливает 10 <color=#80c9ff>СД</color> вместо этого;\n   · Если такого Грешника нет на поле боя, то этот эффект активируется для Грешника с наименьшей <color=#80c9ff>СД</color>.",
+      "summary": "Получает меньше урона будучи дополнительной целью"
+    },
+    {
+      "id": 148611,
+      "name": "...Невозможно!",
+      "desc": "Начало хода: двое случайных Грешников получают <sprite name=\"GoldenHideWarderFirstPhase\"><color=#f8c200><u><link=\"GoldenHideWarderSecondPhase\">Гулкий пульс</link></u></color> и <sprite name=\"GoldenFabricWarderFirstPhase\"><color=#f8c200><u><link=\"GoldenFabricWarderSecondPhase\">Безмолвие</link></u></color> по отдельности.",
+      "flavor": "«То, что знаменует покой и перемены... уготовано лишь одному только Богу!..»"
+    },
+    {
+      "id": 148605,
+      "name": "Орудия исповеди",
+      "desc": "Когда наносит <sprite name=\"ConfessionSecondPhase\"><color=#e30000><u><link=\"ConfessionSecondPhase\">Доказательства исповеди</link></u></color> Грешникам: на них остаётся только тот эффект, который был нанесён последним.\n- Значение предшествующего <sprite name=\"ConfessionSecondPhase\"><color=#e30000><u><link=\"ConfessionSecondPhase\">Доказательства исповеди</link></u></color> при этом сохраняется;\n- <color=#e30000>(<u><link=\"RestrainingNailSecondPhase\"><sprite name=\"RestrainingNailSecondPhase\"></link></u>/<u><link=\"ExecutionNailSecondPhase\"><sprite name=\"ExecutionNailSecondPhase\"></link></u>)<u>Молот</u></color> не преобразуется в <color=#e30000>(<u><link=\"CeremonialNail\"><sprite name=\"CeremonialNail\"></link></u>/<u><link=\"MarkingNail\"><sprite name=\"MarkingNail\"></link></u>)<u>Гвоздь</u></color> при этом.\n\nПри попадании по Грешнику: наносит на (Значение текущего <sprite name=\"ConfessionSecondPhase\"><color=#e30000><u><link=\"ConfessionSecondPhase\">Доказательства исповеди</link></u></color> на этом Грешнике × 3)% больше урона. (До 27%)\n\nНачало хода: если свои текущие <color=#00ff9c>ОЗ</color> ниже 50%, то наносит на 1 <sprite name=\"ConfessionSecondPhase\"><color=#e30000><u><link=\"ConfessionSecondPhase\">Доказательства исповеди</link></u></color> больше своими навыками в течение хода.",
+      "summary": "Наносит больше урона в зависимости значения <sprite name=\"ConfessionSecondPhase\"><color=#e30000><u><link=\"ConfessionSecondPhase\">Доказательств исповеди</link></u></color> на цели\nНаносит больше <sprite name=\"ConfessionSecondPhase\"><color=#e30000><u><link=\"ConfessionSecondPhase\">Доказательств исповеди</link></u></color> при менее чем 50% <color=#00ff9c>ОЗ</color>"
+    },
+    {
+      "id": 148601,
+      "name": "Как предопределено правилом консервации",
+      "desc": "Начало первого хода второй фазы:\n- Восстанавливает <color=#80c9ff>СД</color> до 45;\n- Сохраняет силу и счётчик <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> с первой фазы;\n- Получает <sprite name=\"EncompassingVoiceSecondPhase\"><color=#f8c200><u><link=\"EncompassingVoiceSecondPhase\">Голос обсидианового бога</link></u></color> и 1 <sprite name=\"LeaderVoiceSecondPhase\"><color=#f8c200><u><link=\"LeaderVoiceSecondPhase\">Надзирателя сизифова наказания</link></u></color>.\n\n\nИмеет <sprite name=\"PanicChangeLock\"><color=#9f6a3a><u><link=\"PanicChangeLock\">Неизменный тип паники</link></u></color>.\nЕсли в Панике к концу хода, то восстанавливается от неё и сбрасывает <color=#80c9ff>СД</color> до 30."
+    },
+    {
+      "id": 148602,
+      "name": "День гнева【Dies Irae】",
+      "desc": "Начало хода: если в конце предыдущего хода значение <sprite name=\"EncompassingVoiceSecondPhase\"><color=#f8c200><u><link=\"EncompassingVoiceSecondPhase\">Голоса обсидианового бога</link></u></color> достигло 100 и он преобразовался в <sprite name=\"SpreadingVoiceSecondPhase\"><color=#f8c200><u><link=\"SpreadingVoiceSecondPhase\">Божественность обсидианового бога</link></u></color>, то <color=#ff6000><mark=#ff000040><b><u>меняет поведение во время этого хода и экипирует мощный навык</u></b></mark></color> <color=#fed133>「Суждение... Приговор... Осуждение!」</color>.\n- Повышает свою Минимальную и Максимальную Скорость на 20 при этом;\n- Если проигрывает в столкновении этим навыком, то меняет поведение в следующем ходе и экипирует навык <color=#a5fe06>「Исполнение приговора」</color>, связанный с <sprite name=\"GoldenHideWarderFirstPhase\"><color=#f8c200><u><link=\"GoldenHideWarderSecondPhase\">Гулким пульсом</link></u></color>.\n\nКаждый раз, когда <sprite name=\"SpreadingVoiceSecondPhase\"><color=#f8c200><u><link=\"SpreadingVoiceSecondPhase\">Божественность обсидианового бога</link></u></color> и <sprite name=\"EncompassingVoiceSecondPhase\"><color=#f8c200><u><link=\"EncompassingVoiceSecondPhase\">Голос обсидианового бога</link></u></color> <color=#ff6000><mark=#ff000040><b><u>преобразуются между собой</u></b></mark></color>: восстанавливает 45 <color=#80c9ff>СД</color> и получает 1 <sprite name=\"LeaderVoiceSecondPhase\"><color=#f8c200><u><link=\"LeaderVoiceSecondPhase\">Надзирателя сизифова наказания</link></u></color>.\n\nКогда <color=#00ff9c>ОЗ</color> падают ниже 50%: заканчивает текущий ход и восстанавливается от Оглушения. (Активирует этот эффект в следующем ходе, если в текущем экипировал определённые навыки)",
+      "flavor": "Те, кто не искупил вину через наказание, сгинут в Судный день."
+    },
+    {
+      "id": 148603,
+      "name": "Слёзы пропитают ткань насквозь; ткань сомкнётся вокруг горла...",
+      "desc": "Эффект <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> работает на <b>Надзирателе</b> <color=#ff6000><mark=#ff000040><b><u>как на противнике, который не имеет Силы Духа</u></b></mark></color>. (Получает урон <color=#1cc7f1>Унынием</color> вместо потери <color=#80c9ff>СД</color>)\n\nКогда получает урон от Грешника, повышает счётчик его <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 1. (До 2 раз за ход на Грешника)\n\nСила <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> <b>Надзирателя</b> не может превышать 20. При получении излишнего <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> <b>Надзиратель</b> восстанавливает <color=#80c9ff>СД</color> вместо этого.",
+      "summary": "Счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> атаковавшего повышается"
+    },
+    {
+      "id": 148604,
+      "name": "Совершенная консервация",
+      "desc": "Получает 1 силу <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> каждый раз, когда тратит 10-ую единицу счётчика <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color>.\n\nНачало хода: если счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> ниже 10, а сила ниже 5, то повышает её счётчик 5.\n\nНе теряет счётчик <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> в конце хода.\n\nПри 5+/10+ силы <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> её максимальный счётчик увеличивается на 5/10 соответственно.",
+      "flavor": "Внутри Системы Сизифа сама презервация сохраняется безупречно."
+    },
+    {
+      "id": 148711,
+      "name": "Чёрт подери. Как вы вообще такой глюк нашли?",
+      "desc": "Начало хода: двое случайных Грешников получают <sprite name=\"GoldenHideWarderFirstPhase\"><color=#f8c200><u><link=\"GoldenHideWarderThirdPhase\">Гулкий пульс</link></u></color> и <sprite name=\"GoldenFabricWarderFirstPhase\"><color=#f8c200><u><link=\"GoldenFabricWarderThirdPhase\">Безмолвие</link></u></color> по отдельности.\n\n<color=#FF8B00><mark=#ff300040><b><u>Когда <i>Менеджер Данте</i> принимает определённые решения до начала боевой фазы, <b>Капеллан</b> наносит случайным Грешникам фиксированный урон и 1 <sprite name=\"GoldenNail\"><color=#e30000><u><link=\"GoldenNail\">Гвоздь 【Консоль】</link></u></color>.\n\nКогда <color=#00ff9c>ОЗ</color> <b>Капеллана</b> падают ниже 50%, он манипулирует своим статусом на системном уровне и восстанавливает <color=#00ff9c>ОЗ</color> и <color=#80c9ff>СД</color> до максимума, снимая с себя все негативные эффекты.</u></b></mark></color>",
+      "flavor": "«Само собой, ни одна система не работает без сбоев круглые сутки, но баг настолько серьёзный?.. Тц. Похоже, придётся вызывать техобслуживание.»"
+    },
+    {
+      "id": 148705,
+      "name": "Инструмент для обслуживания системы Сизифа",
+      "desc": "Когда наносит <sprite name=\"ConfessionThirdPhase\"><color=#e30000><u><link=\"ConfessionThirdPhase\">〜</link></u></color> Грешникам: на них остаётся только тот эффект, который был нанесён последним.\n- Значение предшествующего <sprite name=\"ConfessionThirdPhase\"><color=#e30000><u><link=\"ConfessionThirdPhase\">〜</link></u></color> при этом сохраняется;\n- <sprite name=\"RestrainingNailThirdPhase\"><color=#e30000><u><link=\"RestrainingNailThirdPhase\">Гвоздь 【Исключение】</link></u></color> и <sprite name=\"ExecutionNailThirdPhase\"><color=#e30000><u><link=\"ExecutionNailThirdPhase\">Гвоздь 【Точка останова】</link></u></color> не преобразуется в <sprite name=\"GoldenNail\"><color=#e30000><u><link=\"GoldenNail\">Гвоздь 【Консоль】</link></u></color> при этом.\n\nПри попадании по Грешнику: наносит на (Значение текущего <sprite name=\"ConfessionThirdPhase\"><color=#e30000><u><link=\"ConfessionThirdPhase\">〜</link></u></color> на этом Грешнике × 5)% больше урона. (До 45%)\n\nНачало хода: если свои текущие <color=#00ff9c>ОЗ</color> ниже 50%, то наносит на 1 <nobr><sprite name=\"ConfessionThirdPhase\"><color=#e30000><u><link=\"ConfessionThirdPhase\">〜</link></u></color></nobr> больше своими навыками в течение хода.",
+      "summary": "Наносит больше урона в зависимости значения <sprite name=\"ConfessionThirdPhase\"><color=#e30000><u><link=\"ConfessionThirdPhase\">〜</link></u></color> на цели\nНаносит больше <sprite name=\"ConfessionThirdPhase\"><color=#e30000><u><link=\"ConfessionThirdPhase\">〜</link></u></color> при менее чем 50% <color=#00ff9c>ОЗ</color>",
+      "flavor": "«Согласно инструкции... когда такое происходит, всё должно быть откалибровано заново. В регламенте уже всё расписано. Вот, прямо здесь, в инструкции, глядите... А. Ну да. Оттуда, где вы стоите, её не видать.»"
+    },
+    {
+      "id": 148701,
+      "name": "\"Как предопределено правилом консервации\"",
+      "desc": "Начало первого хода третьей фазы:\n- Восстанавливает <color=#80c9ff>СД</color> до 45;\n- Сохраняет силу и счётчик <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> со второй фазы;\n- Получает <sprite name=\"EncompassingVoiceSecondPhase\"><color=#f8c200><u><link=\"EncompassingVoiceThirdPhase\">Голос обсидианового бога</link></u></color> и 1 <sprite name=\"LeaderVoiceThirdPhase\"><color=#f8c200><u><link=\"LeaderVoiceThirdPhase\">Капеллана сизифова наказания</link></u></color>.\n\n\nДля <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color>, <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>, <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color>, <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> и <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на себе:\n- <color=#ff6000><mark=#ff000040><b><u>Максимальная сила: 50</u></b></mark></color>;\n- <color=#ff6000><mark=#ff000040><b><u>Максимальный счётчик: 15</u></b></mark></color>;\n- Получает на 50% меньше урона от них.\n\n<color=#ff6000><mark=#ff000040><b><u>После 10 и более комбо</u></b></mark></color> в столкновении с одним и тем же Грешником получает Силу в столкновении, равную числу комбо.\n\nИмеет <sprite name=\"PanicChangeLock\"><color=#9f6a3a><u><link=\"PanicChangeLock\">Неизменный тип паники</link></u></color>. <color=#80c9ff>СД</color> <b>Капеллана</b> <color=#ff6000><mark=#ff000040><b><u>не падает ниже 0.</u></b></mark></color>",
+      "summary": "При 10+ комбо получает Силу в столкновении, равную числу комбо\nПолучает меньше урона от <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color>, <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>, <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color>, <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> и <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+    },
+    {
+      "id": 148702,
+      "name": "\"День гнева\"【Dies Irae】",
+      "desc": "Начало хода: если в конце предыдущего хода значение <sprite name=\"EncompassingVoiceSecondPhase\"><color=#f8c200><u><link=\"SpreadingVoiceThirdPhase\">Голоса обсидианового бога</link></u></color> достигло 100 и он преобразовался в <sprite name=\"SpreadingVoiceSecondPhase\"><color=#f8c200><u><link=\"SpreadingVoiceThirdPhase\">Божественность обсидианового бога</link></u></color>, то <color=#ff6000><mark=#ff000040><b><u>меняет поведение во время этого хода и экипирует мощный навык</u></b></mark></color> <color=#fed133>「Вы серьёзно собираетесь разрушить систему Сизифа?」</color>.\n- Повышает свою Минимальную и Максимальную Скорость на 20 при этом;\n- Если проигрывает в столкновении этим навыком, то меняет поведение в следующем ходе и экипирует навык <color=#a5fe06>「Общесистемный бан」</color>, связанный с <sprite name=\"GoldenHideWarderFirstPhase\"><color=#f8c200><u><link=\"GoldenHideWarderThirdPhase\">Гулким пульсом</link></u></color>.\n\nКаждый раз, когда <sprite name=\"SpreadingVoiceSecondPhase\"><color=#f8c200><u><link=\"SpreadingVoiceThirdPhase\">Божественность обсидианового бога</link></u></color> и <sprite name=\"EncompassingVoiceSecondPhase\"><color=#f8c200><u><link=\"EncompassingVoiceThirdPhase\">Голос обсидианового бога</link></u></color> <color=#ff6000><mark=#ff000040><b><u>преобразуются между собой</u></b></mark></color>: восстанавливает 45 <color=#80c9ff>СД</color> и получает 1 <sprite name=\"LeaderVoiceThirdPhase\"><color=#f8c200><u><link=\"LeaderVoiceThirdPhase\">Капеллана сизифова наказания</link></u></color>.",
+      "flavor": "Если уж наказания оказалось недостаточно, чтобы вы образумились, тогда, полагаю, пришло время суда. Такого, чтоб прикончить вас на месте, разумеется."
+    },
+    {
+      "id": 148703,
+      "name": "Слёзы пропитают одеяния насквозь",
+      "desc": "Эффект <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> работает на <b>Капеллане</b> <color=#ff6000><mark=#ff000040><b><u>как на противнике, который не имеет Силы Духа</u></b></mark></color>. (Получает урон <color=#1cc7f1>Унынием</color> вместо потери <color=#80c9ff>СД</color>)\n\nКогда получает урон от Грешника, счётчик его <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> повышается на 1. (До 2 раз за ход на Грешника)\n\nПри <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провокации Тремора</link></u></color> на Грешнике: <color=#ff6000><mark=#ff000040><b><u>если он не имеет Границ Выносливости, то</u></b></mark></color> наносит ему (Сила <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> этого Грешника / 2) урона <color=#fed133>Леностью</color> вместо этого. (Не срабатывает, если Грешник Оглушён)\n\nСила <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> <b>Капеллана</b> не может превышать 20. При получении излишнего <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> <b>Капеллан</b> восстанавливает <color=#80c9ff>СД</color> вместо этого.",
+      "summary": "Счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> атаковавшего повышается",
+      "flavor": "«Самое время начать \"молиться\", вам не кажется?»"
+    },
+    {
+      "id": 148704,
+      "name": "Совершенная консервация",
+      "desc": "Получает 1 силу <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> каждый раз, когда тратит 10-ую единицу счётчика <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color>.\n\nНачало хода: если счётчик и сила своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> ниже 10, то повышает её счётчик 5.\n\nНе теряет счётчик <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> в конце хода.\n\nПри 5+/10+ силы <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> её максимальный счётчик увеличивается на 5/10 соответственно.",
+      "flavor": "Внутри Системы Сизифа сама презервация сохраняется безупречно."
+    },
+    {
+      "id": 148706,
+      "name": "Ладно. Время заканчивать с этим.",
+      "desc": "Конец хода: если сила своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> выше 10, то тратит её излишек свыше 10, чтобы получить <sprite name=\"Dominion\"><color=#f8c200><u><link=\"Dominion\">Презервацию системы Сизифа</link></u></color> в количестве потраченной таким образом силы <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color>.\n\n<color=#ff6000><mark=#ff000040><b><u>Когда <color=#00ff9c>ОЗ</color> падают ниже 33%</u></b></mark></color> впервые за битву, тратит всё накопившееся значение <sprite name=\"Dominion\"><color=#f8c200><u><link=\"Dominion\">Презервации системы Сизифа</link></u></color> и меняет поведение:\n- <color=#ff6000><mark=#ff000040><b><u>Получает <color=#366ffb>OЗ Щита</color></u></b></mark></color> в размере (25 + Потраченное значение)% от своих максимальных <color=#00ff9c>ОЗ</color>; (Этот щит не спадает в конце хода)\n- Теряет (Потраченное значение) Уровней Защиты до конца битвы;\n- Больше не получает <sprite name=\"Dominion\"><color=#f8c200><u><link=\"Dominion\">Презервации системы Сизифа</link></u></color> от этого пассивного умения.",
+      "flavor": "«Говорите что хотите, но Система Сизифа жизненно необходима Корпорации N. Если эта система рухнет... мы вернёмся к варварству.»\n\n«Так что, как сказано в инструкции, вам из этого торгового центра не уйти. Без исключений.»"
+    },
+    {
+      "id": 152201,
+      "name": "Самообман【Mauvaise Foi】",
+      "desc": "Получает 1 силу <sprite name=\"ChargeKhaki\"><color=#f8c200><u><link=\"ChargeKhaki\">Инерции течения</link></u></color> каждый раз, когда тратит 10-ую единицу счётчика <sprite name=\"ChargeKhaki\"><color=#f8c200><u><link=\"ChargeKhaki\">Инерции течения</link></u></color>.\n\nНе теряет счётчик <sprite name=\"ChargeKhaki\"><color=#f8c200><u><link=\"ChargeKhaki\">Инерции течения</link></u></color> в конце хода.\n\nКонец хода:\n- Получает <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхание</link></u></color>, равное текущему счётчику <sprite name=\"ChargeKhaki\"><color=#f8c200><u><link=\"ChargeKhaki\">Инерции течения</link></u></color>; (До 10)\n- Повышает счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> на текущую силу <sprite name=\"ChargeKhaki\"><color=#f8c200><u><link=\"ChargeKhaki\">Инерции течения</link></u></color>. (До 5)\n\nПолучает на 60% меньше урона от <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color>, <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>, <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color>, <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> и <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>. Поднятие Границы Выносливости от <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провокации Тремора</link></u></color> снижено на 60%.\n\nПосле 10 и более комбо в столкновении с одним и тем же Грешником получает Силу в столкновении, равную (Число комбо / 10).",
+      "flavor": "Дурная вера.\n\nБегство от мира — от мира страха и тревоги. Спасение ищется вновь и вновь.\n\nЧеловек сбегает на сцену, намертво пригвождая себя к роли. Подобно актёру на подмостках, он вживается в неё целиком. Полное погружение уступает место обману, а обман — самообману."
+    },
+    {
+      "id": 152202,
+      "name": "Помнишь ритм вальса?",
+      "desc": "При 4 и более комбо в одном столкновении:\n- Начиная с 3-го комбо, победитель 3-го комбо нанесёт на 15% больше урона за каждое выигранное 4-ое комбо; (До 45%)\n- Если навык, победивший в столкновении, выиграл первое комбо: Итоговая сила +1.",
+      "flavor": "Это был наш общий опыт, разве нет?"
+    },
+    {
+      "id": 152203,
+      "name": "Сартр",
+      "desc": "В каждом третьем ходе призывает 3 <b>Чертежа Гран-магазэна «Сизиф»</b> и получает <color=#366ffb>OЗ Щита</color>, равные своим максимальным <color=#00ff9c>ОЗ</color>. (Выходит при этом из Оглушения и не может быть Оглушена до конца этого хода)\n\nПолучает <sprite name=\"JeanneDesign\"><color=#f8c200><u><link=\"JeanneDesign\">Пригвождённость</link></u></color>, когда убивает <b>Чертёж Гран-магазэна «Сизиф»</b> своим навыком <color=#fe6f01>「Фокусировка」</color>.\n- Если не удаётся убить <b>Чертёж Гран-магазэна «Сизиф»</b>, то получает <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> на следующий ход.\n\nКогда <sprite name=\"JeanneDesign\"><color=#f8c200><u><link=\"JeanneDesign\">Пригвождённость</link></u></color> достигает 3, она превращается в <color=#ff6000><mark=#ff000040><b><u><sprite name=\"JeanneManager\"><color=#f8c200><u><link=\"JeanneManager\">Обязательство</link></u></color></u></b></mark></color>.",
+      "flavor": "Один из четырёх Гигантов Башни Сизифа.\n\nСреди них она — архитектор Системы Сизифа: портниха, дизайнер, исполнительница роли, или работы, или чего-то ещё... выстраивающая мир сообразно собственному взору.\n\nРаскроенный по её мерке, пригвождённый намертво, сшитый воедино лоскут за лоскутом — таков этот портновский мир, созданный для того, чтобы она могла взирать на него, не испытывая тошноты.\n\nЭто и есть Гран-магазэн \"Сизиф\"."
+    },
+    {
+      "id": 152204,
+      "name": "Знаешь, я...",
+      "desc": "Входит в битву с 45 <color=#80c9ff>СД</color>.\n\nБитва закончится поражением, если Мерсо умрёт.\n\nКогда <color=#00ff9c>ОЗ</color> падают <color=#ff6000><mark=#ff000040><b><u>ниже 50%</u></b></mark></color>: перестаёт получать урон и переходит в следующую фазу, убирая с себя все эффекты.",
+      "flavor": "Я не хочу, чтобы ты возвращался наружу.\n\nСтупай лучше со мной на следующую сцену, <b>ма пю́с</b>."
+    },
+    {
+      "id": 152301,
+      "name": "Помните, каково это – танцевать вальс?",
+      "desc": "Не получает урон в этой фазе.\n\nНачало первого хода этой фазы:\n- <b>Жанна</b> получает 1 <sprite name=\"JeannePartnerTwo\"><color=#f8c200><u><link=\"JeannePartnerTwo\">Бытие для себя</link></u></color> и 1 <sprite name=\"JeannePathos\"><color=#f8c200><u><link=\"JeannePathos\">Пафос - Стремление к бытию</link></u></color>;\n- Мерсо получает 1 <sprite name=\"JeannePartner\"><color=#f8c200><u><link=\"JeannePartner\">Бытие для другого</link></u></color> и 1 <sprite name=\"JeanneLogos\"><color=#f8c200><u><link=\"JeanneLogos\">Логос - Нехватка бытия</link></u></color>.\n\nИспользует Защитный навык <color=#fe6f01>「Да, у нас были небольшие ссоры.」</color> перед принятием Односторонней атаки или при поражении в столкновении.",
+      "flavor": "Тот вальс в твоих воспоминаниях — давай переживём его вновь."
+    },
+    {
+      "id": 152302,
+      "name": "Тошнота【La Nausée】",
+      "desc": "Битва закончится поражением, если Мерсо умрёт.\n\nКонец использования навыка: <color=#ff6000><mark=#ff000040><b><u>при 100 <sprite name=\"JeannePathos\"><color=#f8c200><u><link=\"JeannePathos\">Пафос - Стремления к бытию</link></u></color></u></b></mark></color> переходит в следующую фазу, убирая с себя все негативные эффекты.",
+      "flavor": "Кружится голова? Но кульминация ещё впереди."
+    },
+    {
+      "id": 152401,
+      "name": "Ад — это другие【L'enfer, c'est les autres】",
+      "desc": "Когда <color=#00ff9c>ОЗ</color> <b>Жанны</b> падают ниже 10%...",
+      "flavor": "Мы живём в аду, где навеки пригвождены под взорами других. Так что... расскажи мне всё, что чувствуешь, <b>Мер</b>. Ты ведь всегда успеешь решить, как к этому относиться, не так ли?"
+    },
+    {
+      "id": 152402,
+      "name": "Взор: Гран-магазэн Сизиф",
+      "desc": "<color=#80c9ff>СД</color> фиксирована на 45.\n\nНачало хода: призывает <b>Чертёж Системы Сизифа — «Ле Руж»</b> и <b>Чертёж Системы Сизифа — «Ле Нуар»</b>, пока на поле не окажется по две копии каждого из них.\n\n\nКаждый ход начиная со второго хода этой фазы: случайный <b>Чертёж</b> меняет свою форму на <b>Жанну Сартр, искусную портниху</b> и восстанавливается от Оглушения.\n- В приоритете <b>Чертёжи</b> без <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color>;\n- На поле боя может присутствовать только один такой <b>Чертёж</b> в изменённой форме.\n\nПри смене <b>Чертежом</b> формы на <b>Жанну Сартр, искусную портниху</b> он экипирует навык <color=#fe0101>「По крайней мере, на этой сцене всё расставлено и зафиксировано.」</color>. (Навык заимствуется у <b>Муле́н Руж — Жанны-Мари Сартр</b>)\n- Если Мерсо победит в столкновении с этим навыком, то <b>Чертёж</b> в изменённой форме будет получать <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> в каждом ходе начиная со следующего.\n\nКогда <b>Чертёж</b> в форме <b>Жанны Сартр, искусной портнихи</b> уничтожается: другой <b>Чертёж</b> экипирует навык <color=#014fd6>「Права: Бан」</color> в следующем ходе. (Навык заимствуется у <b>Муле́н Руж — Жанны-Мари Сартр</b>)\n- При каждом повторении этот навык экипируется ещё 1 <b>Чертёжом</b>. (До 3 в итоге)\n\nПри уничтожении <b>Чертежа</b>: один из оставшихся <b>Чертёжей</b>, который собирается экипировать навык <color=#014fd6>「Права: Бан」</color> в следующем ходе, поменяет его на <color=#fe0101>「Права: Взор[TabExplain]」</color>. (Навык заимствуется у <b>Муле́н Руж — Жанны-Мари Сартр</b>)\n- Уничтожение <b>Чертежа</b> в форме <b>Жанны Сартр, искусной портнихи</b> тоже считается.",
+      "flavor": "Для Жанны торговый центр был миром, который она могла воспринимать с наибольшим удобством.\n\nЕй досталось офисное кресло Гиганта \"Ле Хаки\" — роль, которой надлежало оставаться нейтральной. Но ты и сам видишь... Больше кого бы то ни было она жаждала расцвести во всех этих ярких красках. Она хотела гореть страстью, Мер, стоять на этой сцене и танцевать с тобой.\n\nПрискорбно, что она не могла себе этого позволить. Слишком многим взорам приходилось считаться, слишком многим ожиданиям соответствовать... пока они не обвились вокруг неё цепями. Она не могла распуститься во всём великолепии, как ей того хотелось. Даже это зарождающееся желание пришлось упрятать глубоко внутри.\n\nЯ не могу заставить тошноту Жанны исчезнуть, но я могу дать ей шанс быть собой, расцвести самой собой, не оглядываясь на чужие взоры в этом мире, куда её забросило. Быть может, погрузившись в эту страсть, она сможет хоть ненадолго забыть о тошноте.\n\nИ... я не думаю, что Жанна — единственная, кому это нужно. В этом нуждается каждый в Городе. Они могут отказываться, но я верю, что каждый заслуживает такого шанса."
+    },
+    {
+      "id": 152501,
+      "name": "Чертёж комплекта одержды",
+      "desc": "Получает на 50% меньше урона от <link=\"ATL_Breath\"><u>Б</u>азовых</link> навыков Идентичностей.\nПолучает на 100% больше урона от <color=#ff6000><mark=#ff000040><b><u>ЭГО Навыков</u></b></mark></color>.\n\nПрямо перед получением любого удара <color=#ff6000><mark=#ff000040><b><u>всегда экипирует свой Защитный навык</u></b></mark></color> <color=#fed133>「Чертёж торгового центра」</color>. (Единожды за ход)",
+      "flavor": "Это чертёж торгового центра."
+    },
+    {
+      "id": 152502,
+      "name": "Чертёж себя",
+      "desc": "При уничтожении Грешником: добавляет 1 ЭГО Ресурс к пяти случайным наименее имеющимся грехам.",
+      "flavor": "Неспроектированный замысел."
+    },
+    {
+      "id": 152601,
+      "name": "Узор: Гран-магазэн Сизиф",
+      "desc": "Во время столкновения с противником получает +1 к Силе в столкновении за каждые 10 комбо.\n\nПри уничтожении <b>Чертежа</b>:\n- <b>Муле́н Руж — Жанна-Мари Сартр</b> <color=#ff6000><mark=#ff000040><b><u>теряет 5% <color=#00ff9c>ОЗ</color></u></b></mark></color>;\n- Все оставшиеся <b>Чертёжи</b> получают 1 <sprite name=\"JeanneBlueprint\"><color=#e30000><u><link=\"JeanneBlueprint\">Оставление</link></u></color>.\n\nУсловия смены формы случайного <b>Чертежа</b> на <b>Жанну Сартр, искусную портниху</b> и его последующее поведение описывается пассивным умением <b>「Взор: Гран-магазэн Сизиф」</b>, принадлежащим <b>Муле́н Руж — Жанне-Мари Сартр</b>."
+    },
+    {
+      "id": 152602,
+      "name": "Метаболическое действие и реакция",
+      "desc": "Получает 1 силу <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> каждый раз, когда тратит 10-ую единицу счётчика <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color>.\n\nЭффекты своих навыков не могут опустить <color=#00ff9c>ОЗ</color> ниже 1.",
+      "flavor": "Потребляй, восполняй, истощай, а затем потребляй вновь.\nПростые повторения рождены тоской."
+    },
+    {
+      "id": 152701,
+      "name": "Презервация",
+      "desc": "Получает 1 силу <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> каждый раз, когда тратит 10-ую единицу счётчика <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color>.",
+      "flavor": "Сила сжимается, накапливается и фиксируется на месте. Порой требуется куда больше сил, чтобы предотвратить перемены, чем чтобы их вызвать."
+    },
+    {
+      "id": 151701,
+      "name": "Иное наслаждение【La Jouissance Autre】",
+      "desc": "Счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> повышается на 1 каждый раз, когда в битве активируется <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>.\n- Не теряет счётчик <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> в конце хода.\n\nНачало хода: восстанавливает (Текущий счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> × 2) <color=#80c9ff>СД</color>.",
+      "flavor": "Биение, ощущаемое всем телом, но недосягаемое для слов — совокупность каждой пульсации, рождённой самой природой существа."
+    },
+    {
+      "id": 151702,
+      "name": "Экстимность【L'Extimité】",
+      "desc": "Входит в битву с 50% <color=#00ff9c>ОЗ</color>.\nВсе Грешники получают <sprite name=\"BuffetScruple\"><color=#f8c200><u><link=\"BuffetScruple\">Пережитое с Буфи</link></u></color>. (Включая тех, что в запасе)\n\nПри использовании навыка: <color=#ff6000><mark=#ff000040><b><u>теряет 10 <color=#80c9ff>СД</color>, если</u></b></mark></color> являющийся целью Грешник ещё имеет [BuffetScruple].",
+      "summary": "Теряет <color=#80c9ff>СД</color>",
+      "flavor": "...Ты находишься на самом краю моего тела, и всё же каким-то образом ты укоренён в самой глубокой части меня."
+    },
+    {
+      "id": 151703,
+      "name": "\"Я\"【Le Moi】",
+      "desc": "При победе в столкновении против определённых навыков <b>Багряного бога 【Зрелость】</b>:\n- <b>Багряный бог 【Зрелость】</b> <color=#ff6000><mark=#ff000040><b><u>получает 1 <sprite name=\"BuffetDream\"><color=#e30000><u><link=\"BuffetDream\">Воспоминания Буфи</link></u></color></u></b></mark></color>;\n- Грешник теряет <sprite name=\"BuffetScruple\"><color=#f8c200><u><link=\"BuffetScruple\">Пережитое с Буфи</link></u></color> и получает <sprite name=\"BuffetResolve\"><color=#a16a3b><u><link=\"BuffetResolve\">Решение</link></u></color>.\n\nКогда количество <sprite name=\"BuffetDream\"><color=#e30000><u><link=\"BuffetDream\">Воспоминаний Буфи</link></u></color> <b>Багряного бога 【Зрелость】</b> достигает 5: он меняет поведение и экипирует мощный навык в каждом ходе начиная со следующего; <i>победа в столкновении против этого навыка окончит битву</i>.\n\n\nИмеет <sprite name=\"PanicChangeLock\"><color=#9f6a3a><u><link=\"PanicChangeLock\">Неизменный тип паники</link></u></color>. Если в Панике к концу хода, то восстанавливается от неё и сбрасывает <color=#80c9ff>СД</color> до 0.\n\nДля <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color>, <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>, <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color>, <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> и <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на себе:\n- <color=#ff6000><mark=#ff000040><b><u>Максимальная сила: 50</u></b></mark></color>;\n- <color=#ff6000><mark=#ff000040><b><u>Максимальный счётчик: 15</u></b></mark></color>;\n- Получает на 50% меньше урона от них.",
+      "flavor": "Я увидел своё отражение в воде. Моё тело, оно... завершено..."
+    },
+    {
+      "id": 151704,
+      "name": "Силы жизни【Pouvoirs de la vie】",
+      "desc": "Когда Грешники Оглушают <b>Старшего сотрудника «Ле Руж»</b>: использует на нём свой навык <color=#a5fe06>「Недостающее до бытия 【Le Manque-à-être】」</color>, чтобы <color=#ff6000><mark=#ff000040><b><u>восстановить от Оглушения</u></b></mark></color> и восполнить <color=#00ff9c>ОЗ</color>. (Единожды за ход)\n- Восстановленный от Оглушения <b>Старший сотрудник «Ле Руж»</b> <color=#ff6000><mark=#ff000040><b><u>использует на последнем атаковавшем</u></b></mark></color> свой навык <color=#fe6f01>「Серпами моими я откликаюсь на твой зов!」</color> в качестве Односторонней атаки сразу после этого.\n\nКогда Грешники убивают <b>Старшего сотрудника «Ле Руж»</b>: в начале следующего хода на его месте появляется <b>Отделившаяся плоть Багряного бога</b> с <sprite name=\"BuffetRevival\"><color=#f8c200><u><link=\"BuffetRevival\">Голосом багряного бога</link></u></color>.",
+      "flavor": "Насилие, коим вещи призываются к бытию. Бог Ружей обладает властью рождения.\n\nКуда уходит сознание, когда мы умираем? И откуда оно появляется до того, как мы рождаемся?\n\nОтослать его обратно в то место или вырвать его оттуда... и то, и другое есть проявления всё той же неистовой силы."
+    },
+    {
+      "id": 151705,
+      "name": "Фаллическое наслаждение【La Jouissance phallique】",
+      "desc": "Начало хода: если не имеется <sprite name=\"BuffetRouge\"><color=#f8c200><u><link=\"BuffetRouge\">Неудержимого неистовства - Желание</link></u></color>, а счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> равен 15 и более, то полностью тратит его:\n- <color=#ff6000><mark=#ff000040><b><u>Получает 3</u></b></mark></color> <sprite name=\"BuffetRouge\"><color=#f8c200><u><link=\"BuffetRouge\">Неудержимого неистовства - Желание</link></u></color>;\n- Восстанавлвает (Потраченный счётчик × 2) <color=#80c9ff>СД</color>.\n\nПри использовании навыка: если всё ещё не имеется <sprite name=\"BuffetRouge\"><color=#f8c200><u><link=\"BuffetRouge\">Неудержимого неистовства - Желание</link></u></color>, а счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> равен 10 и более, то тратит 10 его единиц, чтобы получить +1 к Силе монет.",
+      "summary": "Сила монет повышается при трате счётчика <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color>",
+      "flavor": "У вкушения радостей жизни есть свои условия, и, как и всему обусловленному, этому плотскому наслаждению суждено потерпеть крах.\n\nУстановленные пределы и конец предрекли это."
+    },
+    {
+      "id": 151706,
+      "name": "Жатва【La Moisson】",
+      "desc": "Конец атаки своим навыком: <color=#ff6000><mark=#ff000040><b><u>если главная цель имеет 5 и более <sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Отвращённого</link></u></color>, то</u></b></mark></color> дополнительно использует на ней в качестве главной цели свой навык <color=#014fd6>「Требование 【La Demande】」</color>. (Единожды за ход)",
+      "flavor": "Выступающий придаток вонзается в другого, взывая ко мне из-за пределов досягаемости.\n\nЯвляется ли это влечение вернуться к месту моего рождения влечением к смерти или же влечением к жизни?"
+    },
+    {
+      "id": 151707,
+      "name": "Потребность【Le Besoin】",
+      "desc": "Получает 1 силу <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> каждый раз, когда тратит 10-ую единицу счётчика <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color>.\n\nПолучает следующие эффекты в зависимости от текущей силы своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color>:\n- 1+: наносит на (Сила <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> × 20)% больше урона целям с меньшей Скоростью;\n- 2+: Итоговая сила +1;\n- 3+: Наносит на 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> больше своими навыками;\n- 4+: Сила монет +1;\n- 5+: Значение своего <sprite name=\"BuffetRouge\"><color=#f8c200><u><link=\"BuffetRouge\">Неудержимого неистовства - Желание</link></u></color> перестаёт понижаться в конце хода.",
+      "summary": "Навыки усиливаются в зависимости от силы <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color>",
+      "flavor": "Предначертанное и неизбежное желание тех, кто живёт, тех, кто был рождён.\nПотребность, подобная проклятию, чья неотвратимость соткана судьбой."
+    },
+    {
+      "id": 151708,
+      "name": "Время для ответа",
+      "desc": "Меняет поведение, когда <color=#00ff9c>ОЗ</color> падают ниже 25% <color=#ff6000><mark=#ff000040><b><u>или количество <sprite name=\"BuffetDream\"><color=#e30000><u><link=\"BuffetDream\">Воспоминаний Буфи</link></u></color> достигает 3</u></b></mark></color>.",
+      "flavor": "Продолжайте учить меня всему... Я хочу пойти с вами..."
+    },
+    {
+      "id": 152101,
+      "name": "Пустота порождает насыщение.",
+      "desc": "Получает 1 силу <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> каждый раз, когда тратит 10-ую единицу счётчика <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color>.\n\nСила монет +1, если сила своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> равна 3 и более.\n\nПолучает 1 Уровень Атаки (До 3) и наносит на 20% больше урона (До 60%) за каждые 20% потерянных <color=#00ff9c>ОЗ</color>.",
+      "summary": "Сила монет повышатся"
+    },
+    {
+      "id": 152102,
+      "name": "Серп ищет медлительных",
+      "desc": "Нацеливается на противников с меньшей Скоростью.\n\nПри использовании навыка: если быстрее цели, то Уровень Атаки навыка повышается на разницу в Скорости.\n\nНачало хода: если сила своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> равна 3 и более, то экипирует мощный навык. ",
+      "flavor": "Пульсирующие хищники преследуют медлительную добычу, стремясь вонзить клыки в её шею. Их смертоносность определяется разницей в скорости."
+    },
+    {
+      "id": 152103,
+      "name": "Непрерывная пульсация рядом с почитаемым",
+      "desc": "Не теряет счётчик <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> в конце хода.\n\nКогда <b>Багряный бог 【Зрелость】</b> восстанавливает этого <b>Старшего сотрудника «Ле Руж»</b> от Оглушения при помощи своего навыка <nobr><color=#a5fe06>「Недостающее до бытия 【Le Manque-à-être】」</color></nobr>: <color=#ff6000><mark=#ff000040><b><u>использует на последнем атаковавшем</u></b></mark></color> свой навык <color=#fe6f01>「Серпами моими я откликаюсь на твой зов!」</color> в качестве Односторонней атаки.",
+      "flavor": "Вопреки их воле, ни дыхание, ни глухой стук пульса в их сердцах не останавливались."
+    },
+    {
+      "id": 152104,
+      "name": "Следы жизни",
+      "desc": "При смерти добавляет 2 ЭГО Ресурса к случайному греху среди наименее имеющихся.",
+      "flavor": "Следы, оставленные теми, кто живёт, теми, кто жил."
+    },
+    {
+      "id": 152105,
+      "name": "Благословения плоти",
+      "desc": "Когда имеет <sprite name=\"BuffetRouge\"><color=#f8c200><u><link=\"BuffetRouge\">Неудержимое неистовство[TabExplain] - Желание</link></u></color>:\n- Получает на 50% меньше урона от навыков противников;\n- Начало хода: восстанавливает <color=#80c9ff>СД</color> до 45;\n- Начало хода: сила своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> повышается на 1, а счётчик <nobr>на 5</nobr>.",
+      "flavor": "Принять эту божественность целиком собственным телом."
+    },
+    {
+      "id": 151801,
+      "name": "Тело, застравленное жить вновь",
+      "desc": "При истечении <sprite name=\"BuffetRevival\"><color=#f8c200><u><link=\"BuffetRevival\">Голоса багряного бога</link></u></color> перевоплотится в <b>Старшего сотрудника «Ле Руж»</b>, восстановив <color=#00ff9c>ОЗ</color> и <color=#80c9ff>СД</color>, а также получив <sprite name=\"BuffetRouge\"><color=#f8c200><u><link=\"BuffetRouge\">Неудержимое неистовство[TabExplain] - Желание</link></u></color>."
+    },
+    {
+      "id": 151802,
+      "name": "Прилипшая к земле плоть",
+      "desc": "Грешники не могут нацелиться на эту <b>Разорванную плоть Багряного бога</b>. Навыки будут перенаправляться на <b>Багряного бога 【Зрелость】</b>."
+    },
+    {
+      "id": 151709,
+      "name": "Руку, которую они не могли ни оттолкнуть, ни удержать",
+      "desc": "Начало хода: получает 2 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённости</link></u></color> за каждого <b>Старшего сотрудника «Ле Руж»</b> на поле боя.\n- Теряет 2 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённости</link></u></color>, когда умирает <b>Старший сотрудник «Ле Руж»</b>.\n\nКогда все <b>Старшие сотрудники «Ле Руж»</b> мертвы:\n- Получает 2 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color>;\n- Сила монет -1 в столкновении с Грешником, <color=#ff6000><mark=#ff000040><b><u>имеющим <sprite name=\"BuffetScruple\"><color=#f8c200><u><link=\"BuffetScruple\">Пережитое с Буфи</link></u></color></u></b></mark></color>.",
+      "summary": "Сила монет понижается",
+      "flavor": "Ты всё ещё... держишь меня за руку?"
+    }
+  ]
+}

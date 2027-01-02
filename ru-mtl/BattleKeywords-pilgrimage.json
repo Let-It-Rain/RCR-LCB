@@ -1,0 +1,130 @@
+﻿{
+  "dataList": [
+    {
+      "id": "NetherseaBrand",
+      "name": "Заражение подморья",
+      "desc": "Распространяется в сторону Грешников с каждым проходящим ходом\n· Первая стадия: территория Морских ужасов\n· Вторая стадия: 2 передовых Грешника\n· Третья стадия: 5 передовых Грешников\n· Четвёртая стадия: все Грешники"
+    },
+    {
+      "id": "NetherseaBrandUnit",
+      "name": "Заражение подморья",
+      "desc": "· Грешники, находящиеся на территории <sprite name=\"NetherseaBrandUnit\"><color=#e30000><u><link=\"NetherseaBrandUnit\">Заражении подморья</link></u></color>: теряет 5% <color=#00ff9c>ОЗ</color> в конце хода и получает 3 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>\n· Значительно увеличивает количество наносимого Морскими ужасами <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражения нервов</link></u></color>\n\nРаспространяется в сторону Грешников с каждым проходящим ходом\n· Первая стадия: территория Морских ужасов\n· Вторая стадия: 2 передовых Грешника\n· Третья стадия: 5 передовых Грешников\n· Четвёртая стадия: все Грешники"
+    },
+    {
+      "id": "SeaTerrorCell",
+      "name": "Ассимиляция с морем",
+      "desc": "Максимальное значение: 5\n· Повышается на 1 в конце хода\n· Получает 1 <sprite name=\"AttackDown\"><color=#e30000><u><link=\"AttackDown\">Понижение уровня атаки</link></u></color> и 1 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижение уровня защиты</link></u></color> за каждую единицу накопившегося значения\n· Конец хода: если значение этого эффекта у Грешника достигло 5, он сбегает с поля боя\n· Если Грешник с этим эффектом собирается использовать Защитные навыки, он сбегает с поля боя в начале боевой фазы"
+    },
+    {
+      "id": "NervousImpairment",
+      "name": "Поражение нервов",
+      "desc": "Максимальное значение: 30\n· Если значение достигает 30, то Грешник Оглушается и теряет 25% от максимальных <color=#00ff9c>ОЗ</color>, а сам эффект исчезает"
+    },
+    {
+      "id": "WaitingforCommandMod",
+      "name": "Ожидание",
+      "desc": "Не использует Атакующие навыки до получения урона"
+    },
+    {
+      "id": "ParticipationMod",
+      "name": "Активность",
+      "desc": "· Максимальная и Минимальная Скорость повышается на 3\n· Теряет 10% от максимальных <color=#00ff9c>ОЗ</color> в конце хода\n· Начало хода: получает 1 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышение уровня атаки</link></u></color> за каждые 10% потерянных <color=#00ff9c>ОЗ</color> (До 8) и наносит 3 <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражение нервов</link></u></color> на всех противников"
+    },
+    {
+      "id": "AbyssalVitality",
+      "name": "Глубинная адаптация",
+      "desc": "Максимальное значение: 100\n· Используется определёнными атаками\n· При трате этого эффекта восстанавливает столько же <color=#80c9ff>СД</color>"
+    },
+    {
+      "id": "IndelibleGoodwill",
+      "name": "Неизгладимое сострадание",
+      "desc": "<u>Управление щитом</u>\n· <color=#366ffb>OЗ Щита</color> складываются, но не могут превысить 50% от максимальных <color=#00ff9c>ОЗ</color>\n· Не теряет <color=#366ffb>OЗ Щита</color> в конце хода\n· Если <color=#366ffb>OЗ Щита</color> истощаются из-за урона, Оглушается и получает 5 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color>\n· Если Оглушается от поднятия Границы Выносливости, то получает 5 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color>"
+    },
+    {
+      "id": "ColdAirDOQ",
+      "name": "Холод",
+      "desc": "Максимальное значение: 3\n· Скорость понижается пропорционально накопившемуся значению\n· Если значение достигло 3 после использования навыка: эффект <sprite name=\"ColdAirDOQ\"><color=#e30000><u><link=\"ColdAirDOQ\">Холода</link></u></color> исчезает, а Грешник получает 20 урона урона <color=#1cc7f1>Унынием</color> и теряет 20 <color=#80c9ff>СД</color>, а также получает <sprite name=\"FreezingDOQ\"><color=#e30000><u><link=\"FreezingDOQ\">Обморожение</link></u></color> на этот и следующий ход\n· <sprite name=\"ColdAirDOQ\"><color=#e30000><u><link=\"ColdAirDOQ\">Холод</link></u></color> исчезает, если Грешник с этим эффектом не атаковал Последнего рыцаря в течение хода"
+    },
+    {
+      "id": "FreezingDOQ",
+      "name": "Обморожение",
+      "desc": "<size=90%><b>Является <u>Неснимаемым Оглушением</u></b></size>\n· Не может действовать в течение хода"
+    },
+    {
+      "id": "BloodborneDOQ",
+      "name": "Естество рыцаря",
+      "desc": "Получает на 80% больше урона"
+    },
+    {
+      "id": "WeakenDOQ",
+      "name": "Несчастье и бедствие",
+      "desc": "· Уровень Атаки -??\n· Уровень Защиты -??"
+    },
+    {
+      "id": "DOQ_LowMorale",
+      "name": "Hive Mind",
+      "desc": "All Resistances change to 'Normal'",
+      "summary": "All Resistances change to 'Normal'"
+    },
+    {
+      "id": "DOQ_Panic",
+      "name": "Hive Mind",
+      "desc": "All Resistances change to 'Normal'\nDouble the amount of Burn, Bleed, Tremor, and Rupture Potency gained due to Skill effects",
+      "summary": "All Resistances change to 'Normal'\nDouble the amount of Burn, Bleed, Tremor, and Rupture Potency gained due to Skill effects"
+    },
+    {
+      "id": "CallOfSea_LowMorale",
+      "name": "Call of the Bloodkin",
+      "desc": "Turn End: consume 3% HP to apply 1 Attack Power Up and 1 Fragile to all allies, including this unit, next turn",
+      "summary": "Consume HP to apply Attack Power Up and Fragile to allies"
+    },
+    {
+      "id": "CallOfSea_Panic",
+      "name": "Call of the Bloodkin",
+      "desc": "Turn End: consume 5% HP and gain 1 Fragile to apply 1 Attack Power Up and 1 Fragile to all allies, including this unit, next turn",
+      "summary": "Consume HP to apply Attack Power Up and Fragile to allies"
+    },
+    {
+      "id": "BitOfEmotion",
+      "name": "Эмоциональная связь",
+      "desc": "· При попадани по противникам: с шансом (50 / количество монет навыка)% добавляет 1 ЭГО Ресурс к греху используемого навыка\n· Когда противник умирает от атак Грешников: добавляет по 2 ЭГО Ресурса к двум наименее имеющимся грехам\n· Восстанавливает по 1 ЭГО Ресурсу, потраченному на активацию следующих ЭГО (Восстанавливает по 2 при Разгоне ЭГО):\n  - <b>「Приказ: Распад」</b> Фауст\n  - <b>「Оставаться собой 【宁作吾】」</b> Хон Лу\n  - <b>「Приливная элегия」</b> Измаил\n  - <b>「Несияющая слава」</b> Грегор"
+    },
+    {
+      "id": "WildernessSurvivalModule",
+      "name": "Маленький Помощник - Модуль выживания в дикой природе",
+      "desc": "· Максимальные <color=#00ff9c>ОЗ</color> увеличиваются на 40%\n· Увеличивает восстановление <color=#00ff9c>ОЗ</color> на 40% от эффектов пассивных умений, навыков и статусных эффектов"
+    },
+    {
+      "id": "HousekeepingAssistantModule",
+      "name": "Маленький Помощник - Модуль помощи по хозяйству",
+      "desc": "· Эффект Руки святого активируется повторно в следующем ходе\n· Начало хода: получает <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> и <sprite name=\"DefenseUp\"><color=#f8c200><u><link=\"DefenseUp\">Повышения уровня защиты</link></u></color> в количестве раз, когда <sprite name=\"NetherseaBrandUnit\"><color=#e30000><u><link=\"NetherseaBrandUnit\">Заражение подморья</link></u></color> было убрано с поля боя эффектом Руки святого (До 4 каждого)"
+    },
+    {
+      "id": "IncrementalMotionFirmware",
+      "name": "Маленький Помощник - Прошивка инкрементного движения",
+      "desc": "· Убирает первую Границу Выносливости всех Грешников\n· Если Грешник этим эффектом оказывается в Оглушении, он восстанавливается от него в начале следующего хода (Единожды за битву)"
+    },
+    {
+      "id": "MiniDecontaminationKit",
+      "name": "Маленький Помощник - Мини-набор для обеззараживания",
+      "desc": "<sprite name=\"NetherseaBrandUnit\"><color=#e30000><u><link=\"NetherseaBrandUnit\">Заражение подморья</link></u></color> больше не наносит Грешникам <sprite name=\"NervousImpairment\"><color=#e30000><u><link=\"NervousImpairment\">Поражение нервов</link></u></color> или урон в конце хода"
+    },
+    {
+      "id": "ExternalUpgradeModule",
+      "name": "Маленький Помощник - Внешний модуль улучшения",
+      "desc": "В течение 3 ходов с момента получения эффекта: получает 2 <sprite name=\"ResultEnhancement\"><color=#f8c200><u><link=\"ResultEnhancement\">Повышения силы</link></u></color> и 2 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышения урона</link></u></color> в начале каждого хода (Приходящие в бой из запаса Грешники получают его в том же ходе, в котором появились)"
+    },
+    {
+      "id": "DesireToSave_LowMorale",
+      "name": "Heart of Compassion",
+      "desc": "- Deal +(Nervous Impairment on target / 2)% damage (max 15%)\n- Turn Start: gain 1 Damage Up and 2 Fragile",
+      "summary": "Deal more damage based on Nervous Impairment on target"
+    },
+    {
+      "id": "DesireToSave_Panic",
+      "name": "Heart of Compassion",
+      "desc": "- Deal +(Nervous Impairment on target)% damage (max 30%)\n- Turn Start: gain 2 Damage Up and 3 Fragile",
+      "summary": "Deal more damage based on Nervous Impairment on target"
+    }
+  ]
+}

@@ -1,0 +1,656 @@
+{
+  "dataList": [
+    {
+      "id": 857801,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Всаживание госсипиума",
+          "desc": "[WhenUse] Наносит 3 <sprite name=\"MRcAfBa\"><color=#e30000><u><link=\"MRcAfBa\"><noparse>Госсипиума</noparse></link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> и повышает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 857802,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Насаждение ран",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на 2"
+                },
+                {
+                  "desc": "[OnSucceedAttackHead] Наносит 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 857803,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Высасывающие корни",
+          "desc": "[CantDuel]\nАтакует самую медленную цель с <sprite name=\"MRcAfBa\"><color=#e30000><u><link=\"MRcAfBa\"><noparse>Госсипиумом</noparse></link></u></color>\nНаносит на (<sprite name=\"MRcAfBa\"><color=#e30000><u><link=\"MRcAfBa\"><noparse>Госсипиум</noparse></link></u></color> на цели × 10)% больше урона",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Восстанавливает своё ОЗ на (<sprite name=\"MRcAfBa\"><color=#e30000><u><link=\"MRcAfBa\"><noparse>Госсипиум</noparse></link></u></color> цели × 5)% от нанесённого урона"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Восстанавливает своё ОЗ на (<sprite name=\"MRcAfBa\"><color=#e30000><u><link=\"MRcAfBa\"><noparse>Госсипиум</noparse></link></u></color> цели × 5)% от нанесённого урона"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 857804,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Цветущий госсипиум",
+          "desc": "Атакует целей с наибольшим <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупом</noparse></link></u></color>\n[WhenUse] Если на главной цели больше всего <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>, Базовая сила +5, а наносимые эффекты удваиваются",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\"><noparse>Понос</noparse></link></u></color> и 2 <sprite name=\"ScarletTakeDamageUp\"><color=#e30000><u><link=\"ScarletTakeDamageUp\"><noparse>Уязвимости к Похоти</noparse></link></u></color> на следующий ход"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 8 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> и повышает его счётчик на 4"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 857805,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Разлетающийся госсипиум",
+          "desc": "Атакует цель с <sprite name=\"MRcAfBa\"><color=#e30000><u><link=\"MRcAfBa\"><noparse>Госсипиумом</noparse></link></u></color>, у которой меньше всего ОЗ\n[WhenUse] Базовая сила +5, если на главной цели больше всего <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>\n[EndBattle] Выходит из состояния <sprite name=\"MRcAfBb\"><color=#f8c200><u><link=\"MRcAfBb\"><noparse>Окровавленного Госсипиума</noparse></link></u></color> в следующем ходе",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> и повышает его счётчик на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> и повышает его счётчик на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 857806,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Рассеивающий ветер",
+          "desc": "[OnSucceedEvade] Наносит атакующему 3 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> и повышает его счётчик на 1 ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 857807,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Наступающий госсипиум",
+          "desc": "[CantDuel]\nВыбирает самую медленную цель\n[StartBattle] Входит в состояние <sprite name=\"MRcAfBb\"><color=#f8c200><u><link=\"MRcAfBb\"><noparse>Окровавленного Госсипиума</noparse></link></u></color> в следующем ходе",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"MRcAfBa\"><color=#e30000><u><link=\"MRcAfBa\"><noparse>Госсипиума</noparse></link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 857808,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Разлетающийся окровавленный госсипиум",
+          "desc": "Атакует целей с наибольшим <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупом</noparse></link></u></color>\n[WhenUse] Базовая сила +10, если на главной цели больше всех <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>\nНаносит на 50% больше урона целям с 10 и более <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 5 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> и повышает его счётчик на 4"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Восстанавливает своё ОЗ на количество <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> цели"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 5 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> и повышает его счётчик на 4"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Восстанавливает своё ОЗ на количество <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> цели"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 857701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Пламенное прикосновение",
+          "desc": "[WhenUse] Получает 1 <sprite name=\"MRcAiBa\"><color=#f8c200><u><link=\"MRcAiBa\"><noparse>Искру</noparse></link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> и повышает его счётчик на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 857702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Пылающие цветочные крылья",
+          "desc": "[WhenUse] Получает 1 <sprite name=\"MRcAiBa\"><color=#f8c200><u><link=\"MRcAiBa\"><noparse>Искру</noparse></link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"CrimsonResistDown\"><color=#e30000><u><link=\"CrimsonResistDown\"><noparse>Понижения сопротивления к Гневу</noparse></link></u></color> на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 857703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Искра",
+          "desc": "[WhenUse] Повышает счётчик <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> цели на 2\n[WinDuel] Удваивает силу <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> цели",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Если на цели 3 и более <sprite name=\"MRcAiBb\"><color=#e30000><u><link=\"MRcAiBb\"><noparse>Мерцающей искры</noparse></link></u></color>, наносит 2 <sprite name=\"MRcAiBc\"><color=#e30000><u><link=\"MRcAiBc\"><noparse>Тлеющего пламени</noparse></link></u></color>, 10 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color>, а также повышает его счётчик на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 6 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> и повышает его счётчик на 4"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"CrimsonResistDown\"><color=#e30000><u><link=\"CrimsonResistDown\"><noparse>Понижения сопротивления к Гневу</noparse></link></u></color> на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 857704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Яркая вспышка",
+          "desc": "[WhenUse] Сила в столкновении +2 против целей с 7 и более <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Огонь</noparse></link></u></color> в количестве атак с грехом Гнева, которые использует в этом ходу"
+                },
+                {
+                  "desc": "[OnSucceedAttackHead] Повышает счётчик <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> самому медленному противнику на количество атак с грехом Гнева, которые использует в этом ходу"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Огонь</noparse></link></u></color> в количестве атак с грехом Гнева, которые использует в этом ходу"
+                },
+                {
+                  "desc": "[OnSucceedAttackHead] Повышает счётчик <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> самому медленному противнику на количество атак с грехом Гнева, которые использует в этом ходу"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 857705,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Вспышка алых лепестков",
+          "desc": "[WhenUse] Получает Силу в столкновении, равную (Количество атак с грехом Гнева, которые использует в этом ходу × 2) и наносит столько же <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> на всех противников",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Огонь</noparse></link></u></color> в количестве атак с грехом Гнева, которые использует в этом ходу"
+                },
+                {
+                  "desc": "[OnSucceedAttackHead] Наносит <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Огонь</noparse></link></u></color> и повышает его счётчик самому медленному противнику на количество атак с грехом Гнева, которые использует в этом ходу"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Огонь</noparse></link></u></color> в количестве атак с грехом Гнева, которые использует в этом ходу"
+                },
+                {
+                  "desc": "[OnSucceedAttackHead] Наносит <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Огонь</noparse></link></u></color> и повышает его счётчик самому медленному противнику на количество атак с грехом Гнева, которые использует в этом ходу"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Поднимает границу выносливости на 10% от нанесённого урона"
+                },
+                {
+                  "desc": "[EndSkill] Наносит 10 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> цели, которая была оглушена этой монетой"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 857706,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Уворот",
+          "desc": "[WhenUseEvade] Наносит 4 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color>\n[OnSucceedEvade] Получает 1 <sprite name=\"MRcAiBa\"><color=#f8c200><u><link=\"MRcAiBa\"><noparse>Искру</noparse></link></u></color> на следующий ход",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 857712,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Раздуть пламя",
+          "desc": "[CantDuel]\n[CantChangeTarget]\nНе наносит урона",
+          "coinlist": [
+            {},
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"MRcAiBb\"><color=#e30000><u><link=\"MRcAiBb\"><noparse>Мерцающей искры</noparse></link></u></color> на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 858501,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Да будет пронзено",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttackHead] Повышает счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 858502,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Коварство во плоти",
+          "desc": "[WinDuel] Удваивает наносимые монетами <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\"><noparse>Уязвимость</noparse></link></u></color> и <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\"><noparse>Понос</noparse></link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> и повышает его счётчик на 2"
+                },
+                {
+                  "desc": "[OnSucceedAttackHead] Наносит 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\"><noparse>Уязвимость</noparse></link></u></color> на следующий ход"
+                },
+                {
+                  "desc": "[OnSucceedAttackHead] Наносит 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\"><noparse>Понос</noparse></link></u></color> на следующий ход"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 858503,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Должно быть пронзено",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"AttackDown\"><color=#e30000><u><link=\"AttackDown\"><noparse>Понижения уровня сваги</noparse></link></u></color> на следующий ход"
+                },
+                {
+                  "desc": "[OnSucceedAttackHead] Наносит 3 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\"><noparse>Понижения уровня жирности</noparse></link></u></color> на следующий ход"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"AttackDmgDown\"><color=#e30000><u><link=\"AttackDmgDown\"><noparse>Понижение урона</noparse></link></u></color> на следующий ход"
+                },
+                {
+                  "desc": "[OnSucceedAttackHead] Получает 1 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\"><noparse>Повышение урона</noparse></link></u></color> на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 858504,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Да будет сжато",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"MRcAmBb\"><color=#e30000><u><link=\"MRcAmBb\"><noparse>Хватки</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Получает 1 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\"><noparse>Повышение урона</noparse></link></u></color> на следующий ход"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"MRcAmBb\"><color=#e30000><u><link=\"MRcAmBb\"><noparse>Хватки</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Получает 1 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\"><noparse>Повышение урона</noparse></link></u></color> на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 858505,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Избегать",
+          "desc": "Если на поле боя остались противники в <sprite name=\"MRcAmBb\"><color=#e30000><u><link=\"MRcAmBb\"><noparse>Хватке</noparse></link></u></color>, Итоговая сила +5",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 8 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> и повышает его счётчик на 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 10 урона по <color=#00BFFF>IQ</color>"
+                },
+                {
+                  "desc": "[OnSucceedAttackHead] Повышает границу выносливости на 20"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 858506,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "И должно быть презрение ко всем",
+          "desc": "Если на поле боя остались противники в <sprite name=\"MRcAmBb\"><color=#e30000><u><link=\"MRcAmBb\"><noparse>Хватке</noparse></link></u></color>, Итоговая сила +5\n[EndBattle] Снимает <sprite name=\"MRcAmBc\"><color=#e30000><u><link=\"MRcAmBc\"><noparse>Взор</noparse></link></u></color> со всех противников",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 10 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> и повышает его счётчик на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 8 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> и повышает его счётчик на 2"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 15 урона по <color=#00BFFF>IQ</color>"
+                },
+                {
+                  "desc": "[OnSucceedAttackHead] Повышает границу выносливости на 30"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 858507,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Уворот",
+          "desc": "[OnSucceedEvade] Атакующий теряет 4 <color=#00BFFF>IQ</color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 857101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "6:5",
+          "desc": "[CantDuel]\n[CantChangeTarget]\nСам получает урон вместо цели и оглушается в следующем ходе\n<sprite name=\"AaCePcBa\"><color=#e30000><u><link=\"AaCePcBa\"><noparse>Помечает</noparse></link></u></color> случайного противника без этого эффекта\n[EndBattle] Все Свечи восстанавливаются до максимальных ОЗ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Максимальные ОЗ Пророка Кожи снижаются на 5%"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Получает 10 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Максимальные ОЗ Пророка Кожи снижаются на 5%"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Получает 10 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 857102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Не пренебрегай пророчеством",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 5 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжог</noparse></link></u></color> и повышает его счётчик на 2"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Восстанавливает себе 20 ОЗ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 858201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Коварное обледнение",
+          "desc": "[StartBattle] Получает щит, равный 10% от максимальных ОЗ; за каждое <sprite name=\"AaCePcBq\"><color=#9f6a3a><u><link=\"AaCePcBq\"><noparse>Э.Г.О Вендис</noparse></link></u></color> получает ещё 0.3% от максимальных ОЗ в качестве щита\nАтакующий теряет 5 <color=#00BFFF>IQ</color> при попадании по щиту\nПри получении атаки, использует контратаку ещё один раз за каждые 10 <sprite name=\"AaCePcBq\"><color=#9f6a3a><u><link=\"AaCePcBq\"><noparse>Э.Г.О Вендис</noparse></link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>кетчуп</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>кетчуп</noparse></link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

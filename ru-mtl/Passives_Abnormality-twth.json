@@ -1,0 +1,135 @@
+﻿{
+  "dataList": [
+    {
+      "id": 142201,
+      "name": "Доцент Фовизма",
+      "desc": "Начало хода: получает 2 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённости</link></u></color> за каждого союзного Фовиста-студента Безымянного пальца на поле боя.\n- Если впервые за битву использует навык <color=#1cc7f1>「Критика」</color>, то начиная со следующего хода к этому эффекту добавляется восстановление 5 <color=#80c9ff>СД</color> за каждого такого союзника на поле боя; (Если <color=#80c9ff>СД</color> ниже -15, то восстанавливает по 10 <color=#80c9ff>СД</color> вместо 5)\n- Если на поле боя больше не осталось союзных Фовистов-студентов Безымянного пальца, то вместо этого эффекта получает 2 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color> и сбрасывает <color=#80c9ff>СД</color> до 0.\n\n<color=#ff6000><mark=#ff000040><b><u>Подставляет вместо себя союзных Фовистов-студентов Безымянного пальца</u></b></mark></color> перед получением удара от навыка, имеющего одну цель. (До 2 раз за ход; за исключением атак от Киры)\n\nКонец хода, в котором использовала навык <color=#1cc7f1>「Критика」</color>: если на поле боя меньше 4 союзных Фовистов-студентов Безымянного пальца, <color=#ff6000><mark=#ff000040><b><u>то заполняет недостающие места</u></b></mark></color> теми же Фовистами-студентами, которые были побеждены.\n- Призванные таким образом Фовисты-студенты получают (Число побеждённых за битву Фовистов-студентов) <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color> и <sprite name=\"AttackDown\"><color=#e30000><u><link=\"AttackDown\">Понижений уровня атаки</link></u></color>. (До 10 каждого)",
+      "summary": "Подставляет другого Фовиста вместо себя при получении удара",
+      "flavor": ""
+    },
+    {
+      "id": 142202,
+      "name": "Наставничество",
+      "desc": "Начало хода: случайным образом даёт союзным Фовистам-студентам Безымянного пальца <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышение уровня атаки</link></u></color> или <sprite name=\"DefenseUp\"><color=#f8c200><u><link=\"DefenseUp\">Повышение уровня защиты</link></u></color> в количестве, равном числу ходов, в течение которых они находятся на поле боя. (До 5; включая текущий ход)\n\nКонец хода: <color=#ff6000><mark=#ff000040><b><u>если союзный Фовист-студент Оглушён, то восстанавливает его от Оглушения</u></b></mark></color>, но в следующем ходе все <link=\"MDHcFaBd\"><u>С</u>опротивления</link> затронутого Фовиста-студента меняются на <color=#fe4343><b>x2.0</b></color> (\"Фатальные\").\n\nКонец хода: если союзный Фовист-студент в Панике, восстанавливает его <color=#80c9ff>СД</color> до 45.",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": 142203,
+      "name": "Фовизм - Дикие цвета",
+      "desc": "Конец боевой фазы: <color=#ff6000><mark=#ff000040><b><u>наносит 1 <sprite name=\"IntenseColors\"><color=#e30000><u><link=\"IntenseColors\">Цветастую палитру</link></u></color></u></b></mark></color> на следующий ход тем противникам, которые имеют на себе одновременно <sprite name=\"BearClawWound\"><color=#e30000><u><link=\"BearClawWound\">Истерзанный цвет 【Румянец】</link></u></color>, <sprite name=\"EagleClawWound\"><color=#e30000><u><link=\"EagleClawWound\">Истерзанный цвет 【Синеву】</link></u></color> и <sprite name=\"BoldBrushstrokes\"><color=#e30000><u><link=\"BoldBrushstrokes\">Бестрепетное прикосновение</link></u></color>.\n- Если значение одного из Истерзанных цветов на цели равно <nobr>3+ / 6+ / 9+</nobr>, то наносит ей 2 / 3 / 4 <sprite name=\"IntenseColors\"><color=#e30000><u><link=\"IntenseColors\">Цветастой палитры</link></u></color> соответственно вместо этого. (В приоритете эффект Истерзанного цвета с наименьшим значением)",
+      "summary": "Наносит <sprite name=\"IntenseColors\"><color=#e30000><u><link=\"IntenseColors\">Цветастую палитру</link></u></color>",
+      "flavor": "«Внешний облик каждого животного таит в себе особое предназначение. И именно мы, фовисты, пробуждаем и выражаем натуру тех, кого мы называем дикими зверями.»"
+    },
+    {
+      "id": 142204,
+      "name": "Шлем зверя - Жизненный отпечаток",
+      "desc": "Имеет <sprite name=\"PanicChangeLock\"><color=#9f6a3a><u><link=\"PanicChangeLock\">Неизменный тип паники</link></u></color>.\nЕсли в панике к концу хода, то сбрасывает <color=#80c9ff>СД</color> до 20.\n\n<color=#ff6000><mark=#ff000040><b><u>Когда <color=#00ff9c>ОЗ</color> падают ниже 70%, меняет поведение в следующем ходе</u></b></mark></color>:\n- Убирает с себя все негативные эффекты за исключением специфических;\n- Получает <sprite name=\"FaubismWolfMask\"><color=#f8c200><u><link=\"FaubismWolfMask\">Фовизм 【Маску волка】</link></u></color> и восстанавливает <color=#80c9ff>СД</color> до 20.",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": 142301,
+      "name": "Руфо, доцент школы Фовизма Безымянного пальца",
+      "desc": "Максимальная и Минимальная Скорость повышается на 15 при использовании мощного навыка.\n\nПолучает на 30% меньше урона от Односторонних атак.\n\nНаносит на 30% больше урона Односторонними атаками.\n- Если атакуемый слот навыков противника при этом имеет 2 и более <sprite name=\"Aggro\"><color=#9f6a3a><u><link=\"Aggro\">Провокации</link></u></color>, то увеличение урона снижается на 5% за каждую её единицу. (Вплоть до 0%)\n\nПолучает 1 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышение урона</link></u></color> при поражениях в столкновении. (До 5 за ход)\n- Полученное <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышение урона</link></u></color> исчезает в конце атаки по Грешнику или в конце хода.",
+      "summary": "Наносит больше урона Односторонними атаками и получает меньше урона от них же\nПолучает <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышение урона</link></u></color> при поражениях в столкновении",
+      "flavor": ""
+    },
+    {
+      "id": 142302,
+      "name": "Фовизм - Волчья маска: Возрождение дикости",
+      "desc": "Начало хода: получает 8 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённости</link></u></color>. (Получает на 2 меньше за каждый тип негативных эффектов на себе)\n- Если проигрывает в столкновении навыком <color=#fe6f01>「Вспыхни пульсирующим багрянцем под своей кожей」</color>, то вместо этого эффекта получает 2 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color> в начале следующего хода.\n\nСвой Уровень Защиты повышается на 1 каждый раз, когда получает удар от противника. (До 20 за ход; сбрасывается в конце хода)\n- Если проигрывает в столкновении навыком <color=#fe6f01>「Вспыхни пульсирующим багрянцем под своей кожей」</color>, то во время следующего хода этот эффект будет действовать в обратную сторону и снижать Уровень Защиты на 1 при получении удара. (До 20 за ход; сбрасывается в конце хода)",
+      "summary": " ",
+      "flavor": ""
+    },
+    {
+      "id": 142303,
+      "name": "Фовизм - Дикие цвета",
+      "desc": "Конец боевой фазы: <color=#ff6000><mark=#ff000040><b><u>наносит 1 <sprite name=\"IntenseColors\"><color=#e30000><u><link=\"IntenseColors\">Цветастую палитру</link></u></color></u></b></mark></color> на следующий ход тем противникам, которые имеют на себе одновременно <sprite name=\"BearClawWound\"><color=#e30000><u><link=\"BearClawWound\">Истерзанный цвет 【Румянец】</link></u></color>, <sprite name=\"EagleClawWound\"><color=#e30000><u><link=\"EagleClawWound\">Истерзанный цвет 【Синеву】</link></u></color> и <sprite name=\"BoldBrushstrokes\"><color=#e30000><u><link=\"BoldBrushstrokes\">Бестрепетное прикосновение</link></u></color>.\n- Если значение одного из Истерзанных цветов на цели равно <nobr>3+ / 6+ / 9+</nobr>, то наносит ей 2 / 3 / 4 <sprite name=\"IntenseColors\"><color=#e30000><u><link=\"IntenseColors\">Цветастой палитры</link></u></color> соответственно вместо этого. (В приоритете эффект Истерзанного цвета с наименьшим значением)",
+      "summary": "Наносит <sprite name=\"IntenseColors\"><color=#e30000><u><link=\"IntenseColors\">Цветастую палитру</link></u></color>",
+      "flavor": "«Внешний облик каждого животного таит в себе особое предназначение. И именно мы, фовисты, пробуждаем и выражаем натуру тех, кого мы называем дикими зверями.»"
+    },
+    {
+      "id": 142304,
+      "name": "Фовизм - Максимальная доза устойчивости к краске",
+      "desc": "Имеет <sprite name=\"PanicChangeLock\"><color=#9f6a3a><u><link=\"PanicChangeLock\">Неизменный тип паники</link></u></color>.\nЕсли в панике к концу хода, то сбрасывает <color=#80c9ff>СД</color> до 30.\n\n<color=#ff6000><mark=#ff000040><b><u>Когда <color=#00ff9c>ОЗ</color> падают ниже 35%</u></b></mark></color>:\n- <sprite name=\"FaubismWolfMask\"><color=#f8c200><u><link=\"FaubismWolfMask\">Фовизм 【Маска волка】</link></u></color> превращается в <sprite name=\"FaubismWolfMaskBlooded\"><color=#f8c200><u><link=\"FaubismWolfMaskBlooded\">Фовизм 【Окровавленную маску волка】</link></u></color>;\n- Восстанавливает <color=#80c9ff>СД</color> до 45.",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": 142401,
+      "name": "Остатки искусства",
+      "desc": "При смерти добавляет 2 греха к наименее имеющемуся ЭГО Ресурсу.",
+      "summary": "Даёт ЭГО Ресурсы при смерти",
+      "flavor": ""
+    },
+    {
+      "id": 500601,
+      "name": "Испытание Преломления][яинелмолерП",
+      "desc": "При более чем 10 комбо в столкновении с одним и тем же противником случайно получает или теряет Силу в столкновении, равную (Число комбо / 10). (Округляется вниз)\n\nСила <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color>, <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>, <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color>, <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> и <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> не поднимается выше 30.\nСчётчик <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color>, <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>, <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color>, <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> и <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> не поднимается выше 10.",
+      "flavor": ""
+    },
+    {
+      "id": 500602,
+      "name": "Доцент Фовизма",
+      "desc": "Начало хода: получает 2 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённости</link></u></color> за каждого союзного Фовиста-студента Безымянного пальца на поле боя.\n- Если впервые за битву использует навык <color=#1cc7f1>「Критика」</color>, то начиная со следующего хода к этому эффекту добавляется восстановление 5 <color=#80c9ff>СД</color> за каждого такого союзника на поле боя; (Если <color=#80c9ff>СД</color> ниже -15, то восстанавливает по 10 <color=#80c9ff>СД</color> вместо 5)\n- Если на поле боя больше не осталось союзных Фовистов-студентов Безымянного пальца, то вместо этого эффекта получает 2 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color> и сбрасывает <color=#80c9ff>СД</color> до 0.\n\n<color=#ff6000><mark=#ff000040><b><u>Подставляет вместо себя союзных Фовистов-студентов Безымянного пальца и даёт им при этом 2 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённости</link></u></color></u></b></mark></color>, когда собирается получить удар от навыка, имеющего одну цель. (До 2 раз за ход)\n\nКонец хода, в котором использовала навык <color=#1cc7f1>「Критика」</color>: если на поле боя меньше 4 союзных Фовистов-студентов Безымянного пальца, <color=#ff6000><mark=#ff000040><b><u>то заполняет недостающие места</u></b></mark></color> теми же Фовистами-студентами, которые были побеждены.\n- Призванные таким образом Фовисты-студенты получают (Число побеждённых за битву Фовистов-студентов) <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color> и <sprite name=\"AttackDown\"><color=#e30000><u><link=\"AttackDown\">Понижений уровня атаки</link></u></color>. (До 10 каждого)",
+      "summary": "Подставляет другого Фовиста вместо себя при получении удара",
+      "flavor": ""
+    },
+    {
+      "id": 500603,
+      "name": "Наставничество",
+      "desc": "Начало хода: случайным образом даёт союзным Фовистам-студентам Безымянного пальца <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышение уровня атаки</link></u></color> или <sprite name=\"DefenseUp\"><color=#f8c200><u><link=\"DefenseUp\">Повышение уровня защиты</link></u></color> в количестве, равном числу ходов, в течение которых они находятся на поле боя. (До 5; включая текущий ход)\n\nКонец хода: <color=#ff6000><mark=#ff000040><b><u>если союзный Фовист-студент Оглушён, то восстанавливает его от Оглушения</u></b></mark></color>, но в следующем ходе все <link=\"MDHcFaBd\"><u>С</u>опротивления</link> затронутого Фовиста-студента меняются на <color=#fe4343><b>x2.0</b></color> (\"Фатальные\").\n\nКонец хода: если союзный Фовист-студент в Панике, восстанавливает его <color=#80c9ff>СД</color> до 45.",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": 500604,
+      "name": "Фовизм - Дикие цвета",
+      "desc": "Конец боевой фазы: <color=#ff6000><mark=#ff000040><b><u>наносит 1 <sprite name=\"IntenseColors\"><color=#e30000><u><link=\"IntenseColors\">Цветастую палитру</link></u></color></u></b></mark></color> на следующий ход тем противникам, которые имеют на себе одновременно <sprite name=\"BearClawWound\"><color=#e30000><u><link=\"BearClawWound\">Истерзанный цвет 【Румянец】</link></u></color>, <sprite name=\"EagleClawWound\"><color=#e30000><u><link=\"EagleClawWound\">Истерзанный цвет 【Синеву】</link></u></color> и <sprite name=\"BoldBrushstrokes\"><color=#e30000><u><link=\"BoldBrushstrokes\">Бестрепетное прикосновение</link></u></color>.\n- Если значение одного из Истерзанных цветов на цели равно <nobr>3+ / 6+ / 9+</nobr>, то наносит ей 2 / 3 / 4 <sprite name=\"IntenseColors\"><color=#e30000><u><link=\"IntenseColors\">Цветастой палитры</link></u></color> соответственно вместо этого. (В приоритете эффект Истерзанного цвета с наименьшим значением)",
+      "summary": "Inflict Palette Vibrante",
+      "flavor": "«Внешний облик каждого животного таит в себе особое предназначение. И именно мы, фовисты, пробуждаем и выражаем натуру тех, кого мы называем дикими зверями.»"
+    },
+    {
+      "id": 500605,
+      "name": "Шлем зверя - Жизненный отпечаток",
+      "desc": "Имеет <sprite name=\"PanicChangeLock\"><color=#9f6a3a><u><link=\"PanicChangeLock\">Неизменный тип паники</link></u></color>.\nЕсли в панике к концу хода, то сбрасывает <color=#80c9ff>СД</color> до 45.\n\n<color=#ff6000><mark=#ff000040><b><u>Когда <color=#00ff9c>ОЗ</color> падают ниже 70%, меняет поведение в следующем ходе</u></b></mark></color>:\n- Убирает с себя все негативные эффекты за исключением специфических;\n- Наносит всем Грешникам 8 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> с <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопанием</link></u></color> и повышает их счётчик на 8;\n- Получает <sprite name=\"FaubismWolfMask\"><color=#f8c200><u><link=\"FaubismWolfMask\">Фовизм 【Маску волка】</link></u></color> и восстанавливает <color=#80c9ff>СД</color> до 20.",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": 500701,
+      "name": "Испытание Преломления][яинелмолерП",
+      "desc": "При более чем 10 комбо в столкновении с одним и тем же противником случайно получает или теряет Силу в столкновении, равную (Число комбо / 10). (Округляется вниз)\n\nСила <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color>, <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>, <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color>, <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> и <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> не поднимается выше 30.\nСчётчик <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color>, <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>, <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color>, <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> и <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> не поднимается выше 10.",
+      "flavor": ""
+    },
+    {
+      "id": 500702,
+      "name": "Руфо, доцент школы Фовизма Безымянного пальца",
+      "desc": "Максимальная и Минимальная Скорость повышается на 15 при использовании мощного навыка.\n\nПолучает на 50% меньше урона от Односторонних атак.\n\nНаносит на 50% больше урона Односторонними атаками.\n- Если атакуемый слот навыков противника при этом имеет 2 и более <sprite name=\"Aggro\"><color=#9f6a3a><u><link=\"Aggro\">Провокации</link></u></color>, то увеличение урона снижается на 5% за каждую её единицу. (Вплоть до 0%)\n\nПолучает 1 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышение урона</link></u></color> при поражениях в столкновении. (До 5 за ход)\n- Полученное <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышение урона</link></u></color> исчезает в конце атаки по Грешнику или в конце хода.",
+      "summary": "Take less damage and deal more damage with Unopposed Attacks\nOn Clash Lose, gain Damage Up",
+      "flavor": ""
+    },
+    {
+      "id": 500703,
+      "name": "Фовизм - Волчья маска: Возрождение дикости",
+      "desc": "Начало хода: получает 10 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённости</link></u></color>. (Получает на 2 меньше за каждый тип негативных эффектов на себе)\n- Если проигрывает в столкновении навыком <color=#fe6f01>「Вспыхни пульсирующим багрянцем под своей кожей」</color>, то вместо этого эффекта получает 2 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color> в начале следующего хода.\n\nСвой Уровень Защиты повышается на 1 каждый раз, когда получает удар от противника. (До 20 за ход; сбрасывается в конце хода)\n- Если проигрывает в столкновении навыком <color=#fe6f01>「Вспыхни пульсирующим багрянцем под своей кожей」</color>, то во время следующего хода этот эффект будет действовать в обратную сторону и снижать Уровень Защиты на 1 при получении удара. (До 20 за ход; сбрасывается в конце хода)",
+      "summary": "When hit, gain Defense Level\nIf this unit lost a Clash using a certain Skill, lose Defense Level instead",
+      "flavor": ""
+    },
+    {
+      "id": 500704,
+      "name": "Фовизм - Дикие цвета",
+      "desc": "Конец боевой фазы: <color=#ff6000><mark=#ff000040><b><u>наносит 1 <sprite name=\"IntenseColors\"><color=#e30000><u><link=\"IntenseColors\">Цветастую палитру</link></u></color></u></b></mark></color> на следующий ход тем противникам, которые имеют на себе одновременно <sprite name=\"BearClawWound\"><color=#e30000><u><link=\"BearClawWound\">Истерзанный цвет 【Румянец】</link></u></color>, <sprite name=\"EagleClawWound\"><color=#e30000><u><link=\"EagleClawWound\">Истерзанный цвет 【Синеву】</link></u></color> и <sprite name=\"BoldBrushstrokes\"><color=#e30000><u><link=\"BoldBrushstrokes\">Бестрепетное прикосновение</link></u></color>.\n- Если значение одного из Истерзанных цветов на цели равно <nobr>3+ / 6+ / 9+</nobr>, то наносит ей 2 / 3 / 4 <sprite name=\"IntenseColors\"><color=#e30000><u><link=\"IntenseColors\">Цветастой палитры</link></u></color> соответственно вместо этого. (В приоритете эффект Истерзанного цвета с наименьшим значением)",
+      "summary": "Inflict Palette Vibrante",
+      "flavor": "«Внешний облик каждого животного таит в себе особое предназначение. И именно мы, фовисты, пробуждаем и выражаем натуру тех, кого мы называем дикими зверями.»"
+    },
+    {
+      "id": 500705,
+      "name": "Фовизм - Максимальная доза устойчивости к краске",
+      "desc": "Имеет <sprite name=\"PanicChangeLock\"><color=#9f6a3a><u><link=\"PanicChangeLock\">Неизменный тип паники</link></u></color>.\nЕсли в панике к концу хода, то сбрасывает <color=#80c9ff>СД</color> до 45.\n\n<color=#ff6000><mark=#ff000040><b><u>Когда <color=#00ff9c>ОЗ</color> падают ниже 35%</u></b></mark></color>:\n- <sprite name=\"FaubismWolfMask\"><color=#f8c200><u><link=\"FaubismWolfMask\">Фовизм 【Маска волка】</link></u></color> превращается в <sprite name=\"FaubismWolfMaskBlooded\"><color=#f8c200><u><link=\"FaubismWolfMaskBlooded\">Фовизм 【Окровавленную маску волка】</link></u></color>;\n- Восстанавливает <color=#80c9ff>СД</color> до 45.",
+      "summary": "",
+      "flavor": ""
+    }
+  ]
+}

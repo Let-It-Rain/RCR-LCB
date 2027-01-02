@@ -1,0 +1,106 @@
+﻿{
+  "dataList": [
+    {
+      "id": 9243,
+      "name": "Пробное извлечение : Вспышка алых лепестков",
+      "desc": "На 10% больше урона Атакующими навыками, которые наносят <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color>, повышают его счётчик или наносят <sprite name=\"PersonalityCombustion\"><color=#a16a3b><u>Особый Огoнь</u></color>.\n- Если навык повышает счётчик своего <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color>, то он дополнительно получает +1 к Силе в столкновении;\n- Урон этих навыков дополнительно увеличивается ещё на 1% за каждые 2% потерянных <color=#00ff9c>ОЗ</color>. (До 15%)",
+      "simpleDesc": [
+        {
+          "abilityID": 9243,
+          "simpleDesc": "Наносящие <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color> Атакующие навыки наносят больше урона и получают бонус к Силе в столкновении при определённых условиях"
+        }
+      ]
+    },
+    {
+      "id": 9244,
+      "name": "Пробное извлечение : Фонарь",
+      "desc": "На 10% больше урона Атакующими навыками, которые наносят <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыв</link></u></color> или повышают его счётчик.\n- Если текущие <color=#00ff9c>ОЗ</color> ниже 80%, то эти навыки получают +1 к Силе в столкновении;\n- Урон этих навыков дополнительно увеличивается на (Сумма значения <sprite name=\"Aggro\"><color=#9f6a3a><u><link=\"Aggro\">Провокации</link></u></color> на всех своих слотах навыков)%. (До 15%)",
+      "simpleDesc": [
+        {
+          "abilityID": 9244,
+          "simpleDesc": "Наносящие <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыв</link></u></color> Атакующие навыки наносят больше урона и получают бонус к Силе в столкновении при определённых условиях"
+        }
+      ]
+    },
+    {
+      "id": 9245,
+      "name": "Модифицированное извлечение : РАНД",
+      "desc": "Когда счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color> повышается сверх максимума, даёт по 1 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышению уровня атаки</link></u></color> на следующий ход за каждые 2 излишние единицы полученного счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color>. (До 2 за ход на Идентичность)\n- Если у затронутой Идентичности имеются <link=\"ATL_Breath\"><u>Б</u>азовые</link> навыки, которые тратят счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>, то лимит <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышений уровня атаки</link></u></color> за ход для неё повышается с 2 до 6;\n- Если затронутой Идентичностью является <b>「ЭГО «LCE»:: РАНД」</b> Грегор и он имеет <sprite name=\"HighVoltageExoshell\"><color=#f8c200><u><link=\"HighVoltageExoshell\">Высоковольтный экзоскелет</link></u></color> в этот момент, то повышает его силу <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> на 1. (Единожды за битву)",
+      "simpleDesc": [
+        {
+          "abilityID": 9245,
+          "simpleDesc": "Даёт <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышение уровня атаки</link></u></color> в зависимости от счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color>, получаемого сверх максимума"
+        }
+      ]
+    },
+    {
+      "id": 9246,
+      "name": "Чья-то потерянная карта сотрудника",
+      "desc": "Для Идентичностей Компании «Лимбус»:\n- Начало хода: даёт (Число участвующих в битве Идентичностей Компании «Лимбус» / 3) <sprite name=\"ParryingResultUp\"><color=#f8c200><u><link=\"ParryingResultUp\">Повышений силы в столкновении</link></u></color>. (До 2; округляется вниз)\n\nДля Идентичностей Отдела «LCE»:\n- На (Число участвующих в битве Идентичностей в ЭГО снаряжении × 10)% больше урона; (До 30%)\n- При смерти союзника из Отдела «LCE» добавляет по 1 ЭГО Ресурсу ко всем грехам, а также даёт в начале следующего хода 1 <sprite name=\"PlusCoinValueUp\"><color=#f8c200><u><link=\"PlusCoinValueUp\">Усиление положительных монет</link></u></color> и 1 <sprite name=\"MinusCoinValueUp\"><color=#e30000><u><link=\"MinusCoinValueUp\">Усиление отрицательных монет</link></u></color> до конца битвы. (До 2 раз за битву на Идентичность)",
+      "simpleDesc": [
+        {
+          "abilityID": 9246,
+          "simpleDesc": "Даёт [ParryingResultUp] Идентичностей Компании «Лимбус»"
+        },
+        {
+          "abilityID": 92461,
+          "simpleDesc": "Увеличивает наносимый урон в зависимости от числа союзников в ЭГО снаряжении"
+        },
+        {
+          "abilityID": 92462,
+          "simpleDesc": "Идентичности Отдела «LCE»: даёт <sprite name=\"PlusCoinValueUp\"><color=#f8c200><u><link=\"PlusCoinValueUp\">Усиление положительных монет</link></u></color> и <sprite name=\"MinusCoinValueUp\"><color=#e30000><u><link=\"MinusCoinValueUp\">Усиление отрицательных монет</link></u></color> до конца битвы при смерти союзника из Отдела «LCE»"
+        }
+      ]
+    },
+    {
+      "id": 9248,
+      "name": "Линдера, Очки и Отправленное письмо",
+      "desc": "[Эффекты активируются для #1, #2 и #3 Выбранных Идентичностей]\n\nПри победе в столкновении Атакующим навыком, который наносит <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыв</link></u></color> или повышает его счётчик: наносит цели 5 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> и повышает его счётчик на 3. (Единожды за ход на Идентичность)\n\nВ столкновении с более медленными противниками: +1 к Итоговой силе и на 25% больше урона при победе в столкновении.\n\nПри победе в столкновении с противником, который имел <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышение уровня атаки</link></u></color>: даёт выигравшему в столкновении союзнику 3 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> на следующий ход и наносит 3 <sprite name=\"AttackDown\"><color=#e30000><u><link=\"AttackDown\">Понижения уровня атаки</link></u></color> на этот ход проигравшему в столкновении противнику. (До 3 раз за ход на Идентичность)\n\nКаждый раз, когда первый, второй и третий навыки Идентичности используются впервые за битву: использовавшая их Идентичность получает 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> и 1 <sprite name=\"SkillPowerUp\"><color=#f8c200><u><link=\"SkillPowerUp\">Повышение базовой силы</link></u></color> до конца битвы в начале следующего хода. (До 3 в итоге)",
+      "simpleDesc": [
+        {
+          "abilityID": 9248,
+          "simpleDesc": "Наносит <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыв</link></u></color> цели при победе в столкновении"
+        },
+        {
+          "abilityID": 92481,
+          "simpleDesc": "Повышает Итоговую силу в столкновении против более медленных целей, а также урон по ним после победы в нём"
+        },
+        {
+          "abilityID": 92482,
+          "simpleDesc": "Даёт <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышение уровня атаки</link></u></color> союзнику и наносит <sprite name=\"AttackDown\"><color=#e30000><u><link=\"AttackDown\">Понижение уровня атаки</link></u></color> противнику при победе в столкновении"
+        },
+        {
+          "abilityID": 92483,
+          "simpleDesc": "Даёт <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешка</link></u></color> и <sprite name=\"SkillPowerUp\"><color=#f8c200><u><link=\"SkillPowerUp\">Повышение базовой силы</link></u></color> в начале хола при соблюдении условий"
+        }
+      ]
+    },
+    {
+      "id": 9249,
+      "name": "Маленькая, прекрасная скрипка",
+      "desc": "[Эффекты активируются для #5 и #6 Выбранных Идентичностей]\n\nВосстанавливает <color=#00ff9c>ОЗ</color> на 10% от урона, наносимого своими навыками. (До 20 за навык)\n\nНаносимый Дробящими навыками урон увеличивается на 10%.\n\nПри победе в столкновении увеличивает наносимый использованным навыком урон на (Число комбо в этом столкновении × 6)%. (До 30%)\n\nДаёт 1 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышение уровня атаки</link></u></color> и 1 <sprite name=\"TakeHpHealIncrease\"><color=#f8c200><u><link=\"TakeHpHealIncrease\">Повышение восстановления ОЗ</link></u></color> при использовании навыка или победе в столкновении. (До 2 раз за ход на Идентичность для каждого условия)",
+      "simpleDesc": [
+        {
+          "abilityID": 9249,
+          "simpleDesc": "Восстанавливает <color=#00ff9c>ОЗ</color> за счёт наносимого урона навыками"
+        },
+        {
+          "abilityID": 92491,
+          "simpleDesc": "Даёт <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышение уровня атаки</link></u></color> и <sprite name=\"TakeHpHealIncrease\"><color=#f8c200><u><link=\"TakeHpHealIncrease\">Повышение восстановления ОЗ</link></u></color> при победе в столкновении"
+        },
+        {
+          "abilityID": 92492,
+          "simpleDesc": "Даёт <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышение уровня атаки</link></u></color> и <sprite name=\"TakeHpHealIncrease\"><color=#f8c200><u><link=\"TakeHpHealIncrease\">Повышение восстановления ОЗ</link></u></color> при использовании навыков"
+        },
+        {
+          "abilityID": 92493,
+          "simpleDesc": "Увеличивает урон Дробящих навыков"
+        },
+        {
+          "abilityID": 92494,
+          "simpleDesc": "Увеличивает урон навыков, выигравших в столкновении"
+        }
+      ]
+    }
+  ]
+}

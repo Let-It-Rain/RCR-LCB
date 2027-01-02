@@ -1,0 +1,200 @@
+﻿{
+  "dataList": [
+    {
+      "id": 9732,
+      "name": "Скидочный билет на поездку эконом-класса",
+      "desc": "Конец хода: если Скорость самого медленного союзника ниже 5, то даёт ему 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> на следующий ход.",
+      "simpleDesc": [
+        {
+          "abilityID": 9732,
+          "simpleDesc": "Получает 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> на следующий ход"
+        }
+      ]
+    },
+    {
+      "id": 9733,
+      "name": "Консервированное мороженое",
+      "desc": "Если союзник теряет <color=#00ff9c>ОЗ</color> из-за эффекта собственного Атакующего навыка, то восстанавливает ему половину потерянных от эффекта навыка <color=#00ff9c>ОЗ</color> в начале следующего хода. (Округляется вниз)\n\nУвеличивает восстановление <color=#00ff9c>ОЗ</color> эффектами ЭГО навыков на 12.5%. (Округляется вниз)",
+      "simpleDesc": [
+        {
+          "abilityID": 9733,
+          "simpleDesc": "Восстанавливает <color=#00ff9c>ОЗ</color> в начале следующего хода"
+        },
+        {
+          "abilityID": 97331,
+          "simpleDesc": "Усиливает эффекты восстановления <color=#00ff9c>ОЗ</color> от ЭГО"
+        }
+      ]
+    },
+    {
+      "id": 9734,
+      "name": "Пространственный Кинжал типа E",
+      "desc": "Первый навык Идентичностей, повышающий счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>, получает +1 к Силе в столкновении и наносит на 5% больше урона.\n- Если у навыка всего одна монета, то урон увеличивается на 12.5% вместо 5%.\n\nЕсли Идентичность Корп. W наносит противнику урон навыком с грехом <color=#9808de>Зависти</color> (ЭГО навыки Учитываются), то дополнительно наносит ему 2 <sprite name=\"TakeHpHealReduce\"><color=#e30000><u><link=\"TakeHpHealReduce\">Понижения восстановления ОЗ</link></u></color>. (Единожды за ход на противника)",
+      "simpleDesc": [
+        {
+          "abilityID": 9734,
+          "simpleDesc": "Первый навык получает Силу в столкновении и наносит больше урона"
+        },
+        {
+          "abilityID": 97341,
+          "simpleDesc": "Первый навык получает Силу в столкновении и наносит больше урона"
+        },
+        {
+          "abilityID": 97342,
+          "simpleDesc": "Наносит 2 <sprite name=\"TakeHpHealReduce\"><color=#e30000><u><link=\"TakeHpHealReduce\">Понижения восстановления ОЗ</link></u></color>"
+        }
+      ]
+    },
+    {
+      "id": 9735,
+      "name": "Портативная защитная батарея",
+      "desc": "Первый навык Идентичностей, повышающий счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>, получает +2 к Силе в столкновении.\n\nПовышает счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> на 2 и даёт 1 <sprite name=\"ChargeForceField\"><color=#f8c200><u><link=\"ChargeForceField\">Зарядный барьер</link></u></color> при использовании Идентичностью своего первого навыка, который повышает счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color>. (Единожды за ход)\n\nЕсли Идентичность Корп. W получает урон по <color=#00ff9c>ОЗ</color> от любого эффекта кроме прямого урона, то даёт ей 5 <sprite name=\"ChargeForceField\"><color=#f8c200><u><link=\"ChargeForceField\">Зарядных барьеров</link></u></color>. (Единожды за ход)",
+      "simpleDesc": [
+        {
+          "abilityID": 9735,
+          "simpleDesc": "Первый навык получает Силу в столкновении"
+        },
+        {
+          "abilityID": 97351,
+          "simpleDesc": "Получает <sprite name=\"ChargeForceField\"><color=#f8c200><u><link=\"ChargeForceField\">Зарядный барьер</link></u></color>"
+        }
+      ]
+    },
+    {
+      "id": 9736,
+      "name": "Биогенеративная батарея",
+      "desc": "Союзники с <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Зарядом</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особым Зарядом</u></color> получают 1 Уровень Атаки после каждого комбо в столкновении с противником. (До 6; полученный уровень сбрасывается после атаки).\n\nКонец хода: даёт 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> на следующий ход союзникам, чья сумма счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> и <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color> c фиксированной силой равна 10 и более.\n- Если сумма равна 18 и более, то дополнительно даёт 3 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color>.",
+      "simpleDesc": [
+        {
+          "abilityID": 9736,
+          "simpleDesc": "Повышает Уровень Атаки"
+        },
+        {
+          "abilityID": 97361,
+          "simpleDesc": "Даёт <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color>"
+        },
+        {
+          "abilityID": 97362,
+          "simpleDesc": "Даёт <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышение уровня атаки</link></u></color>"
+        }
+      ]
+    },
+    {
+      "id": 9737,
+      "name": "Кардиоваскулярный реактивный модуль",
+      "desc": "Если союзник с <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Зарядом</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особым Зарядом</u></color> проигрывает в столкновении: даёт ему <color=#366ffb>OЗ Щита</color>, равные сумме счётчика своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> и <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>. (Единожды за ход)\n- Если свои <color=#00ff9c>ОЗ</color> ниже 50%, то получаемые <color=#366ffb>OЗ Щита</color> удваиваются.\n\nЕсли Идентичность Офиса «МультиРазлома» получает урон по <color=#00ff9c>ОЗ</color> во время хода: восстановит ей в начале следующего хода 33% <color=#00ff9c>ОЗ</color>, потерянных в текущем ходе. (Округляется вниз)",
+      "simpleDesc": [
+        {
+          "abilityID": 9737,
+          "simpleDesc": "Даёт щит"
+        },
+        {
+          "abilityID": 97371,
+          "simpleDesc": "Восстанавливает <color=#00ff9c>ОЗ</color>"
+        }
+      ]
+    },
+    {
+      "id": 9738,
+      "name": "Сервоприводы протезных суставов",
+      "desc": "Конец хода: даёт союзникам на следующий ход <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> и счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> в количестве <link=\"ATL_Breath\"><u>Б</u>азовых</link> Атакующих навыков, повышающих счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>, которые они использовали в текущем ходе. (До 2)\n\nКогда Идентичность Офиса «МультиРазлома» повышает или тратит счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> своими <link=\"ATL_Breath\"><u>Б</u>азовыми</link> Атакующими навыками, повышает ей счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> на 1. (До 2 за раз за ход)",
+      "simpleDesc": [
+        {
+          "abilityID": 9738,
+          "simpleDesc": "Даёт <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> и счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color>"
+        },
+        {
+          "abilityID": 97381,
+          "simpleDesc": "Получает больше <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color>"
+        }
+      ]
+    },
+    {
+      "id": 9739,
+      "name": "Кристаллизованная кровь",
+      "desc": "Конец хода: если у союзника есть <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>, уменьшает его силу вдвое и восстанавливает (Уменьшенная сила × текущий счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> союзника) <color=#00ff9c>ОЗ</color>. (До 10% от максимальных <color=#00ff9c>ОЗ</color> за раз; округляется вниз)",
+      "simpleDesc": [
+        {
+          "abilityID": 9739,
+          "simpleDesc": "Уменьшает <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> и восстанавливает <color=#00ff9c>ОЗ</color>"
+        }
+      ]
+    },
+    {
+      "id": 9740,
+      "name": "Автоматизированные суставы",
+      "desc": "Начало хода: этот ЭГО Дар активируется до конца битвы только при наличии у 5 и более Идентичностей на поле боя Атакующих навыков, повышающих счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>. (ЭГО навыки не учитываются)\n\n<link=\"ATL_Breath\"><u>Б</u>азовые</link> Атакующие навыки с положительными монетами, тратящие счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>: +1 к Силе монет и на (Сумма потраченного при использовании счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> и <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color> этим навыком × 4)% больше наносимого урона. (До 40%)\n- <link=\"ATL_Breath\"><u>Б</u>азовые</link> Атакующие навыки с отрицательными монетами вместо этого получают +(4 / количество своих монет) к Базовой силе. (Минимум 1: округляется вниз)\n\nКонец хода: союзники с <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Зарядом</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особым Зарядом</u></color> получают на следующий ход по 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешке</link></u></color> (До 2) и 1 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышению урона</link></u></color> (До 3) за каждый случай использования в битве своих <link=\"ATL_Breath\"><u>Б</u>азовых</link> Атакующих навыков, тратящих счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>.\n\nЕсли сила <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> Идентичности Офиса «МультиРазлома» равна 5 и более, то повышает Силу монет её <link=\"ATL_Breath\"><u>Б</u>азовых</link> Атакующих навыков на 1.",
+      "simpleDesc": [
+        {
+          "abilityID": 9740,
+          "simpleDesc": "Повышает Силу монет / Базовую силу и наносимый урон"
+        },
+        {
+          "abilityID": 97401,
+          "simpleDesc": "Даёт <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> и <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышение урона</link></u></color>"
+        },
+        {
+          "abilityID": 97402,
+          "simpleDesc": "Повышает Силу Монет"
+        }
+      ]
+    },
+    {
+      "id": 9741,
+      "name": "Перегруженная батарея",
+      "desc": "Начало хода: этот ЭГО Дар активируется до конца битвы только при наличии у 5 и более Идентичностей на поле боя Атакующих навыков, повышающих счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>. (ЭГО навыки не учитываются)\n\n<link=\"ATL_Breath\"><u>Б</u>азовые</link> Атакующие навыки с положительными монетами, тратящие счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>: +1 к Силе монет и на (Сумма потраченного при использовании счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> и <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color> этим навыком × 4)% больше наносимого урона. (До 40%)\n- <link=\"ATL_Breath\"><u>Б</u>азовые</link> Атакующие навыки с отрицательными монетами вместо этого получают +(4 / количество своих монет) к Базовой силе. (Минимум 1: округляется вниз)\n\nСила в столкновении <link=\"ATL_Breath\"><u>Б</u>азовыми</link> Атакующими навыками повышается на 2, пока имеется <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряд</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особый Зaряд</u></color>. При победе в таких столкновениях счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> повышается на 3, а при поражении теряется 6 его единиц.\n\nНаносит противнику 1 <sprite name=\"VioletTakeDamageUp\"><color=#e30000><u><link=\"VioletTakeDamageUp\">Уязвимость к Зависти</link></u></color> при победе в столкновении с ним <link=\"ATL_Breath\"><u>Б</u>азовым</link> Атакующим навыком, который имеет грех <color=#9808de>Зависти</color>. (До 3 раз за ход на противника)",
+      "simpleDesc": [
+        {
+          "abilityID": 9741,
+          "simpleDesc": "Повышает Силу монет / Базовую силу и наносимый урон"
+        },
+        {
+          "abilityID": 97411,
+          "simpleDesc": "Повышает Силу в столкновении"
+        },
+        {
+          "abilityID": 97412,
+          "simpleDesc": "Наносит <sprite name=\"VioletTakeDamageUp\"><color=#e30000><u><link=\"VioletTakeDamageUp\">Уязвимость к Зависти</link></u></color>"
+        }
+      ]
+    },
+    {
+      "id": 9742,
+      "name": "Сервоприводы вечного генератора",
+      "desc": "Начало хода: этот ЭГО Дар активируется до конца битвы только при наличии у 5 и более Идентичностей на поле боя Атакующих навыков, повышающих счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>. (ЭГО навыки не учитываются)\n\n<link=\"ATL_Breath\"><u>Б</u>азовые</link> Атакующие навыки с положительными монетами, тратящие счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color> c фиксированной силой: +1 к Силе монет и на (Сумма потраченного при использовании счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> и <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color> этим навыком × 4)% больше наносимого урона. (До 40%)\n- <link=\"ATL_Breath\"><u>Б</u>азовые</link> Атакующие навыки с отрицательными монетами вместо этого получают +(4 / количество своих монет) к Базовой силе. (Минимум 1: округляется вниз)\n\nСила в столкновении <link=\"ATL_Breath\"><u>Б</u>азовыми</link> Атакующими навыками повышается на 1, пока имеется <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряд</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особый Зaряд</u></color>. Даёт в начале хода 2 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> за каждую победу в таких столкновениях на протяжении битвы. (До 6)\n\nКогда союзник получает смертельный урон: расходует весь счётчик его <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> и <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color> c фиксированной силой, чтобы восстановить (10 + Сумма израсходованного счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> и <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>)% от максимальных <color=#00ff9c>ОЗ</color> (Единожды за битву), а также дать 3 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённости</link></u></color> до конца битвы.",
+      "simpleDesc": [
+        {
+          "abilityID": 9742,
+          "simpleDesc": "Повышает Силу монет / Базовую силу и наносимый урон"
+        },
+        {
+          "abilityID": 97421,
+          "simpleDesc": "Получает Силу в столкновении и <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color>"
+        },
+        {
+          "abilityID": 97422,
+          "simpleDesc": "Предотвращает смерть и тратит весь счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> для получения <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённости</link></u></color>"
+        }
+      ]
+    },
+    {
+      "id": 9743,
+      "name": "Драгоценный камень, питаемый сердцами",
+      "desc": "Начало хода: этот ЭГО Дар активируется до конца битвы только при наличии у 5 и более Идентичностей на поле боя Атакующих навыков, повышающих счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>. (ЭГО навыки не учитываются)\n\nМаксимальный счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> всех союзников повышается на 5.\n\n<link=\"ATL_Breath\"><u>Б</u>азовые</link> Атакующие навыки с положительными монетами, тратящие счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>: +1 к Силе монет и на (Сумма потраченного при использовании счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> и <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color> этим навыком × 4)% больше наносимого урона. (До 40%)\n- <link=\"ATL_Breath\"><u>Б</u>азовые</link> Атакующие навыки с отрицательными монетами вместо этого получают +(4 / количество своих монет) к Базовой силе. (Минимум 1: округляется вниз)\n\nЕсли сумма счётчика своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> и <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color> равна 15 и более: если ещё остаётся счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> после атаки третьим навыком, который тратит счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>, то он полностью тратится на нанесение фиксированного урона в размере (Сумма окончательно потраченного счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> и <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color> × 7.5)% от уже нанесённого этой атакой урона. (До 75%)",
+      "simpleDesc": [
+        {
+          "abilityID": 9743,
+          "simpleDesc": "Повышает Силу монет / Базовую силу и наносимый урон"
+        },
+        {
+          "abilityID": 97431,
+          "simpleDesc": "Тратит весь оставшийся счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> для нанесения фиксированного урона"
+        },
+        {
+          "abilityID": 97432,
+          "simpleDesc": "Максимальный счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> +5"
+        }
+      ]
+    }
+  ]
+}

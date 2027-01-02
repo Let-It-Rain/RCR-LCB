@@ -1,0 +1,2173 @@
+﻿{
+  "dataList": [
+    {
+      "id": 148501,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "То совершил грех...",
+          "desc": "[WhenUse] Итоговая сила +1 <color=#ff6000><mark=#ff000040><b><u>за каждую оставшуюся на поле боя <b>Свечу воздаяния</b></u></b></mark></color> (До 4)\n[WhenUse] Если счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> равен 10 и более, Сила в столкновении +1\n[WhenUse] Повышает счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> на 3\n[DefeatDuel] Не может Оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148502,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Искупись.",
+          "desc": "[WhenUse] Итоговая сила +2 <color=#ff6000><mark=#ff000040><b><u>за каждую оставшуюся на поле боя <b>Свечу воздаяния</b></u></b></mark></color> (До 8)\n[WhenUse] Если счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> равен 15 и более, то тратит 5 его единиц, чтобы получить +2 к Итоговой силе\n[WhenUse] Повышает счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> на 5\n[DefeatDuel] Не может Оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Наносит 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color></u></b></mark></color> на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148503,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Осуждение",
+          "desc": "[nxCenterLine]\n\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>Количество целей повышается на</u></b></mark></color> число оставшихся на поле боя <b>Свеч воздаяния</b> (До 2 дополнительных целей)\n\n[WhenUse] Итоговая сила +2 <color=#ff6000><mark=#ff000040><b><u>за каждую оставшуюся на поле боя <b>Свечу воздаяния</b></u></b></mark></color> (До 8)\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если Скорость главной цели равна 1</u></b></mark></color>, то наносит этим навыком на <color=#ff6000><mark=#ff000040><b><u>50%</u></b></mark></color> больше урона\n[WhenUse] Если счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> равен 15 и более, то тратит 10 его единиц, чтобы получить +1 к Силе монет\n\n[DefeatDuel] Получает 3 <sprite name=\"Paralysis\"><color=#e30000><u><link=\"Paralysis\">Паралича</link></u></color>\n[DefeatDuel] Наносит на 50% меньше урона и не может Оглушить целей",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> и повышает его счётчик <nobr>на 1</nobr>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> и повышает его счётчик <nobr>на 2</nobr>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит на следующий ход 4 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывания</link></u></color> главной цели и 2 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывания</link></u></color> дополнительным целям",
+                  "summary": "Наносит <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 3 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> и повышает его счётчик на 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148504,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ваша греховность должна сковывать вас.",
+          "desc": "[nxCenterLine]\n\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>Количество целей повышается на</u></b></mark></color> число оставшихся на поле боя <b>Свеч воздаяния</b> (До 4 дополнительных целей)\n\n[WhenUse]\n- Итоговая сила +2 <color=#ff6000><mark=#ff000040><b><u>за каждую оставшуюся на поле боя <b>Свечу воздаяния</b></u></b></mark></color> (До 8)\n- Если на поле боя не осталось <b>Свеч воздаяния</b>, Сила в столкновении -3\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если Скорость главной цели равна 1</u></b></mark></color>, то наносит этим навыком на <color=#ff6000><mark=#ff000040><b><u>100%</u></b></mark></color> больше урона\n[WhenUse] Если счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> равен 15 и более, то тратит 10 его единиц, чтобы получить +1 к Силе монет и +1 к Итоговой силе\n\n[DefeatDuel] Получает 4 <sprite name=\"Paralysis\"><color=#e30000><u><link=\"Paralysis\">Паралича</link></u></color>\n[DefeatDuel] Наносит на 50% меньше урона и не может Оглушить целей",
+          "flavor": "«Манекены поют...»",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит на следующий ход 3 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывания</link></u></color> главной цели и 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color> дополнительным целям",
+                  "summary": "Наносит <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит на следующий ход 3 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывания</link></u></color> главной цели и 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color> дополнительным целям",
+                  "summary": "Наносит <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> и повышает его счётчик на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"BlackStigmata\"><color=#e30000><u><link=\"BlackStigmata\">Угрызения совести</link></u></color> на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148505,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Божественная кара",
+          "desc": "[nxCenterLine]\n\n[TurnStartBattle] Получает <color=#ff6000><mark=#ff000040><b><u>1 <sprite name=\"ParryingResultDown\"><color=#e30000><u><link=\"ParryingResultDown\">Понижение силы в столкновении</link></u></color> при получении урона</u></b></mark></color> от Грешников в течение этого хода (Единожды за ход на каждого Грешника)\n\n[WhenUse]\n- Итоговая сила +2 <color=#ff6000><mark=#ff000040><b><u>за каждую оставшуюся на поле боя <b>Свечу воздаяния</b></u></b></mark></color> (До 8)\n- Если на поле боя не осталось <b>Свеч воздаяния</b>, Сила в столкновении -5\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если Скорость главной цели равна 1</u></b></mark></color>, то наносит этим навыком на <color=#ff6000><mark=#ff000040><b><u>100%</u></b></mark></color> больше урона\n[WhenUse] Полностью тратит счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color>, чтобы получить +2 к Силе монет\n\n[DefeatDuel] Получает 4 <sprite name=\"Paralysis\"><color=#e30000><u><link=\"Paralysis\">Паралича</link></u></color>\n[DefeatDuel] Наносит на 50% меньше урона и не может Оглушить целей",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148601,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Гвоздь покаяния",
+          "desc": "Когда текущие <color=#00ff9c>ОЗ</color> <b>Надзирателя</b> ниже 50%, первая монета этого навыка становится <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечной</link></u></color>\n\nЕсли значение текущего <sprite name=\"ConfessionSecondPhase\"><color=#e30000><u><link=\"ConfessionSecondPhase\">Доказательства исповеди</link></u></color> на цели равно 9, Итоговая сила +2\n[WhenUse] Повышает счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> на 4\n[WhenUse] Получает 1 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхание</link></u></color> и повышает его счётчик <nobr>на 1</nobr>\n[DefeatDuel] Не может Оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"MarkingNail\"><color=#e30000><u><link=\"MarkingNail\">Гвоздь 【Покаяние】</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"MarkingNail\"><color=#e30000><u><link=\"MarkingNail\">Гвоздя 【Покаяние】</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Гвоздь наказания",
+          "desc": "Когда текущие <color=#00ff9c>ОЗ</color> <b>Надзирателя</b> ниже 50%, первая монета этого навыка становится <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечной</link></u></color>\n\nЕсли значение текущего <sprite name=\"ConfessionSecondPhase\"><color=#e30000><u><link=\"ConfessionSecondPhase\">Доказательства исповеди</link></u></color> на цели равно 6+ / 9, Итоговая сила +2 / +3 соответственно\n[WhenUse] Повышает счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> на 4\n[WhenUse] Получает 2 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> и повышает его счётчик <nobr>на 2</nobr>\n[DefeatDuel] Не может Оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"CeremonialNail\"><color=#e30000><u><link=\"CeremonialNail\">Гвоздь 【Наказание】</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"CeremonialNail\"><color=#e30000><u><link=\"CeremonialNail\">Гвоздя 【Наказание】</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148603,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Правосудие",
+          "desc": "[nxCenterLine]\n\nЕсли значение текущего <sprite name=\"ConfessionSecondPhase\"><color=#e30000><u><link=\"ConfessionSecondPhase\">Доказательства исповеди</link></u></color> на главной цели равно 3+ / 6+ / 9, Итоговая сила +2 / +3 / +5 соответственно\n[BeforeAttack] Если значение текущего <sprite name=\"ConfessionSecondPhase\"><color=#e30000><u><link=\"ConfessionSecondPhase\">Доказательства исповеди</link></u></color> на главной цели равно 5+ / 9, <color=#ff6000><mark=#ff000040><b><u>Количество целей +1 / +3 соответственно</u></b></mark></color>\n[WhenUse] Полностью тратит счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color>, чтобы получить +2 к Силе монет\n\n[DefeatDuel] Получает 3 <sprite name=\"Paralysis\"><color=#e30000><u><link=\"Paralysis\">Паралича</link></u></color>\n[DefeatDuel] Наносит на 50% меньше урона и не может Оглушить целей",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "Эта монета <color=#ff6000><mark=#ff000040><b><u>попадает только по главной цели</u></b></mark></color>"
+                },
+                {
+                  "desc": "На (Процент своих потерянных <color=#00ff9c>ОЗ</color>)% больше урона (До 100%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит <color=#ff6000><mark=#ff000040><b><u>4 <sprite name=\"ExecutionNailSecondPhase\"><color=#e30000><u><link=\"ExecutionNailSecondPhase\">Молота 【Правосудие】</link></u></color></u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148604,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Искупись перед богом.",
+          "desc": "[StartBattle] Если слот навыков <b>Надзирателя</b> с этим навыком является главной целью навыка <color=#ff6000><mark=#ff000040><b><u>Грешника, который имеет <sprite name=\"GoldenFabricWarderFirstPhase\"><color=#f8c200><u><link=\"GoldenFabricWarderSecondPhase\">Безмолвие</link></u></color></u></b></mark></color>: этот навык Грешника наносит на 100% больше урона (Если это ЭГО Навык, то на 200% больше урона вместо этого)\n\n[EndBattle] Если значение <sprite name=\"EncompassingVoiceSecondPhase\"><color=#f8c200><u><link=\"EncompassingVoiceSecondPhase\">Голоса обсидианового бога</link></u></color> ниже 100, то поднимает его до 100 и превращает в <sprite name=\"SpreadingVoiceSecondPhase\"><color=#f8c200><u><link=\"SpreadingVoiceSecondPhase\">Божественность обсидианового бога</link></u></color>\n- Теряет после этого (Полученное значение <sprite name=\"EncompassingVoiceSecondPhase\"><color=#f8c200><u><link=\"EncompassingVoiceSecondPhase\">Голоса обсидианового бога</link></u></color>) <color=#80c9ff>СД</color> (До 45)",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148605,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Покайся.",
+          "desc": "Если значение текущего <sprite name=\"ConfessionSecondPhase\"><color=#e30000><u><link=\"ConfessionSecondPhase\">Доказательства исповеди</link></u></color> на цели равно 9, Итоговая сила +2\n\n[WhenUse] Тратит до 15 <sprite name=\"SpreadingVoiceSecondPhase\"><color=#f8c200><u><link=\"SpreadingVoiceSecondPhase\">Божественности обсидианового бога</link></u></color>, чтобы получить +1 к Итоговой силе и нанести на 15% больше урона\n[WhenUse] Повышает счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> на 4\n[DefeatDuel] Не может Оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"MarkingNail\"><color=#e30000><u><link=\"MarkingNail\">Гвоздь 【Покаяние】</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"MarkingNail\"><color=#e30000><u><link=\"MarkingNail\">Гвоздь 【Покаяние】</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 3 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"MarkingNail\"><color=#e30000><u><link=\"MarkingNail\">Гвоздь 【Покаяние】</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148606,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Прими же своё наказание.",
+          "desc": "Если значение текущего <sprite name=\"ConfessionSecondPhase\"><color=#e30000><u><link=\"ConfessionSecondPhase\">Доказательства исповеди</link></u></color> на цели равно 6+ / 9, Итоговая сила +2 / +3 соответственно\n\n[WhenUse] Тратит до 15 <sprite name=\"SpreadingVoiceSecondPhase\"><color=#f8c200><u><link=\"SpreadingVoiceSecondPhase\">Божественности обсидианового бога</link></u></color>, чтобы получить +2 к Итоговой силе и нанести на 30% больше урона\n[WhenUse] Повышает счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> на 4\n[DefeatDuel] Не может Оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"CeremonialNail\"><color=#e30000><u><link=\"CeremonialNail\">Гвоздь 【Наказание】</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"CeremonialNail\"><color=#e30000><u><link=\"CeremonialNail\">Гвоздь 【Наказание】</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"CeremonialNail\"><color=#e30000><u><link=\"CeremonialNail\">Гвоздь 【Наказание】</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148607,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Суждение... Приговор... Осуждение!",
+          "desc": "※ Не вызывает активацию Защитных навыков целей\n※ <b>Надзиратель</b> не может быть Оглушён до конца использования этого навыка\n\n[nxCenterLine]\n\nЕсли значение текущего <sprite name=\"ConfessionSecondPhase\"><color=#e30000><u><link=\"ConfessionSecondPhase\">Доказательства исповеди</link></u></color> на главной цели равно 3+ / 6+ / 9, Итоговая сила +2 / +3 / +5 соответственно\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если главная цель имеет <sprite name=\"GoldenFabricWarderFirstPhase\"><color=#f8c200><u><link=\"GoldenFabricWarderSecondPhase\">Безмолвие</link></u></color></u></b></mark></color>: Итоговая сила -5, Сила в столкновении -5\n\n[WhenUse] Полностью тратит счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color>, чтобы получить +2 к Силе монет\n[WhenUse] Тратит до 40 <sprite name=\"SpreadingVoiceSecondPhase\"><color=#f8c200><u><link=\"SpreadingVoiceSecondPhase\">Божественности обсидианового бога</link></u></color>, чтобы получить +3 к Итоговой силе и нанести на 50% больше урона\n\n[WhenUse] Наносит на (Оставшееся значение <sprite name=\"SpreadingVoiceSecondPhase\"><color=#f8c200><u><link=\"SpreadingVoiceSecondPhase\">Божественности обсидианового бога</link></u></color>)% больше урона; после этого теряет её всю в конце атаки и она превращается обратно в <sprite name=\"EncompassingVoiceSecondPhase\"><color=#f8c200><u><link=\"EncompassingVoiceSecondPhase\">Голос обсидианового бога</link></u></color>\n- [DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>Не теряет</u></b></mark></color> <sprite name=\"SpreadingVoiceSecondPhase\"><color=#f8c200><u><link=\"SpreadingVoiceSecondPhase\">Божественность обсидианового бога</link></u></color>\n\n[DefeatDuel] Получает 5 <sprite name=\"Paralysis\"><color=#e30000><u><link=\"Paralysis\">Параличей</link></u></color>\n[DefeatDuel] Наносит на 75% меньше урона и не может Оглушить целей\n\n[EndSkill] Заканчивает этот ход и получает 2 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color> на следующий ход",
+          "coinlist": [
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Активирует эффекты <sprite name=\"ConfessionSecondPhase\"><color=#e30000><u><link=\"ConfessionSecondPhase\">Доказательств исповеди</link></u></color></u></b></mark></color> на целях, после чего они исчезают со всех Грешников"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>Попадает только по главной цели</u></b></mark></color> и наносит ей <color=#ff6000><mark=#ff000040><b><u>9 <sprite name=\"RestrainingNailSecondPhase\"><color=#e30000><u><link=\"RestrainingNailSecondPhase\">Молотов 【Осуждение】</link></u></color></u></b></mark></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если попадает по главной цели, то наносит ей 3 <sprite name=\"BlackStigmata\"><color=#e30000><u><link=\"BlackStigmata\">Угрызения совести</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148608,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Исполнение приговора",
+          "desc": "※ Нацеливется на Грешника, имеющего <sprite name=\"RestrainingNailSecondPhase\"><color=#e30000><u><link=\"RestrainingNailSecondPhase\">Молот 【Осуждение】</link></u></color>\n※ Не вызывает активацию Защитных навыков цели\n※ <b>Надзиратель</b> не может быть Оглушён до конца использования этого навыка\n\n[CantChangeTarget]\n- Однако Грешник с <sprite name=\"GoldenHideWarderFirstPhase\"><color=#f8c200><u><link=\"GoldenHideWarderSecondPhase\">Гулким пульсом</link></u></color> <color=#ff6000><mark=#ff000040><b><u>может перехватить этот навык</u></b></mark></color> независимо от своей Скорости\n\n[WhenUse] Если цель имеет <sprite name=\"GoldenHideWarderFirstPhase\"><color=#f8c200><u><link=\"GoldenHideWarderSecondPhase\">Гулкий пульс</link></u></color>, Сила в столкновении -15\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>Если цель имеет <sprite name=\"GoldenHideWarderFirstPhase\"><color=#f8c200><u><link=\"GoldenHideWarderSecondPhase\">Гулкий пульс</link></u></color>, то</u></b></mark></color> она получает <color=#366ffb>OЗ Щита</color> в размере 250% от своих максимальных <color=#00ff9c>ОЗ</color> во время получения урона от этого навыка\n[DefeatDuel] Получает 5 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color> на следующий ход\n\n[EndBattle] Теряет всю оставшуюся <sprite name=\"SpreadingVoiceSecondPhase\"><color=#f8c200><u><link=\"SpreadingVoiceSecondPhase\">Божественность обсидианового бога</link></u></color>, превращая её в <sprite name=\"EncompassingVoiceSecondPhase\"><color=#f8c200><u><link=\"EncompassingVoiceSecondPhase\">Голос обсидианового бога</link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит фиксированный урон, равный <color=#ff6000><mark=#ff000040><b><u>200%</u></b></mark></color> от максимальных <color=#00ff9c>ОЗ</color> цели"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148609,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "То совершил грех...",
+          "desc": "[WhenUse] Повышает счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> на 2\n[WhenUse] Получает 1 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхание</link></u></color> и повышает его счётчик <nobr>на 2</nobr>\n[DefeatDuel] Не может Оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148610,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Искупись.",
+          "desc": "[WhenUse] Повышает счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> на 2\n[WhenUse] Получает 2 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> и повышает его счётчик <nobr>на 1</nobr>\n[DefeatDuel] Не может Оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "*вздох* Ты можешь просто... уже перемотаться назад?",
+          "desc": "Если цель имеет 5 и более <sprite name=\"ConfessionThirdPhase\"><color=#e30000><u><link=\"ConfessionThirdPhase\">〜</link></u></color>, первая монета этого навыка становится <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечной</link></u></color>\n\nЕсли значение текущего <sprite name=\"ConfessionThirdPhase\"><color=#e30000><u><link=\"ConfessionThirdPhase\">〜</link></u></color> на цели равно 9, Итоговая сила +2\n[WhenUse] Повышает счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> на 3\n[WhenUse] Получает 2 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> и повышает его счётчик <nobr>на 1</nobr>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Да ладно вам, дай парню в кои-то веки уйти вовремя.",
+          "desc": "Если цель имеет 5 и более <sprite name=\"ConfessionThirdPhase\"><color=#e30000><u><link=\"ConfessionThirdPhase\">〜</link></u></color>, первая монета этого навыка становится <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечной</link></u></color>\n\nЕсли значение текущего <sprite name=\"ConfessionThirdPhase\"><color=#e30000><u><link=\"ConfessionThirdPhase\">〜</link></u></color> на цели равно 6+ / 9, Итоговая сила +2 / +3 соответственно\n[WhenUse] Повышает счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> на 5\n[WhenUse] Получает 2 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> и повышает его счётчик <nobr>на 2</nobr>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"GoldenNail\"><color=#e30000><u><link=\"GoldenNail\">Гвоздь 【Консоль】</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"GoldenNail\"><color=#e30000><u><link=\"GoldenNail\">Гвоздя 【Консоль】</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "\"Правосудие.\"",
+          "desc": "[nxCenterLine]\n\nЕсли значение текущего <sprite name=\"ConfessionThirdPhase\"><color=#e30000><u><link=\"ConfessionThirdPhase\">〜</link></u></color> на главной цели равно 3+ / 6+ / 9, Итоговая сила +2 / +3 / +5 соответственно\n[BeforeAttack] Если значение текущего <sprite name=\"ConfessionThirdPhase\"><color=#e30000><u><link=\"ConfessionThirdPhase\">〜</link></u></color> на главной цели равно 5+ / 9, <color=#ff6000><mark=#ff000040><b><u>Количество целей +1 / +3 соответственно</u></b></mark></color>\n[WhenUse] Полностью тратит счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color>, чтобы получить +2 к Силе монет\n\n[DefeatDuel] Получает 3 <sprite name=\"Paralysis\"><color=#e30000><u><link=\"Paralysis\">Паралича</link></u></color>\n[DefeatDuel] Наносит на 75% меньше урона и не может Оглушить целей",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "Эта монета <color=#ff6000><mark=#ff000040><b><u>попадает только по главной цели</u></b></mark></color>"
+                },
+                {
+                  "desc": "На (Процент своих потерянных <color=#00ff9c>ОЗ</color>)% больше урона (До 100%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Наносит 4 <sprite name=\"ExecutionNailThirdPhase\"><color=#e30000><u><link=\"ExecutionNailThirdPhase\">Гвоздя 【Точка останова】</link></u></color></u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "\"Искупись перед богом.\"... так было?",
+          "desc": "[StartBattle] Если слот навыков <b>Капеллана</b> с этим навыком является главной целью навыка <color=#ff6000><mark=#ff000040><b><u>Грешника, который имеет <sprite name=\"GoldenFabricWarderFirstPhase\"><color=#f8c200><u><link=\"GoldenFabricWarderThirdPhase\">Безмолвие</link></u></color></u></b></mark></color>: этот навык Грешника наносит на 100% больше урона (Если это ЭГО Навык, то на 200% больше урона вместо этого)\n\n[EndBattle] Если значение <sprite name=\"EncompassingVoiceSecondPhase\"><color=#f8c200><u><link=\"EncompassingVoiceThirdPhase\">Голоса обсидианового бога</link></u></color> ниже 100, то поднимает его до 100 и превращает в <sprite name=\"SpreadingVoiceSecondPhase\"><color=#f8c200><u><link=\"SpreadingVoiceThirdPhase\">Божественность обсидианового бога</link></u></color>\n- Теряет после этого (Полученное значение <sprite name=\"EncompassingVoiceSecondPhase\"><color=#f8c200><u><link=\"EncompassingVoiceThirdPhase\">Голоса обсидианового бога</link></u></color>) <color=#80c9ff>СД</color> (До 45)",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148705,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "\"Покайся.\"",
+          "desc": "Если значение текущего <sprite name=\"ConfessionThirdPhase\"><color=#e30000><u><link=\"ConfessionThirdPhase\">〜</link></u></color> на цели равно 9, Итоговая сила +2\n\n[WhenUse] Тратит до 15 <sprite name=\"SpreadingVoiceSecondPhase\"><color=#f8c200><u><link=\"SpreadingVoiceThirdPhase\">Божественности обсидианового бога</link></u></color>, чтобы получить +1 к Итоговой силе и нанести на 15% больше урона\n[WhenUse] Повышает счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> на 5",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"GoldenNail\"><color=#e30000><u><link=\"GoldenNail\">Гвоздь 【Консоль】</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"GoldenNail\"><color=#e30000><u><link=\"GoldenNail\">Гвоздь 【Консоль】</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 3 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"GoldenNail\"><color=#e30000><u><link=\"GoldenNail\">Гвоздь 【Консоль】</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провоцирует Тремор</link></u></color> и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148706,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "\"Прими же своё наказание.\"",
+          "desc": "Если значение текущего <sprite name=\"ConfessionThirdPhase\"><color=#e30000><u><link=\"ConfessionThirdPhase\">〜</link></u></color> на цели равно 6+ / 9, Итоговая сила +2 / +3 соответственно\n\n[WhenUse] Тратит до 15 <sprite name=\"SpreadingVoiceSecondPhase\"><color=#f8c200><u><link=\"SpreadingVoiceThirdPhase\">Божественности обсидианового бога</link></u></color>, чтобы получить +2 к Итоговой силе и нанести на 30% больше урона\n[WhenUse] Повышает счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> на 6",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"GoldenNail\"><color=#e30000><u><link=\"GoldenNail\">Гвоздь 【Консоль】</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"GoldenNail\"><color=#e30000><u><link=\"GoldenNail\">Гвоздь 【Консоль】</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> на 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"GoldenNail\"><color=#e30000><u><link=\"GoldenNail\">Гвоздь 【Консоль】</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провоцирует Тремор</link></u></color> и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148707,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Вы серьёзно собираетесь разрушить систему Сизифа?",
+          "desc": "※ Не вызывает активацию Защитных навыков целей\n※ <b>Капеллан</b> не может быть Оглушён до конца использования этого навыка\n\n[nxCenterLine]\n\nНаносит на 5% больше урона за каждого <sprite name=\"ConfessionThirdPhase\"><color=#e30000><u><link=\"ConfessionThirdPhase\">〜</link></u></color> на цели (До 45%; для каждой цели отдельно)\n\nЕсли значение текущего <sprite name=\"ConfessionThirdPhase\"><color=#e30000><u><link=\"ConfessionThirdPhase\">〜</link></u></color> на главной цели равно 3+ / 6+ / 9, Итоговая сила +2 / +3 / +5 соответственно\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если главная цель имеет <sprite name=\"GoldenFabricWarderFirstPhase\"><color=#f8c200><u><link=\"GoldenFabricWarderThirdPhase\">Безмолвие</link></u></color></u></b></mark></color>:\n- Итоговая сила -5, Сила в столкновении -5\n- Все Грешники получают <color=#366ffb>OЗ Щита</color> во время получения урона от этого навыка, равные 50% от их максимальных <color=#00ff9c>ОЗ</color>\n\n[WhenUse] Полностью тратит счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color>, чтобы получить +2 к Силе монет\n[WhenUse] Тратит до 40 <sprite name=\"SpreadingVoiceSecondPhase\"><color=#f8c200><u><link=\"SpreadingVoiceThirdPhase\">Божественности обсидианового бога</link></u></color>, чтобы получить +3 к Итоговой силе и нанести на 50% больше урона\n\n[WhenUse] Наносит на (Оставшееся значение <sprite name=\"SpreadingVoiceSecondPhase\"><color=#f8c200><u><link=\"SpreadingVoiceThirdPhase\">Божественности обсидианового бога</link></u></color>)% больше урона; после этого теряет её всю в конце атаки и она превращается обратно в <sprite name=\"EncompassingVoiceSecondPhase\"><color=#f8c200><u><link=\"EncompassingVoiceThirdPhase\">Голос обсидианового бога</link></u></color>\n- [DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>Не теряет</u></b></mark></color> <sprite name=\"SpreadingVoiceSecondPhase\"><color=#f8c200><u><link=\"SpreadingVoiceThirdPhase\">Божественность обсидианового бога</link></u></color>\n\n[DefeatDuel] Получает 5 <sprite name=\"Paralysis\"><color=#e30000><u><link=\"Paralysis\">Параличей</link></u></color>\n[DefeatDuel] Наносит на 90% меньше урона и не может Оглушить целей\n\n[EndSkill] Заканчивает этот ход и получает 2 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color> на следующий ход",
+          "coinlist": [
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Производит <sprite name=\"Switch_Vibration\"><color=#9f6a3a><u><link=\"Switch_Vibration\">Преобразование амплитуды</link></u></color> в <sprite name=\"VibrationFocusing\"><color=#e30000><u><link=\"VibrationFocusing\">Тремор[TabExplain] — Консервацию</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Активирует эффекты <sprite name=\"ConfessionThirdPhase\"><color=#e30000><u><link=\"ConfessionThirdPhase\">〜</link></u></color></u></b></mark></color> на целях, после чего они исчезают со всех Грешников"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>Попадает только по главной цели</u></b></mark></color> и наносит ей <color=#ff6000><mark=#ff000040><b><u>9 <sprite name=\"RestrainingNailThirdPhase\"><color=#e30000><u><link=\"RestrainingNailThirdPhase\">Гвоздей 【Исключение】</link></u></color></u></b></mark></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провоцирует Тремор</link></u></color> дважды и понижает его счётчик на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148708,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Общесистемный бан",
+          "desc": "※ Нацеливется на Грешника, имеющего <sprite name=\"RestrainingNailThirdPhase\"><color=#e30000><u><link=\"RestrainingNailThirdPhase\">Гвозди[TabExplain] 【Исключение】</link></u></color>\n※ Не вызывает активацию Защитных навыков цели\n※ <b>Капеллан</b> не может быть Оглушён до конца использования этого навыка\n\n[CantChangeTarget]\n- Однако Грешник с <sprite name=\"GoldenHideWarderFirstPhase\"><color=#f8c200><u><link=\"GoldenHideWarderThirdPhase\">Гулким пульсом</link></u></color> <color=#ff6000><mark=#ff000040><b><u>может перехватить этот навык</u></b></mark></color> независимо от своей Скорости\n\n[WhenUse] Если цель имеет <sprite name=\"GoldenHideWarderFirstPhase\"><color=#f8c200><u><link=\"GoldenHideWarderThirdPhase\">Гулкий пульс</link></u></color>, Сила в столкновении -15\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>Если цель имеет <sprite name=\"GoldenHideWarderFirstPhase\"><color=#f8c200><u><link=\"GoldenHideWarderThirdPhase\">Гулкий пульс</link></u></color>, то </u></b></mark></color>она получает <color=#366ffb>OЗ Щита</color> в размере 250% от своих максимальных <color=#00ff9c>ОЗ</color> во время получения урона от этого навыка\n[DefeatDuel] Получает 5 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color> на следующий ход\n\n[EndBattle] Теряет всю оставшуюся <sprite name=\"SpreadingVoiceSecondPhase\"><color=#f8c200><u><link=\"SpreadingVoiceThirdPhase\">Божественность обсидианового бога</link></u></color>, превращая её в <sprite name=\"EncompassingVoiceSecondPhase\"><color=#f8c200><u><link=\"EncompassingVoiceThirdPhase\">Голос обсидианового бога</link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"ExtractCoin\"><color=#f8c200><u><link=\"ExtractCoin\">Высекающая монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит фиксированный урон, равный <color=#ff6000><mark=#ff000040><b><u>200% от максимальных <color=#00ff9c>ОЗ</color></u></b></mark></color> цели"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148709,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Шифт + Делит",
+          "desc": "※ Нацеливается на Грешников кроме Мерсо\n※ Не вызывает активацию Защитных навыков цели\n※ <b>Капеллан</b> не может быть Оглушён до конца использования этого навыка\n\n[StartDuel] <color=#ff6000><mark=#ff000040><b><u>Сила в столкновении -20 против Мерсо</u></b></mark></color>\n[DefeatDuel] Получает 10 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color> на этот и следующий ход\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>Теряет 50% имеющихся <color=#366ffb>OЗ Щита</color></u></b></mark></color> в конце атаки этим навыком",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"ExtractCoin\"><color=#f8c200><u><link=\"ExtractCoin\">Высекающая монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит фиксированный урон, равный <color=#ff6000><mark=#ff000040><b><u>50%</u></b></mark></color> от текущих <color=#00ff9c>ОЗ</color> цели"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"ExtractCoin\"><color=#f8c200><u><link=\"ExtractCoin\">Высекающая монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит фиксированный урон, равный <color=#ff6000><mark=#ff000040><b><u>50%</u></b></mark></color> от текущих <color=#00ff9c>ОЗ</color> цели"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"ExtractCoin\"><color=#f8c200><u><link=\"ExtractCoin\">Высекающая монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит фиксированный урон, равный <color=#ff6000><mark=#ff000040><b><u>200%</u></b></mark></color> от текущих <color=#00ff9c>ОЗ</color> цели"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Подготовка портновских гвоздей",
+          "desc": "[WhenUse] Повышает счётчик своей <sprite name=\"ChargeKhaki\"><color=#f8c200><u><link=\"ChargeKhaki\">Инерции течения</link></u></color> <nobr>на 3</nobr>\n[WhenUse] Повышает счётчик своего <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> на 2",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color> на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Росчерки и чертежи",
+          "desc": "[WhenUse] Повышает счётчик своей <sprite name=\"ChargeKhaki\"><color=#f8c200><u><link=\"ChargeKhaki\">Инерции течения</link></u></color> <nobr>на 3</nobr>\n[WhenUse] Повышает счётчик своего <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> на 2\n[DefeatDuel] Наносит на 80% меньше урона и не может Оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 <sprite name=\"AttackDmgDown\"><color=#e30000><u><link=\"AttackDmgDown\">Понижение урона</link></u></color> на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Фиксированная точка",
+          "desc": "[WhenUse] Полностью тратит весь счётчик своей <sprite name=\"ChargeKhaki\"><color=#f8c200><u><link=\"ChargeKhaki\">Инерции течения</link></u></color>, чтобы нанести на 25% больше урона за каждые 3 потраченных единицы (До 50%)\n[WhenUse] Повышает счётчик своей <sprite name=\"ChargeKhaki\"><color=#f8c200><u><link=\"ChargeKhaki\">Инерции течения</link></u></color> <nobr>на 3</nobr>\n[WhenUse] Повышает счётчик своего <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> на 2\n[DefeatDuel] Наносит на 80% меньше урона и не может Оглушить целей",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 <sprite name=\"PenetrateResistDown\"><color=#e30000><u><link=\"PenetrateResistDown\">Ослабление сопротивления к Пронзающему урону</link></u></color> на этот и следующий ход"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит дополнительный Пронзающий урон, равный (<color=#ff6000><mark color=#ff000040><b><u>Количество типов негативных эффектов на цели</color></mark></b></u> × 15)% от итогового урона этой монеты (До 45%)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152204,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "В перспективе",
+          "desc": "[WhenUse] Итоговая сила +1 за каждые 2 единицы счётчика своей <sprite name=\"ChargeKhaki\"><color=#f8c200><u><link=\"ChargeKhaki\">Инерции течения</link></u></color> (До 5)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedEvade] Восстанавливает себе 2% <color=#00ff9c>ОЗ</color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152205,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Фокусировка",
+          "desc": "※ Нацеливается на <b>Чертёж Гран-магазэна «Сизиф»</b> и не вызывает активацию его Защитных навыков, а также сразу уничтожает его при попадании\n\n[CantDuel]\n[CantChangeTarget]\n\nЕсли являвшийся целью <b>Чертёж Гран-магазэна «Сизиф»</b> уничтожен до конца использования этого навыка, то получает 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> на следующий ход",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[TargetKill] Получает <color=#ff6000><mark=#ff000040><b><u>1 [JeanneDesign]</u></b></mark></color>"
+                },
+                {
+                  "desc": ""
+                },
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Первый шаг",
+          "desc": "Этот навык <color=#ff6000><mark=#ff000040><b>заменится на</link></b></mark></color> <color=#fe6f01>「Тебе нужно придерживаться ритма.」</color>, если столкновение произойдёт с навыком Идентичности Мерсо, отличным от <color=#ff6000><mark=#ff000040><b>Навыка 1-го <link=\"MDcFcBe\"><u>Р</u>анга</link></b></mark></color>\n\n[WinDuel] Заканчивает этот навык и использует <color=#a5fe06>「В те времена мы часто болтали в кафе」</color> на Мерсо",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Второй темп",
+          "desc": "Этот навык <color=#ff6000><mark=#ff000040><b>заменится на</link></b></mark></color> <color=#fe6f01>「Тебе нужно придерживаться ритма.」</color>, если столкновение произойдёт с навыком Идентичности Мерсо, отличным от <color=#ff6000><mark=#ff000040><b>Навыка 2-го <link=\"MDcFcBe\"><u>Р</u>анга</link></b></mark></color>\n\n[WinDuel] Заканчивает этот навык и использует <color=#a5fe06>「В те времена мы часто болтали в кафе」</color> на Мерсо",
+          "coinlist": [
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Третье движение",
+          "desc": "Этот навык <color=#ff6000><mark=#ff000040><b>заменится на</link></b></mark></color> <color=#fe6f01>「Тебе нужно придерживаться ритма.」</color>, если столкновение произойдёт с навыком Идентичности Мерсо, отличным от <color=#ff6000><mark=#ff000040><b>Навыка 3-го <link=\"MDcFcBe\"><u>Р</u>анга</link></b></mark></color>\n\n[WinDuel] Заканчивает этот навык и использует <color=#a5fe06>「В те времена мы часто болтали в кафе」</color> на Мерсо",
+          "coinlist": [
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152304,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Тебе нужно придерживаться ритма.",
+          "desc": "Этот навык всегда попадает Критически\n\n[StartDuel] Монеты навыка цели выпадают Решкой с шансом 100% (Отрицательные — Орлом)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получает 3 <sprite name=\"JeannePathos\"><color=#f8c200><u><link=\"JeannePathos\">Пафос - Стремления к бытию</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Получает 3 <sprite name=\"JeannePathos\"><color=#f8c200><u><link=\"JeannePathos\">Пафос - Стремления к бытию</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152305,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "В те времена мы часто болтали в кафе",
+          "desc": "※ Не вызывает активацию Защитных навыков и не наносит урон\n\n[CantDuel]\n[WhenUse] Жанна и Мерсо получают 5 <sprite name=\"JeannePathos\"><color=#f8c200><u><link=\"JeannePathos\">Пафос - Стремления к бытию</link></u></color> и 5 <sprite name=\"JeanneLogos\"><color=#f8c200><u><link=\"JeanneLogos\">Логос - Нехватки бытия</link></u></color> соответственно",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152306,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Да, у нас были небольшие ссоры.",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedEvade] Жанна и Мерсо получают 4 <sprite name=\"JeannePathos\"><color=#f8c200><u><link=\"JeannePathos\">Пафос - Стремления к бытию</link></u></color> и 4 <sprite name=\"JeanneLogos\"><color=#f8c200><u><link=\"JeanneLogos\">Логос - Нехватки бытия</link></u></color> соответственно"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152401,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Права: Реконструкция",
+          "desc": "[StartDuel] Монета этого навыка выпадает Орлом с шансом 100%",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Мерсо умирает"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152402,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Права: Бан",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>[EndSkillAll]</color></mark></b></u> Наносит <color=#ff6000><mark=#ff000040><b><u>1 <sprite name=\"JeanneCheat\"><color=#e30000><u><link=\"JeanneCheat\">Отчаяние</link></u></color></u></b></mark></color> на следующий ход",
+          "flavor": "<b>Мер</b>. Если хочешь, ты больше не обязан сковывать себя этими цепями. Тебе позволено судить самому. Тебе должно быть позволено говорить. Хватит оглядываться на чьи-либо взоры, хватит позволять чужим мыслям тяготить тебя... Просто <b>будь</b> собой.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "На 20% больше урона, если монета не расколота"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "На 20% больше урона, если монета не расколота"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152403,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "По крайней мере, на этой сцене всё расставлено и зафиксировано.",
+          "desc": "[BeforeUse] Если столкновение произойдёт <color=#ff6000><mark=#ff000040><b><u>не с навыком Мерсо</u></b></mark></color> или этот навык будет использован в качестве Односторонней атаки, <color=#ff6000><mark=#ff000040><b><u>то он заменится на</u></b></mark></color> <color=#fe6f01>「Ты потерял ритм.」</color>\n\n[DefeatDuel]\n- Мерсо получает 10 <sprite name=\"JeanneLogos\"><color=#f8c200><u><link=\"JeanneLogos\">Логос - Нехватки бытия</link></u></color>\n- Экипировавший этот навык <b>Чертёж</b> в форме <b>Жанны Сартр, искусной портнихи</b> будет получать 5 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color> в каждом ходе начиная со следующего",
+          "coinlist": [
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152404,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ты потерял ритм.",
+          "desc": "Этот навык всегда попадает Критически\n\n[StartDuel] Монеты навыка цели выпадают <color=#ff6000><mark=#ff000040><b><u>Решкой с шансом 100%</u></b></mark></color> (Отрицательные — Орлом)\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>Восстанавливает себе 50% <color=#00ff9c>ОЗ</color></color></mark></b></u>",
+          "flavor": "<b>Мер</b>, тебе нужно правильно соблюдать механику.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152405,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Проектировка была до этого момента.",
+          "desc": "[WhenUse] Итоговая сила +1 за каждые 2 единицы счётчика своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> (До 5; учитывая <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особый Заряд</u></color>)",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152406,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Права: Взор",
+          "desc": "[WhenUse] Итоговая сила +1 за каждые 4 единицы в сумме силы и счётчика своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> (До 3; учитывая <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особый Заряд</u></color>)\n[WhenUse] Наносит на 10% больше урона за каждые 2 типа негативных эффектов на всех целях этого навыка суммарно (До 50%)\n\n<color=#ff6000><mark color=#ff000040><b><u>[WinDuel]</color></mark></b></u> Наносит <color=#ff6000><mark=#ff000040><b><u>1 <sprite name=\"JeanneCheat\"><color=#e30000><u><link=\"JeanneCheat\">Отчаяние</link></u></color></u></b></mark></color> на следующий ход\n[DefeatDuel] Наносит на 80% меньше урона и не может Оглушить цель",
+          "flavor": "Должно быть, ты лучше кого бы то ни было понимал тревогу, терзавшую твою мать. Но, <b>Мер</b>... просто делить с кем-то одно пространство уже значит ощущать на себе его взор. Пока вы были там вместе, тебе приходилось сносить взор своей матери. И ты едва ли мог не смотреть на неё в ответ.\n\nПоэтому ты чувствуешь себя виноватым?\nМне кажется, ты всё ещё пытаешься сделать случившееся с твоей матерью своей собственной виной.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "На 50% больше урона, если монета не расколота"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 <sprite name=\"AttackDmgDown\"><color=#e30000><u><link=\"AttackDmgDown\">Понижения урона</link></u></color> на следующий ход"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "На 50% больше урона, если монета не расколота"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывания</link></u></color> на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152501,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Чертёж торгового центра",
+          "desc": "[WhenUse] Получает на 90% меньше урона от навыка атакующего (Единожды за ход)",
+          "flavor": "Это не чертёж торгового центра.",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152601,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Шаблон: \"Желание.\"",
+          "desc": "[WhenUse] Если счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> не максимален, то тратит 5% <color=#00ff9c>ОЗ</color>, чтобы повысить его на 10",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Шаблон: \"Пустота.\"",
+          "desc": "[WhenUse] Если счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> не максимален, то тратит 5% <color=#00ff9c>ОЗ</color>, чтобы повысить его на 10\n[WhenUse] Тратит 5 единиц счётчика своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color>, чтобы получить +2 к Итоговой силе",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152603,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Шаблон: \"Пожирать.\"",
+          "desc": "[WhenUse] Наносит на 3% больше урона за каждые 2% потерянных <color=#00ff9c>ОЗ</color> (До 60%)\n[WhenUse] Полностью тратит счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color>, чтобы получить +1 к Итоговой силе за каждые 2 потраченных единицы (До 3)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"ScarletTakeDamageUp\"><color=#e30000><u><link=\"ScarletTakeDamageUp\">Уязвимость к Похоти</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит дополнительный урон <color=#fe6f01>Похотью</color>, равный (Процент своих потерянных <color=#00ff9c>ОЗ</color>)% от итогового урона этой монеты"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152604,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Шаблон: \"Соскребать и собирать.\"",
+          "desc": "[WhenUse] Восстанавливает себе 25% <color=#00ff9c>ОЗ</color> (Если текущая сила своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> равна 2 и более, то восстанавливает 50% вместо этого)",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Шаблон: \"Консервировать.\"",
+          "desc": "[WhenUse] Повышает счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> на 5\n- Если цель имеет <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремор</link></u></color>, то повышает его ещё на 5",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Шаблон: \"Свидетельствовать в молчании.\"",
+          "desc": "[WhenUse] Повышает счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> на 5\n- Если цель имеет <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремор</link></u></color>, то повышает его ещё на 5\n[WhenUse] Итоговая сила +1 за каждые 2 единицы счётчика своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> (До 2)\n[WhenUse] Если счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> равен 10 и более, то наносит 5 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> при попаданиях этим навыком",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> на 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провоцирует Тремор</link></u></color> и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Пошив: \"Пусть всё будет зафиксировано.\"",
+          "desc": "Наносит на (Сила своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> × 4)% больше урона (До 20%)\n[WhenUse] Полностью тратит счётчик своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color>, чтобы получить +1 к Итоговой силе за каждые 2 потраченных единицы (До 3)\n- Если было потрачено 10 и более единиц, то наносит 5 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> при попаданиях этим навыком",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> на 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит дополнительный урон <color=#fed133>Леностью</color>, равный (Сила <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> цели)% от итогового урона этой монеты"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Пошив: \"Взывая к гвоздю.\"",
+          "desc": "[StartBattle] Получает на этот и следующий ход <color=#366ffb>OЗ Щита</color>, равные 25% от своих максимальных <color=#00ff9c>ОЗ</color>\n- Если сила своей <sprite name=\"ChargeNoir\"><color=#f8c200><u><link=\"ChargeNoir\">Презервации</link></u></color> равна 2 и более, то получает в размере 40% вместо этого",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Исторгаю себя【Je m'expulse】",
+          "desc": "[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если главная цель не имеет <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>, то</u></b></mark></color> все монеты этого навыка становятся <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечными</link></u></color>\n\n[WhenUse] Если главная цель имеет 6 и более <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>, Сила монет +1\n[DefeatDuel] Наносит на 80% меньше урона и не может Оглушить целей",
+          "flavor": "Исторгни.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Изрыгаю себя【Je me crache】",
+          "desc": "[WhenUse] Если главная цель имеет 6 и более <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>, Базовая сила +2\n[WhenUse] Количество целей +1 <color=#ff6000><mark=#ff000040><b><u>за каждые 2</u></b></mark></color> единицы силы своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> (До 2)",
+          "flavor": "Изрыгни.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 3 <sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Отвращённого</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Извергаю себя【Je m'abjecte】",
+          "desc": "[WhenUse] Сила монет +1 за каждые 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> на главной цели (До 2)\n[WhenUse] Количество целей +1 <color=#ff6000><mark=#ff000040><b><u>за каждые 2</u></b></mark></color> единицы силы своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> (До 2)",
+          "flavor": "И выбрось это в мир.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Отвращённого</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если цель имеет 3 и более <sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Отвращённого</link></u></color>, наносит ей 2 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимости</link></u></color> на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Импульс【La Pulsion】",
+          "desc": "<b><sprite name=\"SupportAlly\"><color=#f8c200><u><link=\"SupportEnemy\">Двойственный</link></u></color> навык</b>\n\n※ (<sprite name=\"SupportAlly\">) Нацеливается на <b>Старших сотрудников «Ле Руж»</b> и используется в начале боевой фазы\n\n[CantDuel]\n[CantChangeTarget]\n\n[WhenUse] Если счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> равен 10 и более, то тратит 10 его единиц, чтобы увеличить Количество целей на 2",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[EndCoin] <color=#ff6000><mark=#ff000040><b><u>Уменьшает <color=#00ff9c>ОЗ</color> цели на 50%</u></b></mark></color> и даёт 5 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышений уровня атаки</link></u></color>"
+                },
+                {
+                  "desc": "[EndCoin] Повышает счётчик <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> цели на 10"
+                },
+                {
+                  "desc": "[EndCoin] Даёт 3 <sprite name=\"BuffetRouge\"><color=#f8c200><u><link=\"BuffetRouge\">Неудержимого неистовства - Желание</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151705,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Недостающее до бытия【Le Manque-à-être】",
+          "desc": "<b><sprite name=\"SupportAlly\"><color=#f8c200><u><link=\"SupportEnemy\">Двойственный</link></u></color> навык</b>\n\n※ (<sprite name=\"SupportAlly\">) Используется во время хода на <b>Старшем сотруднике «Ле Руж»</b>, когда его Оглушают (Единожды за ход)\n※ Восстановленный от Оглушения <b>Старший сотрудник «Ле Руж»</b> <color=#ff6000><mark=#ff000040><b><u>использует на последнем атаковавшем</u></b></mark></color> свой навык <color=#fe6f01>「Серпами моими я откликаюсь на твой зов!」</color> в качестве Односторонней атаки сразу после этого\n\n[CantDuel]\n[CantChangeTarget]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[EndCoin] Восстанавливает цель от Оглушения и даёт 1 <sprite name=\"BuffetRouge\"><color=#f8c200><u><link=\"BuffetRouge\">Неудержимое неистовство[TabExplain] - Желание</link></u></color>"
+                },
+                {
+                  "desc": "[EndCoin] Восстанавливает цели <color=#00ff9c>ОЗ</color>, равные Итоговой силе этого навыка"
+                },
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151706,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Наслаждение【La Jouissance】",
+          "desc": "※ Не может быть Оглушён до конца использования этого навыка\n\n[nxCenterLine]\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Восстанавливает 15 <color=#80c9ff>СД</color></u></b></mark></color> и <color=#ff6000><mark=#ff000040><b><u>даёт +2 к Силе в столкновении</u></b></mark></color> всем <b>Старшим сотрудникам «Ле Руж»</b> на поле боя\n[WhenUse] Если на поле боя нет <b>Старших сотрудников «Ле Руж»</b>, Сила в столкновении -3\n\n[DefeatDuel] Наносит на 80% меньше урона и не может Оглушить целей\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>Получает 1 <sprite name=\"BuffetDream\"><color=#e30000><u><link=\"BuffetDream\">Воспоминания Буфи</link></u></color></u></b></mark></color>\n\n[EndSkill] <sprite name=\"BuffetScruple\"><color=#f8c200><u><link=\"BuffetScruple\">Пережитое с Буфи</link></u></color> главной цели превращается в <sprite name=\"BuffetResolve\"><color=#a16a3b><u><link=\"BuffetResolve\">Решение</link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Активирует <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> цели 3 раза и понижает его счётчик <nobr>на 3</nobr>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151707,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Требование【La Demande】",
+          "desc": "※ Не вызывает активацию Защитных навыков целей\n※ <color=#ff6000><mark=#ff000040><b><u>Используется на главной цели других своих Атакующих навыков, если</u></b></mark></color> к концу их использования она имеет <color=#ff6000><mark=#ff000040><b><u>5 <sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Отвращённого</link></u></color></u></b></mark></color> (Единожды за ход)\n\n[CantDuel]\n[CantChangeTarget]\n\n[WhenUse] Главная цель теряет всё <sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Отвращённое</link></u></color>\n[WhenUse] Сила монет +1 за каждые 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> на главной цели (До 2)\n[EndSkill] Главная цель <color=#ff6000><mark=#ff000040><b><u>теряет <sprite name=\"BuffetScruple\"><color=#f8c200><u><link=\"BuffetScruple\">Пережитое с Буфи</link></u></color></u></b></mark></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Активирует <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> цели и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151708,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Имя отца【Le Nom-du-Père】",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>Если главная цель имеет <sprite name=\"BuffetScruple\"><color=#f8c200><u><link=\"BuffetScruple\">Пережитое с Буфи</link></u></color></u></b></mark></color>, то Количество целей понижается 2\n\n[StartBattle] Если есть <sprite name=\"BuffetRouge\"><color=#f8c200><u><link=\"BuffetRouge\">Неудержимое неистовство[TabExplain] - Желание</link></u></color>, то все монеты этого навыка становятся <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечными</link></u></color>\n[WhenUse] Сила монет +1 за каждые 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> на главной цели (До 2)\n[DefeatDuel] Наносит на 80% меньше урона и не может Оглушить целей\n[EndSkill] Главная цель <color=#ff6000><mark=#ff000040><b><u>теряет [BuffetScruple]</u></b></mark></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Отвращённого</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит ещё 1 <nobr><sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Отвращённое</link></u></color></nobr>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Отвращённое</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Отвращённое</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151709,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Кастрация【La Castration】",
+          "desc": "※ Не может быть Оглушён до конца использования этого навыка\n\n[nxCenterLine]\n\n<color=#ff6000><mark=#ff000040><b><u>Если главная цель имеет <sprite name=\"BuffetScruple\"><color=#f8c200><u><link=\"BuffetScruple\">Пережитое с Буфи</link></u></color></u></b></mark></color>, Сила монет -3\n[WhenUse] Если количество <sprite name=\"BuffetDream\"><color=#e30000><u><link=\"BuffetDream\">Воспоминаний Буфи</link></u></color> ниже 5, то все монеты этого навыка становятся <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечными</link></u></color>\n[WhenUse] Итоговая сила +1 за каждые 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> на главной цели (До 6)\n[DefeatDuel] Наносит на 95% меньше урона и не может Оглушить целей\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>Получает 1 <sprite name=\"BuffetDream\"><color=#e30000><u><link=\"BuffetDream\">Воспоминания Буфи</link></u></color></u></b></mark></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> на 2"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Активирует <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> цели и понижает его счётчик на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Активирует <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> цели 2 раза и понижает его счётчик <nobr>на 2</nobr>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151710,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Унарный признак【Le Trait Unaire】",
+          "desc": "[DuelCounter]\n[WhenUse] Сила монет +1, если на атакующем 6 и более <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>\n[WhenUse] Количество целей +1 <color=#ff6000><mark=#ff000040><b><u>за каждые 5</u></b></mark></color> <nobr><sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Л'Абжековт</link></u></color></nobr> на всех противниках в сумме (До 4 дополнительных целей)\n[DefeatDuel] Наносит на 80% меньше урона и не может Оглушить целей",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>Тратит всё <sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Отвращённое</link></u></color> с целей</u></b></mark></color>:"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит дополнительный урон <color=#fe6f01>Похотью</color>, равный (Потраченное количество <sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Отвращённого</link></u></color> × 5)% от итогового урона этой монеты"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> за каждые 4 потраченных <sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Отвращённого</link></u></color> (До 3)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151711,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Освобождение【Dégagé】",
+          "desc": "[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если главная цель не имеет <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>, то</u></b></mark></color> монета этого навыка становится <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечными</link></u></color>\n[WhenUse] Итоговая сила +1 за каждые 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> на цели (До 2)\n[DefeatDuel] Наносит на 80% меньше урона и не может Оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Отвращённое</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> на 1"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит ещё 2 <nobr><sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Отвращённого</link></u></color></nobr>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151712,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Точка сопряжения【Le Point de Capiton】",
+          "desc": "[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Если главная цель не имеет <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>, то</u></b></mark></color> все монеты этого навыка становятся <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечными</link></u></color>\n[WhenUse] Итоговая сила +1 за каждые 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> на цели (До 3)\n[DefeatDuel] Наносит на 80% меньше урона и не может Оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Отвращённое</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит ещё 1 <nobr><sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Отвращённое</link></u></color></nobr>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Отвращённое</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит ещё 1 <nobr><sprite name=\"BoneNail\"><color=#f8c200><u><link=\"BoneNail\">Отвращённое</link></u></color></nobr>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151713,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Наслаждение【La Jouissance】",
+          "desc": "※ Не может быть Оглушён до конца использования этого навыка\n\n[nxCenterLine]\n\n[WhenUse] Теряет 20 <color=#80c9ff>СД</color> и получает -3 к Силе монет, если <color=#ff6000><mark=#ff000040><b><u>главная цель имеет <sprite name=\"BuffetScruple\"><color=#f8c200><u><link=\"BuffetScruple\">Пережитое с Буфи</link></u></color></u></b></mark></color>\n[DefeatDuel] Наносит на 80% меньше урона и не может Оглушить целей\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>Получает 1 <sprite name=\"BuffetDream\"><color=#e30000><u><link=\"BuffetDream\">Воспоминания Буфи</link></u></color></u></b></mark></color>\n[EndSkill] <sprite name=\"BuffetScruple\"><color=#f8c200><u><link=\"BuffetScruple\">Пережитое с Буфи</link></u></color> главной цели превращается в <sprite name=\"BuffetResolve\"><color=#a16a3b><u><link=\"BuffetResolve\">Решение</link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит ещё 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечная монета</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Активирует <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> цели 3 раза и понижает его счётчик <nobr>на 3</nobr>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151714,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Отцовская метафора【La Métaphore Paternelle】",
+          "desc": "<b><sprite name=\"SupportAlly\"><color=#f8c200><u><link=\"SupportEnemy\">Двойственный</link></u></color> навык</b>\n\n※ (<sprite name=\"SupportAlly\">) Используется в конце хода\n\n[CantDuel]\n[CantChangeTarget]\n[EndSkill] Восстанавливает себе 25% от максимальных <color=#00ff9c>ОЗ</color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[EndCoin] Превращает <b>Разорванную</b> и <b>Отделившуюся</b> <b>Плоть Багряного бога</b> в <b>Старших сотрудников «Ле Руж»</b>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151801,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Впусти нас...",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Теряет 1 <sprite name=\"BuffetRevival\"><color=#f8c200><u><link=\"BuffetRevival\">Голос багряного бога</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Активирует <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> цели и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151802,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ох... Наш багряный голос...",
+          "desc": "[StartBattle] Получает <color=#366ffb>OЗ Щита</color> в размере 25% от своих максимальных <color=#00ff9c>ОЗ</color>\n- При получении удара во время наличия <color=#366ffb>OЗ Щита</color> от этого навыка: повышает счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> атакующего на 1\n[EndBattle] Если <color=#366ffb>OЗ Щита</color> остались, то теряет 1 <sprite name=\"BuffetRevival\"><color=#f8c200><u><link=\"BuffetRevival\">Голос багряного бога</link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Серпами моими я откликаюсь на твой зов!",
+          "desc": "[WhenUse] Повышает счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> на 6\n[WhenUse] Если счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> равен 10 и более, то тратит 5 его единиц, чтобы получить +2 к Базовой силе",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> на 2"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> цели на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Примите моё подношение плоти!",
+          "desc": "[WhenUse] Повышает счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> на 4\n[WhenUse] Сила монет +1 против целей с 6 и более <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>\n[WhenUse] Если счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> равен 10 и более, то тратит 10 его единиц, чтобы получить +1 к Силе монет",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> на 2"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> цели на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> на 2"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Дар из моих объятий!",
+          "desc": "[StartBattle] Если свои текущие <color=#00ff9c>ОЗ</color> ниже 50%, то все монеты этого навыка становятся <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечными</link></u></color>\n[WhenUse] Сила монет +1 против целей с 6 и более <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>\n[WhenUse] Если счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> равен 10 и более, то тратит 10 его единиц, чтобы получить +1 к Силе монет\n[DefeatDuel] Не может Оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Повышает счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> цели на 2"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> на 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Мы должны пожрать всё это!",
+          "desc": "[StartBattle] Если свои текущие <color=#00ff9c>ОЗ</color> ниже 50%, то все монеты этого навыка становятся <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечными</link></u></color>\n[WhenUse] Сила монет +1 против целей с 6 и более <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>\n[WhenUse] Если счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> равен 10 и более, то тратит 10 его единиц, чтобы получить +1 к Силе монет\n\n[WhenUse] Для первых трёх монет:\n- [UnBrokenCoinOnSucceedAttack] Тратит до 5 единиц счётчика своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color>, чтобы нанести дополнительный Рубящий урон в размере (Потраченный счётчик × 3)% от итогового урона этой монеты (До 15%) и восстановить себе (Потраченный счётчик)% <color=#00ff9c>ОЗ</color>\n\n[WinDuel] Повышает счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> <nobr>на 10</nobr>\n[DefeatDuel] Наносит на 80% меньше урона и не может Оглушить цель",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> на 3"
+                },
+                {
+                  "desc": ""
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>"
+                },
+                {
+                  "desc": ""
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>"
+                },
+                {
+                  "desc": ""
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Наносит 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Активирует <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> цели и понижает его счётчик на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Мы не должны пока быть преданы земле!",
+          "desc": "[DuelCounter]\n[WhenUse] Итоговая сила +1 за каждые 5 единиц счётчика своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> (До 3)\n[WhenUse] Сила монет +1 против целей с 6 и более <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> на 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRouge\">Пульсации</link></u></color> на 2"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Мольба к голосу",
+          "desc": "<b><sprite name=\"SupportAlly\"><color=#f8c200><u><link=\"SupportEnemy\">Двойственный</link></u></color> навык</b>\n\n※ (<sprite name=\"SupportAlly\">) Нацеливается на <b>Багряного бога 【Зрелость】</b>\n\n[CantDuel]\n[CantChangeTarget]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[EndCoin] Восстанавливает цели 20 <color=#80c9ff>СД</color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

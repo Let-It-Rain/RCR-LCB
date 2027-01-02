@@ -1,0 +1,249 @@
+{
+  "dataList": [
+    {
+      "id": 112701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Больше никаких тестов",
+          "desc": "[WhenUse] Получает 3 <sprite name=\"HitDamageUp\"><color=#f8c200><u><link=\"HitDamageUp\"><noparse>Повышения Дробящего урона</noparse></link></u></color> на следующий ход\n[WhenUse] Если на цели 3 и более <sprite name=\"MiddleFingerBook\"><color=#e30000><u><link=\"MiddleFingerBook\"><noparse>Метки воздаяния</noparse></link></u></color>, все монеты становятся <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\"><noparse>Вечными</noparse></link></u></color>",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\"><noparse>Понос</noparse></link></u></color> на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 112702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Обещанные страдания",
+          "desc": "Нацеливается на противников с наибольшим количеством <sprite name=\"MiddleFingerBook\"><color=#e30000><u><link=\"MiddleFingerBook\"><noparse>Меток воздаяния</noparse></link></u></color>\n[WhenUse] Если на цели 3 и более <sprite name=\"MiddleFingerBook\"><color=#e30000><u><link=\"MiddleFingerBook\"><noparse>Метки воздаяния</noparse></link></u></color>, все монеты становятся <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\"><noparse>Вечными</noparse></link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\"><noparse>Уязвимость</noparse></link></u></color> на этот и следующий ход"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\"><noparse>Уязвимость</noparse></link></u></color> на этот и следующий ход"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит (Количество <sprite name=\"MiddleFingerBook\"><color=#e30000><u><link=\"MiddleFingerBook\"><noparse>Меток воздаяния</noparse></link></u></color> на цели × 3) Дробящего урона"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Снимает все <sprite name=\"MiddleFingerBook\"><color=#e30000><u><link=\"MiddleFingerBook\"><noparse>Метки воздаяния</noparse></link></u></color> с цели"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 112703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Довольно игр",
+          "desc": "[StartBattle] Все союзники восстанавливают 10 <color=#00BFFF>IQ</color>\n[EndBattle] Союзники в панике выходят из неё в следующем ходе и сбрасывают свою <color=#00BFFF>IQ</color> до 0\n[EndBattle] Даёт 1 <sprite name=\"HitResultUp\"><color=#f8c200><u><link=\"HitResultUp\"><noparse>Повышение силы Дробящих атак</noparse></link></u></color> себе и всем союзникам на следующий ход",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 112704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ПОЛНОЕ И ТОТАЛЬНОЕ УНИЧТОЖЕНИЕ!!!!",
+          "desc": "Можно столкнуться независимо от скорости\nЕсли на основной цели 5 и более <sprite name=\"MiddleFingerBook\"><color=#e30000><u><link=\"MiddleFingerBook\"><noparse>Меткок воздаяния</noparse></link></u></color>, Итоговая сила повышается на 5\n[EndSkill] Снимает все <sprite name=\"MiddleFingerBook\"><color=#e30000><u><link=\"MiddleFingerBook\"><noparse>Метки воздаяния</noparse></link></u></color> с противников, по которым попал этой атакой",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\"><noparse>Вечная монета</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит (Количество <sprite name=\"MiddleFingerBook\"><color=#e30000><u><link=\"MiddleFingerBook\"><noparse>Меток воздаяния</noparse></link></u></color> на цели × 10) Дробящего урона"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 112601,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Первый удар",
+          "desc": "[WhenUse] Сила в столкновении +1 против целей с 5 и более <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнкой</noparse></link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 112602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Пробить насквозь",
+          "desc": "[WhenUse] Сила в столкновении +1 против целей с 5 и более <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнкой</noparse></link></u></color>\n[WhenUse] Получает 3 <sprite name=\"LegStrength\"><color=#f8c200><u><link=\"LegStrength\"><noparse>Стремительности</noparse></link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color> на 2"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Если на цель наложен <sprite name=\"BurstAgility\"><color=#e30000><u><link=\"BurstAgility\"><noparse>Метка фурри 【Скоротечность】</noparse></link></u></color>, получает 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\"><noparse>Спешку</noparse></link></u></color> на следующий ход"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 112603,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Гравировочный удар",
+          "desc": "[WhenUse] Сила монет +1 против целей с 5 и более <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнкой</noparse></link></u></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Накладывает <sprite name=\"BurstAgility\"><color=#e30000><u><link=\"BurstAgility\"><noparse>Метка фурри 【Скоротечность】</noparse></link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 112604,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Исписанный проклятиями клинок - Мгновение",
+          "desc": "Нацеливается на противников с наложенным <sprite name=\"BurstAgility\"><color=#e30000><u><link=\"BurstAgility\"><noparse>Смертным ритуалом 【Скоротечность】</noparse></link></u></color>\nНаносит на 15% больше урона за каждые 2 единицы разницы в скорости с более медленной целью (До 60%)\n[WhenUse] Сила монет +1 за каждые 5 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color> на цели (До 2)\n[WhenUse] Базовая сила +1 за каждые 2 единицы счётчика <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color> цели (До 3)\n[EnemyKill] Если скорость 10 и выше, вновь использует атаку на случайном противнике (Один раз за ход)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\"><noparse>Вечная монета</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color> на 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\"><noparse>Вечная монета</noparse></link></u></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 5 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\"><noparse>Вечная монета</noparse></link></u></color>"
+                },
+                {
+                  "desc": "Если на цель наложен <sprite name=\"BurstAgility\"><color=#e30000><u><link=\"BurstAgility\"><noparse>Метка фурри 【Скоротечность】</noparse></link></u></color>, на 50% больше урона"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Наносит 5 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 112605,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Проклятие",
+          "desc": "[DuelCounter]\n[WhenUse] Если на цель наложен <sprite name=\"BurstAgility\"><color=#e30000><u><link=\"BurstAgility\"><noparse>Метка фурри 【Скоротечность】</noparse></link></u></color>, повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color> ещё на 1 монетами этого навыка",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color> на 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color> на 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color> на 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

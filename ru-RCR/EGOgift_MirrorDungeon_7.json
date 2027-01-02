@@ -1,0 +1,670 @@
+{
+  "dataList": [
+    {
+      "name": "Тем, кто любит фистинг",
+      "desc": "Если союзник имеет менее 30% <color=#ADFF2F>ХП</color> при получении удара, этот союзник восстанавливает 80% <color=#ADFF2F>ХП</color>, а остальные союзники восстанавливают 40% <color=#ADFF2F>ХП</color> на следующий ход (Один раз за столкновение).\n- Избыточное лечение сверх максимального <color=#ADFF2F>ХП</color> применяется как щит.\n- Если союзник восстановил 50+ <color=#ADFF2F>ХП</color> благодаря указанному эффекту, он получает 3 [AttackUp] И 3 [DefenseDown].",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Хилит <color=#ADFF2F>ХП</color>",
+          "id": ""
+        }
+      ],
+      "id": "9209"
+    },
+    {
+      "name": "Кувалда Навального",
+      "desc": "[Эффекты применяются только к #4 Развёрнутой Айдишке]\n\nЕсли у этого юнита есть 2+ дробящих навыка, он получает 1 [ParryingResultUp] В начале хода.",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Получает [ParryingResultUp]",
+          "id": ""
+        }
+      ],
+      "id": "9210"
+    },
+    {
+      "name": "Кувалда Навального+",
+      "desc": "[Эффекты применяются только к #4 Развёрнутой Айдишке]\n\nЕсли у этого юнита есть 2+ дробящих навыка, он получает <style=\"upgradeHighlight\">2</style> [ParryingResultUp] В начале хода.",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Получает [ParryingResultUp]",
+          "id": ""
+        }
+      ],
+      "id": "19210"
+    },
+    {
+      "name": "Кувалда Навального++",
+      "desc": "[Эффекты применяются только к #4 и <style=\"upgradeHighlight\">#5</style> Развёрнутой Айдишке]\n\nЕсли у этого юнита есть 2+ дробящих навыка, он получает <style=\"upgradeHighlight\">2</style> [ParryingResultUp] В начале хода.",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Получает [ParryingResultUp]",
+          "id": ""
+        }
+      ],
+      "id": "29210"
+    },
+    {
+      "name": "Спизженный выпуск Playboy",
+      "desc": "Начало хода: получает 1 [HitResultUp]\n\nНачало боя: получает 1 [HitDamageUp], если активирован резонанс зависти\n\nНачало столкновения: если на поле боя 4 или более Айдишек из Среднего, применяет [RetaliationBook] К случайному противнику",
+      "simpleDesc": [
+        {
+          "simpleDesc": "",
+          "id": ""
+        }
+      ],
+      "id": "9220"
+    },
+    {
+      "name": "Разогретый Паяльник",
+      "desc": "При попадании навыком зависти или контратакой накладывает +1 счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> или +1 счётчик <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> (3 раза за ход).\n\nКогда счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> у врага падает ниже 1 во время боя, вместо этого уменьшает счётчик <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color>, если у этого врага есть 2+ счётчика <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> (3 раза за ход).",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Наносит Bleed Счётчик и счётчика изжоги",
+          "id": ""
+        },
+        {
+          "simpleDesc": "Reduce счётчика изжоги",
+          "id": ""
+        }
+      ],
+      "id": "9221"
+    },
+    {
+      "name": "Всё или иди нахуй",
+      "desc": "Рандомный шанс на то, что самый левый на панели скиллов Э.Г.О скилл нанесёт 0.5х или 1.5х урона (Один раз за ход)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Э.Г.О Скиллы наносят больше(или меньше) урона",
+          "id": ""
+        }
+      ],
+      "id": "9207"
+    },
+    {
+      "name": "Каракули аутиста",
+      "desc": "Начало хода: При 7+ Абсолютного Резонанса, все союзники получают +5 к финальной силе до конца хода (Один раз за бой)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Получает Финальная сила",
+          "id": ""
+        }
+      ],
+      "id": "9208"
+    },
+    {
+      "name": "Облака над чёрнобылем",
+      "desc": "Начало хода: Если общая сумма силы и счётчика <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> на всех врагах равна +30, получает следующие эффекты:\n\n- Скиллы которые наносят сила или счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>: Финальная сила +1 (Учитывает 'уникальную депрессию';не учитывает Э.Г.О скиллы)\n\n- Когда 6 или более Айдишек на поля боя умеют наносить <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессию</noparse></link></u></color> своими базовыми скиллами, то скиллы, наносящие сила или счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> наносят на 20% больше урона (включая 'Уникальную депрессию' и Айдишек в запасе; исключение - Э.Г.О скиллы)\n · Если цель имеет -45 <color=#00BFFF>IQ</color>, +10% урона\n\n- Когда 10 или более Айдишек на поля боя умеют наносить <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессию</noparse></link></u></color> своими базовыми скиллами, скиллы с положительными монетами, наносящие сила или счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> также получают +1 к Силе Монет (считается 'Уникальная депрессия' и Айдишки в запасе; исключение - Э.Г.О скиллы)\n · Скиллы с отрицательными монетами: Вместо получения силы монет, получают Базовую силу +(4 / число монет) (мин. 1; округл. вниз)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Sinking Skills получает Финальная сила",
+          "id": ""
+        },
+        {
+          "simpleDesc": "Sinking Скиллы наносят больше урона",
+          "id": ""
+        },
+        {
+          "simpleDesc": "Sinking Skills получает Coin/Базовая сила",
+          "id": ""
+        }
+      ],
+      "id": "9211"
+    },
+    {
+      "name": "Это я его так членом проткнул",
+      "desc": "Активируется, когда на поле боя есть 3+ Айдишки фракции Пекод (ВДВ) (учитываются юниты в запасе)\n\nПри ударе атакующим скиллом, наносящим <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color>: 50% шанса получить 3 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> или +2 счётчика <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> (3 раза за ход для каждого персонажа)\n\nПри Раскумаре: шанс 80% не потратить счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> (Один раз за ход для каждой Айдишки; включая Э.Г.О и каунтер скиллы)\nПри Раскумаре с выпавшим орлом: Наносит +1 доп. негативный эффект этой монетой(Один раз за ход для каждой Айдишки; включая каунтеры, исключая Э.Г.О скиллы)\n\n[Эффект активируется для #1 выбранной Айдишки] Если цель была убита, Айдишки фракции Пекод(ВДВ) получают 1 [PenetrateResultUp], 1 [Protection], и 1 [CriticalDamageUp] каждый ход до конца битвы (макс. 3 раза за битву)\n\nЕсли Пекод-Айдишка наносит урон, хилит 7 <color=#00BFFF>IQ</color> для Пекод-Айдишки с самым ранным порядком расстановки(Один раз за скилл)\nКогда союзник убивает врага, хилит 15 <color=#00BFFF>IQ</color> для Пекод-Айдишки с самым ранным порядком расстановки если эта Айдишка потеряла <color=#00BFFF>IQ</color>",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Получает Poise",
+          "id": ""
+        },
+        {
+          "simpleDesc": "On Crit: Chance to notтеряет Poise Счётчик. Increase the amount of negative effect inflicted",
+          "id": ""
+        },
+        {
+          "simpleDesc": "Получает Haste, повышения Уровня сваги, Damage Up",
+          "id": ""
+        },
+        {
+          "simpleDesc": "Хилит <color=#00BFFF>IQ</color>",
+          "id": ""
+        }
+      ],
+      "id": "9212"
+    },
+    {
+      "name": "Во все щели ебал",
+      "desc": "Все союзники-кровожады: Базовая Сила монет +1 для скиллов, наносят +([BloodDinner_Accumulation] / 10)% урона скилла\n\nКонец хода: Среди всех союзников с <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупом</noparse></link></u></color>, 2 союзника с наименьшим <color=#ADFF2F>ХП</color> хиллят 5% <color=#ADFF2F>ХП</color> и получают 10 [SwirlingBloodPersonality] В начале следующего хода\n\nПри убийстве врага, увеличивает [BloodDinner] На (макс. <color=#ADFF2F>ХП</color> ядра цели / 10) (макс. 50)\n\nКонец хода: Если в этом ходу умер союзник, все союзники получают 2 [Enhancement] На следующий ход\n\nВ боях, где враги выходят из запаса: Когда на поле выходят новые враги, наносит 5 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> и +3 счётчика <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на врагов в начале хода.\nЕсли у вас нет <Кровожадов> среди Айдишек: Когда новые враги выходят на поле боя, дважды активирует <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> на всех врагах и снижает его счётчик на 2",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Получает Base Skill Coin Power",
+          "id": ""
+        },
+        {
+          "simpleDesc": "Хилит <color=#ADFF2F>ХП</color> и получает [SwirlingBloodPersonality]",
+          "id": ""
+        },
+        {
+          "simpleDesc": "Получает повышения силы атаки",
+          "id": ""
+        },
+        {
+          "simpleDesc": "Наносит Bleed силу и Счётчик",
+          "id": ""
+        }
+      ],
+      "id": "9213"
+    },
+    {
+      "name": "РАСКАЛЁННАЯ МАТЬ ЕГО КУВАЛДА",
+      "desc": "Если враг имел [VibrationIgnition], активируются следующие эффекты:\n- При ударе базовым скиллом, наносит 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжогу</noparse></link></u></color> (3 раза за скилл)\n- При ударе базовиыми скиллами, если цель имела 15+ [VibrationIgnition], наносит +1 счётчик <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> (2 раза за скилл)\n- За каждые 3 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color>, +1% к повышаемому порогу стаггера, происходящим при <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\"><noparse>Тряске сучки</noparse></link></u></color> (макс. 15%)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Наносит Burn",
+          "id": ""
+        },
+        {
+          "simpleDesc": "Tremor Burst increases Stagger threshold further",
+          "id": ""
+        }
+      ],
+      "id": "9214"
+    },
+    {
+      "name": "Галстук рандомного еврея",
+      "desc": "3-й скилл, который наносит силу, счётчик, или уникальную <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжогу</noparse></link></u></color>: Сила в столкновении +2 и +30% урона",
+      "simpleDesc": [
+        {
+          "simpleDesc": "получает Силу клеша и наносит больше урона",
+          "id": ""
+        }
+      ],
+      "id": "9215"
+    },
+    {
+      "name": "Куртка КФС стримера",
+      "desc": "Начало хода: Этот гифт активируется, если 5 или более Айдишек умеют наносить <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжогу</noparse></link></u></color>. (Исключая Э.Г.О скиллы и юнитов из запаса)\n\nАйдишки Южной Секции Любителей KFC: Сила монет базовых скиллов +2 (Скиллы с отриц. монетами получают +(8 / число монет) (мин. 1; округл. вниз))\n\nНЕ 3-е скиллы (включая Э.Г.О скиллы) которые наносят любую <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжогу</noparse></link></u></color>, наносят +20% урона\n\n3-й скилл, наносящий любую <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжогу</noparse></link></u></color>, получает +1 к Силе Монет (Скиллы с отриц. монетами получают базовую силу, равную +(4 / число монет) (мин. 1; округл. вниз)) и наносит +30% урона\n- Айдишки наносят на +5% урона за каждую Айдишку из той же фракции (макс. 20%; включая юнитов из запаса)\n\nКонец хода: 2 союзника с наименьшим <color=#00BFFF>IQ</color> хиллят 8 <color=#00BFFF>IQ</color>\n- Если эти Айдишки имеют 0 или менее <color=#00BFFF>IQ</color>, вместо этого хилит 13 <color=#00BFFF>IQ</color>",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Получает Skill Power и наносит больше урона",
+          "id": ""
+        }
+      ],
+      "id": "9216"
+    },
+    {
+      "name": "Флешка с гей порно",
+      "desc": "Конец хода: Если [IndexPrescriptTargetToEnemy] Убита, то Айдишка, которая убила [IndexPrescriptTargetToEnemy], получает 1 [AzureResultUp] на следующий ход; наносит +3 счётчика <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> случайному выжившему врагу (Один раз за ход)\n- Если юнит, который убил [IndexPrescriptTargetToEnemy] Из фракции Ватников, получает 1 [Enhancement] вместо [AzureResultUp] на следующий ход (Один раз за ход)\n\nКонец хода: юниты из фракции Индексов получают (стак <sprite name=\"KarmaOfIndexAlly\"><color=#e30000><u><link=\"KarmaOfIndexAlly\"><noparse>Несварениях</noparse></link></u></color> на себе)% урона по <color=#ADFF2F>ХП</color>.\n(От этого эффекта нельзя получить стаггер; Этот эффект не может понизить <color=#ADFF2F>ХП</color> ниже 20%)\nЗатем, Айдишки, получившие урон от эффекта выше, получают (Стак <sprite name=\"KarmaOfIndexAlly\"><color=#e30000><u><link=\"KarmaOfIndexAlly\"><noparse>Милостей предписания</noparse></link></u></color> на себе / 5) [ResultEnhancement] На следующий ход (макс. 2)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Получает Gloom Power Up. The Index Айдишки получает повышения силы атаки вместо этого",
+          "id": ""
+        },
+        {
+          "simpleDesc": "The Index Айдишки получает урона и получает Power Up на следующий ход",
+          "id": ""
+        }
+      ],
+      "id": "9217"
+    },
+    {
+      "name": "Бро\nСъешь свою мать и т.д.",
+      "desc": "Айдишки, которые нанесли любую <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессию</noparse></link></u></color>, получают 3 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> или +2 счётчика <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> в начале хода (Один раз за ход на Айдишку)\n\nВо время битвы, если Айдишка получила <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумар</noparse></link></u></color> более 3-х раз из-за вышеописанного эффекта, начиная со следующего хода, этот юнит наносит +30% урона при Раскумаре",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Получает Poise силу и Счётчик",
+          "id": ""
+        },
+        {
+          "simpleDesc": "наносит больше Damage при Раскумаре",
+          "id": ""
+        }
+      ],
+      "id": "9218"
+    },
+    {
+      "name": "Мультидрочер2000",
+      "desc": "Когда скиллы одинакового типа урона атакуют врага 12 раз, враг получает +0.1 к снижению сопротивления против этого типа атаки (Максимум на одном враге/часте тела может быть +0.3 к снижению; этот эффект не может понизить сопротивление дальше 2.0)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Target becomes more vulnerable to an Attack Type",
+          "id": ""
+        }
+      ],
+      "id": "9219"
+    },
+    {
+      "name": "Мультидрочер2000+",
+      "desc": "Когда скиллы одинакового типа урона атакуют врага 9 раз, враг получает +0.1 к снижению сопротивления против этого типа атаки (Максимум на одном враге/часте тела может быть +0.3 к снижению; этот эффект не может понизить сопротивление дальше 2.0)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Target becomes more vulnerable to an Attack Type",
+          "id": ""
+        }
+      ],
+      "id": "19219"
+    },
+    {
+      "name": "Мультидрочер2000++",
+      "desc": "Когда скиллы одинакового типа урона атакуют врага 6 раз, враг получает +0.1 к снижению сопротивления против этого типа атаки (Максимум на одном враге/часте тела может быть +0.3 к снижению; этот эффект не может понизить сопротивление дальше 2.0)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Target becomes more vulnerable to an Attack Type",
+          "id": ""
+        }
+      ],
+      "id": "29219"
+    },
+    {
+      "name": "А где гитлер",
+      "desc": "При нанесении урона положительными монетами против врагов с 15+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>, хилит 3 <color=#00BFFF>IQ</color> (Один раз за ход для каждой Айдишки)\n- Если вышесказанная Айдишка или враг имели 3+ негативных эффекта, вместо этого хилит 8 <color=#00BFFF>IQ</color>",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Хилит <color=#00BFFF>IQ</color>",
+          "id": ""
+        }
+      ],
+      "id": "9222"
+    },
+    {
+      "name": "Совместное фото Эпштейна и Путина",
+      "desc": "Все Айдишки фракции художников получают [Inspire]\n\nЕсли Айдишка фракции художников с [Inspire] Ударяет врага скиллом с грехом похоти или скиллом с рассекающим типом урона, наносит [ObjectOfExploration] на врага на следующий ход\n- Если враг уже имел [ObjectOfExploration], заменяет [ObjectOfExploration] На [PaintingMaterial]\n\nЕсли Айдишка фракции художников с [Inspire] Убивает врага, который имел [PaintingMaterial], эта Айдишка получает 1 [PlusCoinValueUp] на следующий ход (Один раз за ход)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Наносит [ObjectOfExploration]",
+          "id": ""
+        },
+        {
+          "simpleDesc": "Получает [PlusCoinValueUp]",
+          "id": ""
+        }
+      ],
+      "id": "9223"
+    },
+    {
+      "name": "Семейное фото Романовых",
+      "desc": "Все Айдишки фракции художников получают [Inspire]\n\nЕсли Айдишка фракции художников с [Inspire] Ударяет врага скиллом, наносит [ObjectOfExploration] на врага\n- Если враг уже имел [ObjectOfExploration], заменяет [ObjectOfExploration] На [PaintingMaterial]\n\nЕсли Айдишка фракции художников с [Inspire] Убивает врага, который имел [PaintingMaterial], эта Айдишка теряет [Inspire] и получает [GreatAesthetics]",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Получает [Inspire]",
+          "id": ""
+        },
+        {
+          "simpleDesc": "Наносит [ObjectOfExploration]",
+          "id": ""
+        },
+        {
+          "simpleDesc": "Получает [GreatAesthetics]",
+          "id": ""
+        }
+      ],
+      "id": "9224"
+    },
+    {
+      "name": "МОЯ СПЕРМА",
+      "desc": "Союзники, использующие защитный скилл, наносят +10% урона 3-м скиллом на следующий ход (Один раз за ход)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Skill 3 deals more урона",
+          "id": ""
+        }
+      ],
+      "id": "9225"
+    },
+    {
+      "name": "МОЯ СПЕРМА+",
+      "desc": "Союзники, использующие защитный скилл, наносят +15% урона 3-м скиллом на следующий ход (Один раз за ход)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Skill 3 deals more урона",
+          "id": ""
+        }
+      ],
+      "id": "19225"
+    },
+    {
+      "name": "МОЯ СПЕРМА++",
+      "desc": "Союзники, использующие защитный скилл, наносят +20% урона 3-м скиллом на следующий ход (Один раз за ход)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Skill 3 deals more урона",
+          "id": ""
+        }
+      ],
+      "id": "29225"
+    },
+    {
+      "name": "Турник для качков",
+      "desc": "Начало хода: Союзники с щитом получают 1 <sprite name=\"CriticalDamageUp\"><color=#f8c200><u><link=\"CriticalDamageUp\"><noparse>Пoвышение урона раскумара</noparse></link></u></color>\nПри раскумаре скиллом союзника, этот союзник получает щит, равный (<sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумару</noparse></link></u></color> / 5) на следующий ход (макс. 15)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Получает [CriticalDamageUp]",
+          "id": ""
+        },
+        {
+          "simpleDesc": "Получает Shield",
+          "id": ""
+        }
+      ],
+      "id": "9226"
+    },
+    {
+      "name": "Кирдык бомжам",
+      "desc": "Этот Э.Г.О гифт меняется после 6 побед в боях\n{0}\n\nВсе союзники получают +20% урона, Сила в столкновении -1",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Получает more урона итеряет Сила клеша",
+          "id": ""
+        }
+      ],
+      "id": "9227"
+    },
+    {
+      "name": "Кирдык вам всем",
+      "desc": "Все союзники наносят +25% урона",
+      "simpleDesc": [
+        {
+          "simpleDesc": "наносит больше урона",
+          "id": ""
+        }
+      ],
+      "id": "9228"
+    },
+    {
+      "name": "Обкончанная перчатка",
+      "desc": "Этот Э.Г.О гифт меняется после 6 побед в боях\n{0}\n\nМин & макс. скорость -5 для всех союзников (Эффект не понижает скорость ниже 1)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Reduce Speed",
+          "id": ""
+        }
+      ],
+      "id": "9229"
+    },
+    {
+      "name": "Обоссанная перчатка",
+      "desc": "Мин & Макс скорость +3 для всех союзников\nФинальная сила +2 когда используется скилл против более медленного врага с разницой в скороси в 4 или более \nПри ударе врага, наносит 1 Понос на следующий ход (4 раза за ход)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Получает Speed и Финальная сила",
+          "id": ""
+        }
+      ],
+      "id": "9230"
+    },
+    {
+      "name": "Записки... писки",
+      "desc": "Этот Э.Г.О гифт меняется после 6 побед в боях\n{0}\n\nНачало хода: Случайно юнит, который не был в стаггере - Уходит в стаггер",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Gets Похмельцо",
+          "id": ""
+        }
+      ],
+      "id": "9231"
+    },
+    {
+      "name": "Квитанции о налоговых задолженностях",
+      "desc": "Когда Айдишка была застагеренна из-за полученного урона - Восстанавливается от стаггера; Потом получает щит, равный 50% от макс. <color=#ADFF2F>ХП</color> и удаляет с себя 1 удаляемый негативный эффект(исключегие - Скриптованные стаггеры, 2 раза за битву)\n\nПолучает 20 Кумара на следующий ход после активации этого гифта(Один раз за ход)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "выходит из стаггера; Убирает negative effect",
+          "id": ""
+        }
+      ],
+      "id": "9232"
+    },
+    {
+      "name": "Траходром для чихуахуа",
+      "desc": "Умножает Блестяшке)) на 1.5 после зачистки этажа.\n\n- Наносит +0.5% урона за каждый Э.Г.О гифт. (Текущее: +{0}%; максимум 100%)\n- Начало хода: получает 1 [Enhancement] За каждые 20 подарков Э.Г.О. (Текущий стак: {1}; максимум 10)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "наносит больше урона",
+          "id": ""
+        },
+        {
+          "simpleDesc": "Получает [Enhancement]",
+          "id": ""
+        }
+      ],
+      "id": "9242"
+    },
+    {
+      "name": "Глаз Ктулху",
+      "desc": "[Эффекты применяются только к #1 Айдишке]\n- При клеше, получает 1 [LookingFutureMirror] С каждым столкновением. Накладывает 2 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> и <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> на цель (10 раз за скилл)\n- При победе в клеше, активирует <sprite name=\"Switch_Vibration\"><color=#9f6a3a><u><link=\"Switch_Vibration\"><noparse>Преобразование тряски</noparse></link></u></color> в <sprite name=\"VibrationIgnition\"><color=#e30000><u><link=\"VibrationIgnition\"><noparse>Тряску - Метеоризм</noparse></link></u></color> и активирует <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\"><noparse>Потрясение сучки</noparse></link></u></color> на основной цели. Цель теряет 1 счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color>\n- При попадании скиллом, если цель оглушена, наносит +30% урона\n- При раскумаре <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\"><noparse>Трясёт сучку</noparse></link></u></color>. Цель теряет 1 счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> (2 раза за скилл)",
+      "simpleDesc": [
+        {
+          "id": ""
+        }
+      ],
+      "id": "9256"
+    },
+    {
+      "name": "Это же оружие чёрной тишины из либрари оф руина",
+      "desc": "В столкновении получает Силу столкновения +1 за каждые 30 (<sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> на цели + <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> на себе) (макс. 5)\n\nНаносит +25% урона <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\"><noparse>Вечными монетами</noparse></link></u></color>\nПолучает -25% урона от <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\"><noparse>Вечных монет</noparse></link></u></color>\n\n[Эксклюзивный эффект фракции Ватников (Индексов)]\n- При первом входе в битву получает 6 <sprite name=\"BlessingOfIndexPrescriptAlly\"><color=#f8c200><u><link=\"BlessingOfIndexPrescriptAlly\"><noparse>Богословений предписания</noparse></link></u></color>\n· Если юнит - Айдишка, которая может получить <sprite name=\"UnlockBuff_Base\"><color=#f8c200><u><link=\"UnlockBuff_Base\"><noparse>Анлок</noparse></link></u></color>, также получает <sprite name=\"UnlockBuffAlly_2\"><color=#f8c200><u><link=\"UnlockBuffAlly_2\"><noparse>2-й Анлок</noparse></link></u></color>\n- Наносит +50% урона по <sprite name=\"IndexPrescriptTargetToEnemy\"><color=#e30000><u><link=\"IndexPrescriptTargetToEnemy\"><noparse>Целям предписания</noparse></link></u></color>",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Allies получает a significant amount of Coin Power или Финальная сила",
+          "id": ""
+        },
+        {
+          "simpleDesc": "получает Силу клеша based on the sum of Sinking на цели и Poise на себе",
+          "id": ""
+        },
+        {
+          "simpleDesc": "Наносит +25% урона with Unbreakable Coins",
+          "id": ""
+        },
+        {
+          "simpleDesc": "Наносит +50% урона against The Prescript's Target",
+          "id": ""
+        }
+      ],
+      "id": "9257"
+    },
+    {
+      "name": "Список разыскиваемых Интерполом ",
+      "desc": "Начало битвы: Все союзники получают 50 щита за каждого союзного юнита фракции МГЕ Братьев на поле (за исключением Айдишек в резерве; щит, полученный от этого эффекта, не исчезает в конце хода)\n\nПри конце атаки базовыми скиллами греха зависти или дробящих базовых скиллов юнитами фракции МГЕ Братьев: восстанавливают 10% от нанесённого скиллом урона\n- Если этот эффект срабатывает от скилла контратаки, восстанавливает 20% от нанесённого навыком урона вместо этого\n- Избыточное лечение <color=#ADFF2F>ХП</color> превращается в щит (щит, полученный от этого эффекта, не исчезает в конце хода)\n\nНачало хода: союзные юниты фракции МГЕ Братья получают Уровень сваги на этот ход в зависимости от кол-ва экипированных защитных скиллов на панели выбора скиллов (максимум 12 уровней сваги)\n- Если экипировано 6+ защитных навыков, наносит +30% урона базовыми навыками зависти\n- Наносит дополнительные +10% урона за каждый экипированный защитный скилл на панели выбора скиллов больше 6 (максимум 60%)",
+      "simpleDesc": [
+        {
+          "id": ""
+        }
+      ],
+      "id": "9258"
+    },
+    {
+      "name": "Сгнивший бургер в коробочке",
+      "desc": "Когда Айдишки фракции Третьего Рейха используют базовые скиллы, применяются следующие эффекты в зависимости от количества типов негативных эффектов на цели:\n- 2+: Сила столкновения +2\n- 4+: +15% наносимого урона\n- 6+: Наносит на +1 больше к силе и счётчику негативных статуса через эффекты монет\n- 7+: Базовая сила +2\n- 8+: наносит +35% урона",
+      "simpleDesc": [
+        {
+          "id": ""
+        }
+      ],
+      "id": "9259"
+    },
+    {
+      "name": "Протухшая ампула с героином",
+      "desc": "[Эффекты применяются для #1 Айдишки по счёту в команде]\nНачало боя: Получает 1 [KAmpouleMirror]",
+      "simpleDesc": [
+        {
+          "id": ""
+        }
+      ],
+      "id": "9250"
+    },
+    {
+      "name": "Еврейская надежда не сгореть",
+      "desc": "Макс. сила <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> +30\r\n \r\nПри победе в клеше против врага с <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжогой</noparse></link></u></color>, активирует <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжогу</noparse></link></u></color> на враге и уменьшает её счётчик на 1 (Один раз за айдишку)\r\n\r\nПри использовании скилла против врага с <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжогой</noparse></link></u></color>, этот союзник получает Уровень сваги, равный (Сила <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> на главной цели / 10) (макс. 8)",
+      "simpleDesc": [
+        {
+          "id": ""
+        }
+      ],
+      "id": "9251"
+    },
+    {
+      "name": "Хлеб и Ключ",
+      "desc": "Айдишки Фанатики Н-Корп: Базовые скиллы получают Базовую силу +3\n\nКогда Айдишка фракции Фанатик Н-Корп получает [AssemblePersonality], все Айдишки фракции Фанатик Н-Корп получают такой же стак [AssemblePersonality] (Один раз за ход, включая первого юнита)\n- Если был А-резон. Похотьи, утраивает полученный стак\n\nНачало битвы: Наносит 2 [NailPersonality] На всех врагов\n\nКогда Айдишка фракции Фанатик Н-Корп использует базовый скилл для столкновения против цели, у которой был [NailPersonality], накладывает 3 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> (Один раз за скилл)\n\nАйдишки фракции Фанатиков Н-Корп наносят +100% урона базовыми скиллами по целям, у которых есть [NailPersonality]",
+      "simpleDesc": [
+        {
+          "id": ""
+        }
+      ],
+      "id": "9252"
+    },
+    {
+      "name": "Каруселька прямо на моём члене",
+      "desc": "Начало первого хода: Бой начинается с 300 <sprite name=\"BloodDinner\"><color=#9f6a3a><u><link=\"BloodDinner\"><noparse>Борща</noparse></link></u></color>\nУдваивает количество <sprite name=\"BloodDinner\"><color=#9f6a3a><u><link=\"BloodDinner\"><noparse>Борща</noparse></link></u></color>, увеличенное <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупом</noparse></link></u></color>\nПри использовании скилла, потребляющего <sprite name=\"BloodDinner\"><color=#9f6a3a><u><link=\"BloodDinner\"><noparse>Борщ</noparse></link></u></color>, в конце атаки дополнительно потребляет <sprite name=\"BloodDinner\"><color=#9f6a3a><u><link=\"BloodDinner\"><noparse>Борщец</noparse></link></u></color>, равный количеству потраченным скиллом\n\n[Только Айдишки Мочаленда]\nКогда Айдишка Мочаленда вступает в битву, Айдишка получает соответствующий эффект:\n- Менеджер ''Мочаленда'' Донбасс: Получает 15 [BloodArmorPersonalityFirst]\n- Давалка ''Мочаленда'' Родя Додеповна: Получает 15 [BloomingThornsRodionFirst]\n- Раб Божий ''Мочаленда'' Таракан: Получает 15 [BloodyHandGregFirst]\n- Слабейшая ''Мочаленда'' Пригожина: Получает 15 [BloodScissorPersonalityFirst]\n- Макан ''Мочаленда'' Мерседес: Получает 3 [BloodArmorMeursault] \n\n[Только для Менеджера ''Мочаленда'' Донбасс]\nЕё базовые навыки получают +1 к Финальной силе и наносят на 30% больше урона за каждую Айдишку Мочаленда в команде (макс. 4; макс. 120%; включая юнитов в бекапе; включая убитых юнитов; исключая юнитов вне бекапа)",
+      "simpleDesc": [
+        {
+          "id": ""
+        }
+      ],
+      "id": "9253"
+    },
+    {
+      "name": "Горохострел",
+      "desc": "Базовые скиллы, тратящие счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> или <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color>, наносят +20% урона (включая ''Уникальные соли''; исключая ''Уникальные соли'' (с фиксированной силой))\n\nПри трате счётчика <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряки</noparse></link></u></color> или <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color> с помощью Базовых скиллов, возвращает половину потраченного счётчика в конце скилла (минимум 1, округл. вниз; включая ''Уникальные соли'', исключая ''Уникальные соли'' (с фиксированной силой))",
+      "simpleDesc": [
+        {
+          "id": ""
+        }
+      ],
+      "id": "9254"
+    },
+    {
+      "name": "Мультивибратор",
+      "desc": "При победе в клеше с использованием Базового скилла, накладывающего на врага силу, счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> или ''Уникальную Тряску'', преобразует [FusionVibration] В случайную 'Уникальную Тряску'' из представленных ниже (Один раз за ход):\n- [VibrationIgnition]\n- [VibrationBleeding]\n- [VibrationEcho]\n- [VibrationCollapse]\n- [VibrationChainPersonality]",
+      "simpleDesc": [
+        {
+          "id": ""
+        }
+      ],
+      "id": "9255"
+    },
+    {
+      "name": "Комочек злости, гнева, и чутка моей смегмы",
+      "desc": "Все союзники получают +1 Уровень сваги и +1 Уровень жирности за каждого мёртвого союзника (макс. 10)\n\nЕсли Ремнант Дома Пидоров Р.Ё.Ш.У.находится в отряде, любые побеждённые Айдишки, кроме неё, не будут воскрешены после конца битвы (Стейджи боссов этажа и скрытые стейджи)\n\n[Эффект только на #1 Айдишку]\n\nНачало хода: если кроме этого юнита больше нет выживших союзников, получает [RedButterfly]\n\n[Эффекты действуют только на Ремнант Дома Пидоров Р.Ё.Ш.У]\n\nПри первом входе в битву, за каждого побеждённого союзника из Дома Пидоров, получает 5 [PhantomIncisionTotalID]\nЗа каждых 2 убитых союзников из Дома Пидоров: +1 Финальной силы, +1 Силы монет и +10% к урону (макс. 3 и 30% соответственно)\nЕсли кроме Ремнанта Дома Пидоров Р.Ё.Ш.У.нет живых союзников, получает +12 к баффу всех проверок скиллов в ивентах с выбором (скиллчек)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "Получает Уровень сваги и Уровень жирности",
+          "id": ""
+        },
+        {
+          "simpleDesc": "Получает [RedButterfly]",
+          "id": ""
+        },
+        {
+          "simpleDesc": "Получает [PhantomIncisionTotalID]",
+          "id": ""
+        },
+        {
+          "simpleDesc": "Получает Финальная сила, Coin Power, наносит больше урона",
+          "id": ""
+        }
+      ],
+      "id": "9273"
+    },
+    {
+      "name": "Связывающее меня и Гитлера лассо",
+      "desc": "При раскумаре против врага, наносит 1 [Binding] На следующий ход (2 раза за ход)\nПри ударе используя скилл против врага, который имел [Binding], получает 1  <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> (2 раза за ход за айдишку)\n\nНачало хода: Все враги, которые имели <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> получают [AttackDown], равный <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\"><noparse>Поносу</noparse></link></u></color> на себе (макс. 5)\n\nНачало хода: Если все враги (в Фокусированных битвах - Части тела) имели [Binding], все союзники получают 3 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color>",
+      "simpleDesc": [
+        {
+          "simpleDesc": "",
+          "id": ""
+        }
+      ],
+      "id": "9274"
+    },
+    {
+      "name": "Чемодан Зеленского",
+      "desc": "При нанесении урона скиллом, который наносит сила или счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>, наносит 1 [NailPersonality] (Один раз за скилл)\nКогда происходит [VibrationExplosion], если она имела [NailPersonality], наносит 1 [Binding] На следующий ход (3 раза за ход)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "",
+          "id": ""
+        }
+      ],
+      "id": "9275"
+    },
+    {
+      "name": "Забродившее винцо",
+      "desc": "[Эффекты для #1 айдишки в команде]\r\nКонец хода: Получает 2 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\"><noparse>Спешки</noparse></link></u></color> на следующий ход\r\nКогда скорость айдишки быстрее врага, наносит +3% урона за каждую единицу разницы в скорости (макс. 30%)\r\n\r\nКогда союзная айдишка получает [SupportProtect], эта айдишка получает 2 [AttackDmgUp] И 2 [Protection]",
+      "simpleDesc": [
+        {
+          "simpleDesc": "",
+          "id": ""
+        }
+      ],
+      "id": "9276"
+    },
+    {
+      "name": "Каждый раз когда я обнажал свой меч, то моя сила росла...",
+      "desc": "Если союзник не получал урона от врагов в этом ходу, он получает 1 [SlashDamageUp] На следующий ход\nКогда союзник получает урона от врага, он получает 4 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> и 1 [CriticalDamageUp] На этот и следующий ход (Один раз за ход за айдишку)\n- Если этот союзник был из фракции Родословной MTL, удваивает эффекты этого Э.Г.О гифта",
+      "simpleDesc": [
+        {
+          "simpleDesc": "",
+          "id": ""
+        }
+      ],
+      "id": "9277"
+    },
+    {
+      "name": "Разбившиеся яйца Джихуна",
+      "desc": "При ударе врага Режущим скиллом, наносит 1 [DefenseDown] На следующий ход (2 раза за скилл)\nЕсли союзник быстрее чем враг, союзник наносит +3% урона Базовыми скиллами за каждую единицу разницы в скорости (макс. 12%)\n- Если враг имел [Binding], удваивает вышеуказанный множитель и его макс. лимит",
+      "simpleDesc": [
+        {
+          "simpleDesc": "",
+          "id": ""
+        }
+      ],
+      "id": "9278"
+    },
+    {
+      "name": "Групповое харакири",
+      "desc": "Режущие скиллы наносят +1% урона за каждый <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумар</noparse></link></u></color> на себе (макс. 15%)",
+      "simpleDesc": [
+        {
+          "simpleDesc": "",
+          "id": ""
+        }
+      ],
+      "id": "9279"
+    },
+    {
+      "name": "Хуй Цзы: Искусство войны [本國劍譜]",
+      "desc": "Если враг имел 1.5 или больше уязвимости к Режущему урону, резист к режущему урону +0.3\nРежущие скиллы получают +2 к Уровню сваги\nКогда атакуются враги, которые слабы (резист выше 1.0; Резист от стаггера не считается) к Режущему урону, наносит + (5 + (резист к Режущему урону цели x 10))% урона (макс. 25%)\n\nРежущие скиллы наносят +1.5% урона за каждый <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумар</noparse></link></u></color> (макс. 30%)\n\nНачало хода: Активируется, когда на поле боя 3 или больше айдишек из Родословной MTL (Считаются только айдишки на поле боя при начале битвы)\nНачало столкновения: Накладывает 1 [BongukGiftEnhance] На союзных айдишек Родословной MTL которые используют скиллы Гордыни или Гнева\n\n1 S-Корп. Айдишка с самым ранним порядком расстановки считается за айдишку Родословной MTL и получает [BongukGiftEnhance] каждый ход",
+      "simpleDesc": [
+        {
+          "simpleDesc": "",
+          "id": ""
+        }
+      ],
+      "id": "9280"
+    },
+    {
+      "name": "Игры со свечой прямо перед глазами Филипа",
+      "desc": "Начало хода: Активируется при наличии 3-х айдишек фракции <noparse>Офиса даунов</noparse> (Айдишки в запасе считаются)\n\n1-й Ход: Накладывает 2 [DawnLight] На всех союзников\nНачало столкновения: Куколд офиса даунов Фембойчик хилит 10 <color=#00BFFF>IQ</color>, и входит в состояние ЭГО при 25+ <color=#00BFFF>IQ</color> вместо 40+ <color=#00BFFF>IQ</color>\n\n[Экслюзивный эффект для айдишек <noparse>Офиса даунов</noparse>]\nПри ударе базовыми скиллами, наносит 2 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> и 2 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> на цель (Один раз за скилл)\nАйдишки <noparse>Офиса даунов</noparse> считаются за \"Айдишки которые наносят <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжогу</noparse></link></u></color> и <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряску</noparse></link></u></color>\", а их базовые скиллы считаются за \"Скиллы, наносящие <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжогу</noparse></link></u></color> и <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряску</noparse></link></u></color>\"\n\nНачало битвы: Если Фанатка хардкора<noparse>офиса даунов</noparse> Эпштейн на поле боя, получает 1 [Firstlight] На себя",
+      "simpleDesc": [
+        {
+          "simpleDesc": "",
+          "id": ""
+        }
+      ],
+      "id": "9282"
+    },
+    {
+      "name": "Сигареты из тараканов",
+      "desc": "Этот гифт активируется при наличии 3-х и более айдишек \"Картеля\" (считаются только айдишки на поле)\nНачало хода: \"Картель\" Айдишка получает 1 [PlusCoinValueUp] И 2 [AttackDmgUp]\n\"Картель\" Айдишка получает 1 [AttackUp] За каждую айдишку \"Картеля\" на поле (макс. 4)\nНаносит +1% урона за каждый [VibrationIgnition] На цели (макс. 20%)\n- Скиллы, тратящие [Bullet], наносят дополнительно +1% урона (макс. 20%)\n- \"Картель\" Айдишки наносят дополнительно +1% урона (макс. 20%)\n\nЮниты, которые <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\"><noparse>Потрясли сучку</noparse></link></u></color> своими скиллами, получают 2 [AttackUp] На следующий ход (3 раза за ход)\n\nПри конце атаки 3-м скиллом Дом Пидоров: Венесуэлы Родя Додеповной, накладывает 1 [EvolvingManual] На Дом Пидоров: Лучмо Цыгана",
+      "simpleDesc": [
+        {
+          "simpleDesc": "",
+          "id": ""
+        }
+      ],
+      "id": "9283"
+    }
+  ]
+}

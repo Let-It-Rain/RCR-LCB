@@ -1,0 +1,682 @@
+{
+  "dataList": [
+    {
+      "name": "Тишина",
+      "desc": "При получении удара получает 3 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\"><noparse>Поноса</noparse></link></u></color> на следующий ход и наносит на 20% больше урона, когда использует тип урона, к которому цель \"Слаба\" или \"Фатальна\". (Один раз за ход)",
+      "id": "2010111"
+    },
+    {
+      "name": "Уголек",
+      "desc": "При победе в столкновении наносит <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжога</noparse></link></u></color>, равный (Число грехов в абсолютном Резонансе Гнева / 2). (Один раз  за навык)",
+      "id": "2010211"
+    },
+    {
+      "name": "Толь харыбан",
+      "desc": "В начале хода получает 3 <sprite name=\"HitTakeDamageDown\"><color=#f8c200><u><link=\"HitTakeDamageDown\"><noparse>Защищённости от Дробящего урона</noparse></link></u></color> и 3 <sprite name=\"AmberTakeDamageDown\"><color=#f8c200><u><link=\"AmberTakeDamageDown\"><noparse>Защищённости от Лености</noparse></link></u></color>.",
+      "id": "2010311"
+    },
+    {
+      "name": "Апатия",
+      "desc": "Если противник оглушен во время своей атаки, союзник с наименьшей <color=#00BFFF>IQ</color> получает +2 к <sprite name=\"MentalSystemResultIncrease_Typo\"><color=#9f6a3a><u><link=\"MentalSystemResultIncrease_Typo\"><noparse>Эффективности восстановления <color=#00BFFF>IQ</color></noparse></link></u></color> на следующий ход. (До 3 раза за ход)",
+      "id": "2020111"
+    },
+    {
+      "name": "Обволакивающая жидкость",
+      "desc": "В начале хода даёт 2 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\"><noparse>Жировых складок</noparse></link></u></color> союзнику с наименьшими <color=#ADFF2F>ХП</color> (Включая себя).",
+      "id": "2020211"
+    },
+    {
+      "name": "Больно!",
+      "desc": "Наносит на 10% больше урона за каждый негативный эффект на себе. (До 50%)",
+      "id": "2020311"
+    },
+    {
+      "name": "Неумеренный энтузиазм",
+      "desc": "При ударе, если на цели есть <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color>, восстанавливает 3 <color=#ADFF2F>ХП</color>.",
+      "id": "2030111"
+    },
+    {
+      "name": "Волны тоски",
+      "desc": "Цель самого правого на приборной панели навыка теряет <color=#00BFFF>IQ</color> в количестве (2 × число грехов в абсолютном Резонансе Уныния) после атаки. (Чурки вместо этого получают урон Унынием)",
+      "id": "2030211"
+    },
+    {
+      "name": "Искусство",
+      "desc": "Наносит и получает на 5% больше урона за каждого самостоятельно убитого в прошлом ходе противника.",
+      "id": "2040111"
+    },
+    {
+      "name": "Пламя четвертой спички",
+      "desc": "Каждый 4 используемый Р.Ё.Ш.У. навык получает +4 к Итоговой силе, а также наносит 4 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> каждой своей атакой.",
+      "id": "2040211"
+    },
+    {
+      "name": "Отказ судить",
+      "desc": "В начале боевой фазы получает 3 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\"><noparse>Жировых складок</noparse></link></u></color>, если является целью 3 и более навыков.",
+      "id": "2050111"
+    },
+    {
+      "name": "Финальная аугментация",
+      "desc": "Если Э.Г.О навык <Шарики за ролики> используется при менее, чем 25% <color=#ADFF2F>ХП</color>, получает 3 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\"><noparse>Повышения силы атаки</noparse></link></u></color>, <sprite name=\"Endurance\"><color=#f8c200><u><link=\"Endurance\"><noparse>Повышения силы защиты</noparse></link></u></color> и <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\"><noparse>Спешки</noparse></link></u></color> каждый ход, но спустя 3 хода умирает.",
+      "id": "2050211"
+    },
+    {
+      "name": "Откровение свыше",
+      "desc": "После победы в столкновении с помощью самого левого на приборной панели навыка даёт 1 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\"><noparse>Повышение силы атаки</noparse></link></u></color> или <sprite name=\"Endurance\"><color=#f8c200><u><link=\"Endurance\"><noparse>Повышение силы защиты</noparse></link></u></color> случайному союзнику на следующий ход.",
+      "id": "2050311"
+    },
+    {
+      "name": "Волны",
+      "desc": "В начале боевой фазы восстанавливает <color=#00BFFF>IQ</color> союзнику с наименьшей <color=#00BFFF>IQ</color> на количество грехов в наибольшем абсолютном Резонансе, исключая навыки союзников в панике.",
+      "id": "2060111"
+    },
+    {
+      "name": "Всё тип-топ, каблучки",
+      "desc": "Цель самого левого на приборной панели навыка получает (Число грехов в абсолютном Резонансе Похоти / 4) <sprite name=\"ScarletTakeDamageUp\"><color=#e30000><u><link=\"ScarletTakeDamageUp\"><noparse>Уязвимостей к Похоти</noparse></link></u></color> на следующий ход.",
+      "id": "2060211"
+    },
+    {
+      "name": "Дух соперничества",
+      "desc": "Когда союзник убивает противника, получает 1 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\"><noparse>Повышение силы атаки</noparse></link></u></color> и 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\"><noparse>Спешку</noparse></link></u></color> на следующий ход. (До 3)",
+      "id": "2070111"
+    },
+    {
+      "name": "Рев",
+      "desc": "После победы над противником повышает счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color> на половину грехов в Резонансе Зависти.",
+      "id": "2070211"
+    },
+    {
+      "name": "Компульсия",
+      "desc": "Сила в столкновении +2 в столкновениях, где показатель выигрыша свою в пользу.\n\nСила в столкновении -2 в столкновениях, где показатель выигрыша не свою в пользу.",
+      "id": "2080111"
+    },
+    {
+      "name": "Розовые ленты",
+      "desc": "При победе в столкновении наносит 1 <sprite name=\"PinkRibbon_Ishmael\"><color=#e30000><u><link=\"PinkRibbon_Ishmael\"><noparse>Розовую ленту</noparse></link></u></color>.",
+      "id": "2080211"
+    },
+    {
+      "name": "Огненный душ",
+      "desc": "При ударе, если на цели есть <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжога</noparse></link></u></color>, наносит 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжога</noparse></link></u></color> трем случайным противникам.",
+      "id": "2080311"
+    },
+    {
+      "name": "Отсечение",
+      "desc": "+1 к <sprite name=\"MentalSystemResultIncrease_Typo\"><color=#9f6a3a><u><link=\"MentalSystemResultIncrease_Typo\"><noparse>Эффективности восстановления <color=#00BFFF>IQ</color></noparse></link></u></color>, -1 к <sprite name=\"MentalSystemResultDecrease_Typo\"><color=#9f6a3a><u><link=\"MentalSystemResultDecrease_Typo\"><noparse>Эффективности потери <color=#00BFFF>IQ</color></noparse></link></u></color>.",
+      "id": "2090111"
+    },
+    {
+      "name": "Искры пламени",
+      "desc": "После убийства противника, на котором был <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжога</noparse></link></u></color>, восстанавливает <color=#ADFF2F>ХП</color> на (Число грехов в абсолютном Резонансе Гнева)% от максимальных <color=#ADFF2F>ХП</color>.",
+      "id": "2090211"
+    },
+    {
+      "name": "Холод",
+      "desc": "При ударе, если на цели 5 и более <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>, наносит ей 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\"><noparse>Понос</noparse></link></u></color> и <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\"><noparse>Понижение силы атаки</noparse></link></u></color>. (Трижды на противника)",
+      "id": "2090311"
+    },
+    {
+      "name": "Нестабильность",
+      "desc": "Если монета навыка совершает удар стороной, отличающейся от предыдущей монеты в том же навыке, теряет 5 <color=#00BFFF>IQ</color> и получает 1 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\"><noparse>Повышение урона</noparse></link></u></color> на этот ход. (Трижды за ход)",
+      "id": "2100111"
+    },
+    {
+      "name": "Жертвоприношение",
+      "desc": "После убийства противника с помощью атаки или контратаки, получает 5 Э.Г.О ресурсов греха этого навыка.",
+      "id": "2100211"
+    },
+    {
+      "name": "Тактическое совершенство",
+      "desc": "Если не было получено ударов в течение хода, получает 1 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\"><noparse>Повышение урона</noparse></link></u></color> на следующий ход. (До 3)",
+      "id": "2110111"
+    },
+    {
+      "name": "Стебель сомнения",
+      "desc": "В начале хода получает 1 <sprite name=\"PenetrateDamageUp\"><color=#f8c200><u><link=\"PenetrateDamageUp\"><noparse>Повышение Пронзающего урона</noparse></link></u></color>.\n\nПри ударе, если выпал орел, наносит 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\"><noparse>Понос</noparse></link></u></color> и повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color> на 1 на следующий ход.",
+      "id": "2110211"
+    },
+    {
+      "name": "Пустота",
+      "desc": "В начале хода получает 1 <sprite name=\"ScarletDamageUp\"><color=#f8c200><u><link=\"ScarletDamageUp\"><noparse>Повышение урона Похотью</noparse></link></u></color>.\n- Если <color=#00BFFF>IQ</color> ниже 0, получает ещё 1 <sprite name=\"ScarletDamageUp\"><color=#f8c200><u><link=\"ScarletDamageUp\"><noparse>Повышение урона Похотью</noparse></link></u></color>.",
+      "id": "2110311"
+    },
+    {
+      "name": "Неконтролируемое превращение",
+      "desc": "В начале хода, если <color=#ADFF2F>ХП</color> ниже 25%, восстанавливает 15 <color=#ADFF2F>ХП</color> и получает 2 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\"><noparse>Жировых складок</noparse></link></u></color>.\n- При активации этого эффекта даёт случайному союзнику и случайному противнику +2 к <sprite name=\"MentalSystemResultDecrease_Typo\"><color=#9f6a3a><u><link=\"MentalSystemResultDecrease_Typo\"><noparse>Эффективности потери <color=#00BFFF>IQ</color></noparse></link></u></color>.",
+      "id": "2120111"
+    },
+    {
+      "name": "Опарыши",
+      "desc": "При ударе наносит 5 <sprite name=\"Muckworm\"><color=#e30000><u><link=\"Muckworm\"><noparse>Опарышей</noparse></link></u></color> с вероятностью (Число грехов в абсолютном Резонансе Чревоугодия × 8)%.",
+      "id": "2120211"
+    },
+    {
+      "name": "Усвоение удобрений",
+      "desc": "После убийства противника, на котором был <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнка</noparse></link></u></color>, восстанавливает <color=#ADFF2F>ХП</color> в количестве (Число грехов в абсолютном Резонансе Чревоугодия)% от максимальных <color=#ADFF2F>ХП</color>.",
+      "id": "2120311"
+    },
+    {
+      "name": "Беспорядочный разряд",
+      "desc": "В начале боевой фазы случайный союзник с <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солями</noparse></link></u></color> повышает свой счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color> на (Число грехов в абсолютном Резонансе Зависти / 2).",
+      "id": "2030311"
+    },
+    {
+      "name": "Адаптивное вызволение",
+      "desc": "Пока есть <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соль</noparse></link></u></color>, наносит на 2% больше урона за каждую единицу счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color>.\n\nНавыки тратят на 2 единицы счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color> меньше.",
+      "id": "2020411"
+    },
+    {
+      "name": "Котел обжорства",
+      "desc": "В начале хода превращает 2 случайных других Э.Г.О ресурса в 1 ресурс Похоти.",
+      "id": "2030411"
+    },
+    {
+      "name": "Взрыв рагу",
+      "desc": "Монеты, на которых выпала решка, наносят 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжога</noparse></link></u></color> при ударе по противнику.",
+      "id": "2100311"
+    },
+    {
+      "name": "Блуждающий",
+      "desc": "В начале хода повышает счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color> на 4, если не было получено урона за предыдущий ход.\n\nПосле успешной атаки по противнику с меньшей скоростью, повышает его счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color> на 1. (Трижды за ход)",
+      "id": "2010411"
+    },
+    {
+      "name": "Восстановление беспорядочного феномена",
+      "desc": "При нанесении урона противнику с помощью негативных эффектов повышает свой счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color> на 1. (До 4 за ход)\n\nКогда <color=#ADFF2F>ХП</color> достигают 0 первый раз за битву, тратит весь счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color> и восстанавливает <color=#ADFF2F>ХП</color> пропорционально потраченному количеству. (Не более 25% от максимальных <color=#ADFF2F>ХП</color>)",
+      "id": "2060311"
+    },
+    {
+      "name": "Необузданная взбудораженность",
+      "desc": "В начале боевой фазы, если является целью 2-ух и более навыков, навыки получают +1 к Базовой силе, а при получении удара наносит 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжога</noparse></link></u></color> на атаковавшего. (До 5 раз за ход)",
+      "id": "2050411"
+    },
+    {
+      "name": "Убийство под аплодисменты",
+      "desc": "При атаке цели, у которой менее 30% <color=#ADFF2F>ХП</color>, навыки Гнева наносят на 20% больше урона.",
+      "id": "2080411"
+    },
+    {
+      "name": "Охотничье чутье",
+      "desc": "После столкновения получает 2 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color>.\n\nПри своём оглушении получает 2 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\"><noparse>Жировых складок</noparse></link></u></color> и при выходе из него получает 5 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color>.",
+      "id": "2110411"
+    },
+    {
+      "name": "Вспыльчивый разряд",
+      "desc": "При получении удара тратит 1 единицу счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color> для восстановления 2.5% от максимальных <color=#ADFF2F>ХП</color>.\n\nПри менее, чем 40% <color=#ADFF2F>ХП</color>, повышает свой счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color> на 1 перед восстановлением <color=#ADFF2F>ХП</color> этим эффектом. (До 10 единиц счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color> за ход)",
+      "id": "2070311"
+    },
+    {
+      "name": "Переменный разряд",
+      "desc": "При ударе с выпавшим орлом тратит 2 единицы своего счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color>, чтобы повысить его на 1 союзнику с наименьшим счётчиком <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color>.",
+      "id": "2120411"
+    },
+    {
+      "name": "Луч солнца после дождя",
+      "desc": "В начале хода все союзники восстанавливают 3 <color=#00BFFF>IQ</color>.",
+      "id": "2010511"
+    },
+    {
+      "name": "Паутина",
+      "desc": "При победе в столкновении наносит 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\"><noparse>Понос</noparse></link></u></color> на следующий ход. (Трижды за ход)",
+      "id": "2040311"
+    },
+    {
+      "name": "Хищница",
+      "desc": "Если на этом ходу восстанавливает <color=#ADFF2F>ХП</color> больше, чем на 10% от максимальных <color=#ADFF2F>ХП</color>, получает 1 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\"><noparse>Повышение силы атаки</noparse></link></u></color> на следующий ход.",
+      "id": "2040411"
+    },
+    {
+      "name": "Открытая банка",
+      "desc": "При ударе, если на цели 5 и более <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>, наносит 1 <sprite name=\"Disarming\"><color=#e30000><u><link=\"Disarming\"><noparse>Понижение силы защиты</noparse></link></u></color>. (5 раз за ход)",
+      "id": "2040511"
+    },
+    {
+      "name": "Крики чаек с дальних морей",
+      "desc": "При убийстве противника союзник с наименьшей <color=#00BFFF>IQ</color> восстанавливает 1 <color=#00BFFF>IQ</color>.\n\nКаждый раз, как противник убит, количество восстанавливаемого <color=#00BFFF>IQ</color> повышается на 2. (До 9)\n\nКоличество сбрасывается в начале новой волны.",
+      "id": "2060411"
+    },
+    {
+      "name": "Пидорка-приманка",
+      "desc": "После убийства противника, основной целью которого являлся Синклер, восстанавливает (3 + число грехов в абсолютном Резонансе Чревоугодия)% от максимальных <color=#ADFF2F>ХП</color>.",
+      "id": "2100411"
+    },
+    {
+      "name": "Дхьяна",
+      "desc": "При выходе из оглушения увеличивает максимальные <color=#ADFF2F>ХП</color> на 15% от базового значения.\n- После этого восстанавливает 15% максимальных <color=#ADFF2F>ХП</color>. Если менее 30% <color=#ADFF2F>ХП</color>, вместо этого восстанавливает 25% <color=#ADFF2F>ХП</color>.\n(Трижды за битву; после окончания битвы максимальные <color=#ADFF2F>ХП</color> возвращаются к базовому значению)",
+      "id": "2070411"
+    },
+    {
+      "name": "Скованный гнев",
+      "desc": "Свой самый левый навык на приборной панели теряет 1 Базовую силу и получает +2 к Силе монет.\n\nВ начале хода, если скорость 4 и ниже, получает 1 Повышение силы дробящего скилла.",
+      "id": "2050511"
+    },
+    {
+      "name": "Пламенный меч",
+      "desc": "Наносит 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжога</noparse></link></u></color>, если монета атаки Похотью выпал орел. (До 6 раз за ход)",
+      "id": "2020511"
+    },
+    {
+      "name": "Зелёная слизь",
+      "desc": "Если менее 50% <color=#ADFF2F>ХП</color>, атакующий при ударе получает 1 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнка</noparse></link></u></color>. (Активируется (Число грехов в наибольшем абсолютном Резонансе Чревоугодия) раз за ход)",
+      "id": "2060511"
+    },
+    {
+      "name": "Пожирание сновидений",
+      "desc": "Повышает свой счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> на 1 при раскумаре навыком с грехом Гордыни. (Трижды за ход)",
+      "id": "2040611"
+    },
+    {
+      "name": "Безрассудный вояж",
+      "desc": "В конце хода наносит 5 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> на союзника с наименьшими <color=#ADFF2F>ХП</color> (Кроме себя), но так же даёт ему 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\"><noparse>Спешку</noparse></link></u></color> и 3 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\"><noparse>Повышения уровня сваги</noparse></link></u></color> на следующий ход.",
+      "id": "2080511"
+    },
+    {
+      "name": "Липкие нечистоты",
+      "desc": "Пронзающие навыки наносит 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\"><noparse>Понос</noparse></link></u></color> при ударе с выпавшим орлом. (Дважды за ход)",
+      "id": "2090411"
+    },
+    {
+      "name": "Пророчество о гибели",
+      "desc": "При ударе грехом Похоти с выпавшим орлом теряет 4 <color=#00BFFF>IQ</color> вместе с целью. (Не распространяется на противников без <color=#00BFFF>IQ</color>)\n\nПри убийстве навыком с грехом Похоти получает 5 Э.Г.О ресурсов Похоти.",
+      "id": "2100511"
+    },
+    {
+      "name": "Небесный приговор",
+      "desc": "При оглушении противника, союзник с наименьшим процентом <color=#ADFF2F>ХП</color> восстанавливает 4% от максимальных <color=#ADFF2F>ХП</color>. (Один раз за ход)",
+      "id": "2090511"
+    },
+    {
+      "name": "Нескончаемая ненависть",
+      "desc": "Если имеется статусный или негативный эффект, а на атакующем или цели позитивные эффекты:\n- Наносит ещё 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжога</noparse></link></u></color>, <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color>, <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряска</noparse></link></u></color>, <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнка</noparse></link></u></color> и <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> на себя и врагов эффектами навыков или монет.\n- Повышает счётчики <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> и <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color> ещё на 1 эффектами навыков или монет.",
+      "id": "2070511"
+    },
+    {
+      "name": "Заслуженный подарок",
+      "desc": "Когда даёт позитивные эффекты своим союзникам через навыки или монеты, случайно наносит 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжога</noparse></link></u></color>, <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color>, <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряска</noparse></link></u></color>, <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнка</noparse></link></u></color> или  же <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> на случайного противника или часть.\n(Активируется до 5 раз за ход; до 5 эффектов на одного противника или часть)",
+      "id": "2110511"
+    },
+    {
+      "name": "Рухнувший гурий",
+      "desc": "При нанесении <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> получает 2 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> и повышает его счётчик на 2. (Трижды за ход)",
+      "id": "2030511"
+    },
+    {
+      "name": "Венец из роз",
+      "desc": "В начале хода наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color> случайному противнику или всем его частям.\n\nПри активации абсолютного Резонанса, наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color> всем противникам в начале боевой фазы.",
+      "id": "2120511"
+    },
+    {
+      "name": "Если бы я только мог обратить все вспять…",
+      "desc": "При убийстве противника своей атакой, даёт 1 наименее имеющийся Э.Г.О ресурс после атаки.\n- Получает ещё 1 Э.Г.О ресурс за каждые 5 единиц в сумме силы и счётчика <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> на цели. (До 3)\n(Если среди Э.Г.О ресурсов 2 и более наименее имеющихся, полученные Э.Г.О ресурсы распределяются между ними в случайном порядке)",
+      "id": "2120611"
+    },
+    {
+      "name": "Осколки вчерашнего дня",
+      "desc": "Сила в столкновении +1 против целей с силой <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> 6 и более.\nСила в столкновении +1 против целей с счётчиком <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> 4 и более.",
+      "id": "2010611"
+    },
+    {
+      "name": "Штормовой вопль",
+      "desc": "При убийстве противника рубящим навыком или навыком с грехом Зависти получает 1 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\"><noparse>Повышение силы атаки</noparse></link></u></color> на следующий ход. (Один раз за ход)",
+      "id": "2030611"
+    },
+    {
+      "name": "Перегруженный кабель",
+      "desc": "Начало боевой фазы: при Резонансе в 4 и более греха получает 2 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\"><noparse>Повышения уровня сваги</noparse></link></u></color> и 2 <sprite name=\"DefenseUp\"><color=#f8c200><u><link=\"DefenseUp\"><noparse>Повышения уровня жирности</noparse></link></u></color>.\n- Если грех Резонанса — Зависть, даёт эти эффекты союзникам по обеим сторонам приборной панели.",
+      "id": "2050611"
+    },
+    {
+      "name": "Сковывающие цепи",
+      "desc": "Начало боевой фазы: при Резонансе в 4 и более греха включая этот, Цыган и все союзники в Резонансе получают 3 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\"><noparse>Повышения уровня сваги</noparse></link></u></color> и 3 <sprite name=\"DefenseUp\"><color=#f8c200><u><link=\"DefenseUp\"><noparse>Повышения уровня жирности</noparse></link></u></color>.\n- Если этот Резонанс — абсолютный, даёт ещё по 2 эффекта.",
+      "id": "2070611"
+    },
+    {
+      "name": "Грандиозный прием",
+      "desc": "При оглушении или убийстве цели в конце атаки даёт 1 Э.Г.О ресурс Гордыни и 1 случайный Э.Г.О ресурс оставшихся грехов. (До 3 раза за ход)",
+      "id": "2110611"
+    },
+    {
+      "name": "Обжорство",
+      "desc": "Если главная цель получила урон по <color=#ADFF2F>ХП</color> в этом ходу и не имела максимальных <color=#ADFF2F>ХП</color> при использовании атаковавшего навыка:\nПри ударе,\n- Если <color=#ADFF2F>ХП</color> Фишмаэль максимальные, на 5~10% больше урона;\n- В ином случае восстанавливает 2~5 <color=#ADFF2F>ХП</color>.\n(До 7 раз за ход)",
+      "id": "2080611"
+    },
+    {
+      "name": "Увлечённость",
+      "desc": "Удваивает силу <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>, наносимого своим самым левым навыком на приборной панели. (Один раз  ход)",
+      "id": "2090611"
+    },
+    {
+      "name": "Чувство уныния",
+      "desc": "При <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\"><noparse>Потрясения сучки</noparse></link></u></color> на противнике с помощью своих навыков наносит 1 <sprite name=\"AttackDown\"><color=#e30000><u><link=\"AttackDown\"><noparse>Понижение уровня сваги</noparse></link></u></color> и 2 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\"><noparse>Понижения уровня жирности</noparse></link></u></color> на следующий ход. (Трижды за ход; включая Э.Г.О навыки)",
+      "id": "2060611"
+    },
+    {
+      "name": "Слёзная оболочка",
+      "desc": "Получает 1 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\"><noparse>Жировые складки</noparse></link></u></color> при получении щита в начале хода.\n- Получает 1 дополнительную <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\"><noparse>Жировые складки</noparse></link></u></color> при наличии <sprite name=\"ShieldManagerCryingToad\"><color=#9f6a3a><u><link=\"ShieldManagerCryingToad\"><noparse>ТЫ ЗАСТАВИЛ ГЛУПО ПЛАКАТЬ</noparse></link></u></color> на себе.",
+      "id": "2100611"
+    },
+    {
+      "name": "Бег времени",
+      "desc": "При <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\"><noparse>Потрясения сучки</noparse></link></u></color> на противнике с помощью своих навыков получает 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\"><noparse>Спешку</noparse></link></u></color> на следующий ход. (До 4 раза за ход; включая Э.Г.О навыки)",
+      "id": "2020611"
+    },
+    {
+      "name": "Метка взора",
+      "desc": "При использовании атакующих навыков на противниках, даёт 1 случайный Э.Г.О ресурс из наименее имеющихся, отличных от греха использованного навыка. (Дважды за ход)",
+      "id": "2040711"
+    },
+    {
+      "name": "Разбитый медальон",
+      "desc": "При наибольшем Резонансе в 3 и более греха, в начале боевой фазы получает 3 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color>.",
+      "id": "2070711"
+    },
+    {
+      "name": "Блуждающая",
+      "desc": "Верхняя граница счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color> повышается на 5.\nНавыки, что тратят счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color>, наносят на (2 × (Своя сила <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color> - 1))% урона. (До 10%)",
+      "id": "2110711"
+    },
+    {
+      "name": "Скорбь",
+      "desc": "Если имеются негативные эффекты к концу хода, получает 1 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\"><noparse>Повышение силы атаки</noparse></link></u></color> на следующий ход.\n\nПри атаке целей, находящихся в срыве или под действием <sprite name=\"EgoErode\"><color=#e30000><u>Коррозии Э.Г.О</u></color>: на 15% больше урона.",
+      "id": "2120711"
+    },
+    {
+      "name": "Прием незваных гостей",
+      "desc": "Сила в столкновении +1 против <sprite name=\"UninvitedGuestPersonality\"><color=#e30000><u><link=\"UninvitedGuestPersonality\"><noparse>Незваных гостей</noparse></link></u></color> и целей с эффектами, меняющими Тип паники.\n- При ударе по этой цели восстанавливает 5 <color=#00BFFF>IQ</color> союзнику с наименьшей <color=#00BFFF>IQ</color>. (Один раз за ход)",
+      "id": "2080711"
+    },
+    {
+      "name": "Раскидистая верёвочка из конопли",
+      "desc": "После атаки, если цель оглушена или убита, повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color> на 1 двум случайным противникам или частям. (Один раз за ход; не суммируется)",
+      "id": "2020711"
+    },
+    {
+      "name": "Чиабатта",
+      "desc": "Если противник или союзник погибает от урона <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнки</noparse></link></u></color> или <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>, наносит 2 <sprite name=\"Snare\"><color=#e30000><u><link=\"Snare\"><noparse>Верёвочка из конопли</noparse></link></u></color> на случайного противника и получает 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\"><noparse>Спешку</noparse></link></u></color> в следующем ходу. (Один раз за ход)",
+      "id": "2060711"
+    },
+    {
+      "name": "Распускающийся алый цветок",
+      "desc": "При возникновении 10 и более урона от <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> в битве, восстанавливают 1 <color=#00BFFF>IQ</color>. (До 10 за ход)",
+      "id": "2030711"
+    },
+    {
+      "name": "Железный кол в сердце",
+      "desc": "При нанесении <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> или Особого Кетчупа противнику с помощью базовых атакующих навыков наносит 1 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\"><noparse>Понижение уровня жирности</noparse></link></u></color>. (Один раз за ход)\n- Если у цели уже есть <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> или Уникальный Кетчуп[TabExplain], наносит ещё 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>. (Один раз за ход)\n\nКогда союзник, включая этого, получает прямой урон по <color=#ADFF2F>ХП</color> от противника, наносит 1 <sprite name=\"Curse\"><color=#e30000><u><link=\"Curse\"><noparse>Проклятие</noparse></link></u></color> на атаковавшего. (Дважды за ход)",
+      "id": "2090711"
+    },
+    {
+      "name": "Грязная шкура",
+      "desc": "Начало боя: если имеется отрицательный эффект, получает 1 <sprite name=\"ParryingResultUp\"><color=#f8c200><u><link=\"ParryingResultUp\"><noparse>Повышение силы в столкновении</noparse></link></u></color> и 1 <sprite name=\"Endurance\"><color=#f8c200><u><link=\"Endurance\"><noparse>Повышение силы защиты</noparse></link></u></color>.\n- Получает 1 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\"><noparse>Жировые складки</noparse></link></u></color> за каждые 3 отрицательных эффекта на себе. (До 2)",
+      "id": "2100711"
+    },
+    {
+      "name": "Кровожадное пиршество",
+      "desc": "Когда нанесении или получении урона от <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color>, восстанавливает <color=#ADFF2F>ХП</color> в количестве этого урона от <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупом</noparse></link></u></color>. (До 10 за ход)\n- Эффекты навыка или монеты, наносящие <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color>, наносят ещё 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> если у цели есть <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\"><noparse>Анальное Кровотечение</noparse></link></u></color>. (Дважды за ход)",
+      "id": "2050711"
+    },
+    {
+      "name": "Следующий",
+      "desc": "Если цель убита после атаки, повышает свой счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> на 2. (Дважды за ход)",
+      "id": "2010711"
+    },
+    {
+      "name": "Разбитый колокол",
+      "desc": "Наносит <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\"><noparse>Уязвимость</noparse></link></u></color> противникам, на которых был <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\"><noparse>Спровоцирован Тряски</noparse></link></u></color> от эффектов навыков, монет или пассивных умений.\n- Не складывается с Э.Г.О гифтами с идентичным эффектом. (Или вычитается из наносимых улучшенными Э.Г.О гифтами эффектов)",
+      "id": "2070811"
+    },
+    {
+      "name": "Взгляд в тени",
+      "desc": "Союзники дополнительно повышают свой счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> на 1 с помощью эффектов навыков. (Дважды за ход)\n- Если же цель союзника оглушена, в состоянии паники или низкой морали, вместо этого счётчик повышается на 2;\n- Эффект не складывается с Э.Г.О гифтами с идентичным эффектом.",
+      "id": "2080811"
+    },
+    {
+      "name": "Бессонная ночь",
+      "desc": "Начало боевой фазы: наносит 1 <sprite name=\"AttackDown\"><color=#e30000><u><link=\"AttackDown\"><noparse>Понижение уровня сваги</noparse></link></u></color> или 1 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\"><noparse>Понижение уровня жирности</noparse></link></u></color> всем противникам (Количество противников, которые оглушены, в состоянии низкой морали, или в панике) раз. (Дважды за ход)\n- Эффект не складывается с Э.Г.О гифтами с идентичным эффектом.",
+      "id": "2120811"
+    },
+    {
+      "name": "Семь пуль",
+      "desc": "При попадании базовыми атакующими навыками наносит (Имеющихся <sprite name=\"FreischutzShotCount\"><color=#9f6a3a><u><link=\"FreischutzShotCount\"><noparse>Магических тампонов</noparse></link></u></color> / 3) <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color>. (Трижды за ход)\n- Для Айдишки Э.Г.О \"Лоботомии\":  Магическaя пуля Отис: наносит <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжога</noparse></link></u></color> в количестве имеющихся <sprite name=\"FreischutzShotCount\"><color=#9f6a3a><u><link=\"FreischutzShotCount\"><noparse>Магических тампонов</noparse></link></u></color> вместо этого; (Трижды за ход)\n- Если цель имеет 30 и более <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color>, наносит 1 <sprite name=\"DarkFlame\"><color=#e30000><u><link=\"DarkFlame\"><noparse>Темное пламя</noparse></link></u></color> вместо этого эффекта. (Дважды ха ход)",
+      "id": "2110811"
+    },
+    {
+      "name": "Кумар",
+      "desc": "Начало следующего хода после использования этого Э.Г.О: получает 1 <sprite name=\"NebulizerInhale\"><color=#f8c200><u><link=\"NebulizerInhale\"><noparse>Конопля</noparse></link></u></color>. (Один раз за ход)\n- Если этот навык убил противников, даёт дополнительные <sprite name=\"NebulizerInhale\"><color=#f8c200><u><link=\"NebulizerInhale\"><noparse>Небулайзеры β</noparse></link></u></color> в количестве убитых целей;\n- Если навык убил союзников, даёт (Целей убито × 2) дополнительных <sprite name=\"NebulizerInhale\"><color=#f8c200><u><link=\"NebulizerInhale\"><noparse>Небулайзеров β</noparse></link></u></color>;\n- Этот эффект складывается на протяжении битвы.",
+      "id": "2040811"
+    },
+    {
+      "name": "Кумар",
+      "desc": "Начало следующего хода после использования этого Э.Г.О: получает 1 <sprite name=\"NebulizerExhale\"><color=#f8c200><u><link=\"NebulizerExhale\"><noparse>Марихуана</noparse></link></u></color>. (Один раз за ход)\n- Значение складывается на протяжении битвы.\n\nНачало боевой фазы: получает 1 <sprite name=\"NebulizerExhale\"><color=#f8c200><u><link=\"NebulizerExhale\"><noparse>Марихуана</noparse></link></u></color> каждый раз, когда Эпштейн повышает счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> на 10 союзникам с помощью эффектов <sprite name=\"NebulizerExhale\"><color=#f8c200><u><link=\"NebulizerExhale\"><noparse>Небулайзера α</noparse></link></u></color>.\n\nКонец хода: начиная с союзников с наименьшим процентом <color=#ADFF2F>ХП</color>, восстанавливает (Количество <sprite name=\"NebulizerExhale\"><color=#f8c200><u><link=\"NebulizerExhale\"><noparse>Небулайзеров α</noparse></link></u></color>)% <color=#ADFF2F>ХП</color> для (Число грехов в наибольшем Резонансе) союзников. (До 6)\n- Если союзник имеет 20 и более <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color>, восстанавливает <color=#ADFF2F>ХП</color> ещё один раз.",
+      "id": "2020811"
+    },
+    {
+      "name": "Пылающая потеха",
+      "desc": "Когда противник с счётчиком <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> в 10 и более побежден, разносит его счётчик <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> между всеми остальными противниками и восстанавливает себе 8 <color=#00BFFF>IQ</color>. (До 3 на противника; дважды за ход)\n- При максимальной своей силе духа восстанавливает 5 <color=#00BFFF>IQ</color> союзнику с наименьшей <color=#00BFFF>IQ</color> вместо этого.",
+      "id": "2090811"
+    },
+    {
+      "name": "Ослабляющий талисман",
+      "desc": "Если при ударе Донбасс на её цели было 15 и более <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнок</noparse></link></u></color>, или же удар был раскумаром, наносит 1 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\"><noparse>Понижение уровня жирности</noparse></link></u></color>. (До 6 за ход)\n- Не складывается с эффектом Э.Г.О гифта \"Кукла обкуренного\".",
+      "id": "2030811"
+    },
+    {
+      "name": "Посягание на одиночество",
+      "desc": "Когда Фишмаэль наносит Депрессию повышает его счётчик, или наносит Особое Утопaние своими атакующими навыками, даёт ей 1 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\"><noparse>Повышение уровня сваги</noparse></link></u></color> на следующий ход. (До 2 за ход)\n- При 3 и более грехах в Резонансе может получить до 3 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\"><noparse>Повышений уровня сваги</noparse></link></u></color> на следующий ход вместо этого.",
+      "id": "2080911"
+    },
+    {
+      "name": "Плачущие слезы",
+      "desc": "Если противник убит после атаки или контратаки (Один раз за ход):\n- Получает 2 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\"><noparse>Спешки</noparse></link></u></color> на следующий ход;\n- Наносит всем противникам 1 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\"><noparse>Понижение силы атаки</noparse></link></u></color> на следующий ход;\n- Даёт себе и всем союзникам 1 <sprite name=\"AmberDamageUp\"><color=#f8c200><u>Повышение урона</u></color> грехом и типом урона навыка, которым был убит противник.\n\nПосле своей смерти:\n- Даёт 1 <sprite name=\"ShamrockDamageUp\"><color=#f8c200><u><link=\"ShamrockDamageUp\"><noparse>Пoвышение урона чревоугодием</noparse></link></u></color> и <sprite name=\"PenetrateDamageUp\"><color=#f8c200><u><link=\"PenetrateDamageUp\"><noparse>Повышение пронзающего урона</noparse></link></u></color> на следующий ход всем союзникам;\n- Наносит 1 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\"><noparse>Понижение силы атаки</noparse></link></u></color> на следующий ход всем противникам.",
+      "id": "2060811"
+    },
+    {
+      "name": "Плачущие слезы",
+      "desc": "Конец хода: если на себе есть негативные эффекты или <color=#00BFFF>IQ</color> была потеряна во время хода, восстанавливает 5 <color=#00BFFF>IQ</color>.\n\nЕсли один из союзников или сам Синклер умирает, наносит 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\"><noparse>Уязвимость</noparse></link></u></color> на следующий ход всем противникам. (Один раз за ход)",
+      "id": "2100811"
+    },
+    {
+      "name": "Магический круг сваги",
+      "desc": "Получает 1 <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соль</noparse></link></u></color> каждый раз, когда этот юнит поглощает 10 любого счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соль</noparse></link></u></color>\n- Если эта Айдишка уже получала <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соль</noparse></link></u></color> через поглощение счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соль</noparse></link></u></color> на себе, эффект не будет стакаться с этим эффектом.\n- Базовые скиллы этого юнита, которые поглощают счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соль</noparse></link></u></color> на себе: наносят +5% урона за каждую <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соль</noparse></link></u></color> на себе (макс. 25%)\n\nЕсли этот юнит является \"Во имя мочи и говна Донбасс\", получает дополнительное использование 3-го скилла",
+      "id": "2030911"
+    },
+    {
+      "name": "Метроном",
+      "desc": "Начало хода:\n- Если ход нечётный, получает 1 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\"><noparse>Повышение урона</noparse></link></u></color>;\n- Если ход чётный, получает 1 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\"><noparse>Жировые складки</noparse></link></u></color>.\n(Эффект на себе не складывается с Э.Г.О даром 「Метроном」, а его улучшенные версии дают на 1 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\"><noparse>Повышение урона</noparse></link></u></color> или <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\"><noparse>Жировые складки</noparse></link></u></color> меньше)\n\nПосле использования этого Э.Г.О навыка получает 1 <sprite name=\"AccumulatedPastSinner\"><color=#f8c200><u><link=\"AccumulatedPastSinner\"><noparse>Накопленное прошлое</noparse></link></u></color> на следующий ход. (Один раз  за битву)\n- <sprite name=\"AccumulatedPastSinner\"><color=#f8c200><u><link=\"AccumulatedPastSinner\"><noparse>Накопленное прошлое</noparse></link></u></color> увеличивается на 1 с каждым проходящим ходом.",
+      "id": "2050811"
+    },
+    {
+      "name": "Доктор",
+      "desc": "Начало хода: исцеляет себя и 1 союзника с наименьшим процентом <color=#ADFF2F>ХП</color> на ([CuredFilm] Каунт)% от максимального <color=#ADFF2F>ХП</color> этого юнита\n- Если у этого юнита полное <color=#ADFF2F>ХП</color>, исцеляет вместо этого 2 других союзников с наименьшим процентом <color=#ADFF2F>ХП</color>\n- Если у получающих лечение юнитов <color=#ADFF2F>ХП</color> 25% или ниже, или они находятся в стаггере, умножает эффективность исцеления этого эффекта на 1.5\n\nКонец хода: если последним Э.Г.О умением, использованным Эпштейн в этой битве, было Трусики Кальцит, теряется только 1 счётчик [CuredFilm] В конце хода\n- Этот эффект срабатывает в тот же ход, когда использовано Э.Г.О умение",
+      "id": "2020911"
+    },
+    {
+      "name": "Так написано, ода вину",
+      "desc": "Конец хода: среди ресурсов Э.Г.О., потраченных на использование Реснички Альфонса Хон Лу (лень, уныние, гордость), получает 1 ресурс Э.Г.О наименьшего типа греха.\n\nНаносит +1% урона за каждый потерянный или использованный счётчик [Cianjing] Или [SeniorCianjing] в этой битве (макс. 15%)",
+      "id": "2060911"
+    },
+    {
+      "name": "Бездонный танец",
+      "desc": "- Начало боя: если враг один, левое умение атаки этого юнита на панели получает +1 к силе в столкновении и наносит +11.5% урона при попадании после победы в столкновении (включая Э.Г.О умения)\n- В ходы, когда этот юнит возвращался или заменялся: мин. и макс. скорость +1, сила в столкновении +1",
+      "id": "2081011"
+    },
+    {
+      "name": "Странник",
+      "desc": "Получает [MlynarWaiting] При выполнении одного из следующих условий:\n- Получает 1 за каждые 3 <color=#ADFF2F>ХП</color> урона при попадании\n- Получает 1 за каждые 5 <color=#ADFF2F>ХП</color> щита при попадании\n- Получает 10 за каждого союзника в стаггере, когда другие союзники становятся стаггером\n- Получает 20 за каждого мёртвого союзника, когда другие союзники убиты\n\nНачало хода: если этот юнит находится в стаггере из-за урона и имеет 40+ [MlynarWaiting], фиксирует все значения сопротивления этого юнита на 2 хода и восстанавливается из стаггера (Один раз за битву; если только это не принудительный стаггер)",
+      "id": "2120911"
+    },
+    {
+      "name": "Отсосать: но не каждому",
+      "desc": "При победе в столкновении, цель получает 4 урона Завистью\n- При менее чем 33% <color=#ADFF2F>ХП</color>, или если цель имела менее 33% <color=#ADFF2F>ХП</color>, наносит 1 [ResultReduction] На следующий ход (Один раз за ход)\n- Этот пассивный эффект не наносит [ResultReduction] В тот же ход, когда был активирован Э.Г.О гифт <noparse>Мастурбатор Джихуна</noparse>",
+      "id": "2110911"
+    },
+    {
+      "name": "Сексуальная бандурина",
+      "desc": "При ударе скиллами которые наносят силы <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> или 'Уникальную изжогу[TabExplain]', или при ударе скиллами с грехом Зависти: Наносит дополнительный сила <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> На цель, равную половине монет этого скилла (Округл. вверх; макс. 3 раза за ход)",
+      "id": "2070911"
+    },
+    {
+      "name": "Оголил хуй в центре подворотен",
+      "desc": "Если цель имела [ThreeMirrorpartYiSang], наносит +1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжогу</noparse></link></u></color> и <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессию</noparse></link></u></color> базовыми скиллами этого юнита (до 8 дополнительных единиц статусов за ход)\nЗа каждое убийство врага <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжогой</noparse></link></u></color>, получает \"Повышение урона\" на следующий ход на случайный тип урона (3 за ход; каждый раз случайный бафф)",
+      "id": "2010811"
+    },
+    {
+      "name": "Показ сисек в прямом эфире",
+      "desc": "После удара атакующим скиллом, если цель получила стаггер или была убита, получает 1 [CriticalDamageUp] На следующий ход (3 раза за ход)",
+      "id": "2040911"
+    },
+    {
+      "name": "Сука, струны полопались",
+      "desc": "Начало хода: получает 2 [ThatIsRhythm]\n\nПри убийстве цели: этот персонаж восстанавливает 5% <color=#ADFF2F>ХП</color> и 5 <color=#00BFFF>IQ</color> (Один раз за ход)\n- Если цель была убита навыком Э.Г.О - Кишлак, удваивает количество восстановления от этого эффекта\n\nКонец хода: если этот персонаж потерял <color=#00BFFF>IQ</color> в этот ход, восстанавливает (4 + сумма <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> и <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на всех противниках / 10) <color=#00BFFF>IQ</color> (макс. 10; округляется в меньшую сторону)",
+      "id": "2100911"
+    },
+    {
+      "name": "Ложный взрыв мусульманки",
+      "desc": "Этот эффект активируется сразу же после использования Э.Г.О скилла\n\r\nЗа каждые 10 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> на себе, увеличивает наносимую силу <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> монетами базовых атакующих скиллов на 1 (макс. 2, исключая 'Уникальную изжогу')\n\r\nКогда этот юнит использует скилл 'Бум.', этот юнит не умирает после скилла; вместо этого, хилит 40% <color=#ADFF2F>ХП</color> и получает 2 [HitDamageUp] И 1 [CrimsonDamageUp] на следующий ход (Один раз за битву)",
+      "id": "2021011"
+    },
+    {
+      "name": "Я ебал это чЕЕ",
+      "desc": "Если самый левый скилл этого союзника на панели выбора скиллов - Был грехом Похоти или Гнева, то при конце удара, наносит 30% от нанесённого по главной цели урона этим скиллом с соответствующим типом греха в качестве урона случайному врагу (макс. 30 урона; в фокусированных битвах - Части тела)\n\nЕсли этот юнит нанёс максимальный урон от вышеописанного эффекта, получает 1 Повышение урона соответсвующего типа греха на следующий ход, и отключает возможность спровоцировать этот эффект снова на следующие 2 хода",
+      "id": "2090911"
+    },
+    {
+      "name": "1984-БОГГАК",
+      "desc": "Каждый 4-й скилл, этот юнит получает +4 Финальной силы и наносит 4 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> при ударе\n- Если этот скилл был гневом, наносит +(сила <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> на всех целях / 2)% дополнительного урона (макс. 20%)\n- Если сказанный скилл - ЭГО, получает баффы перед началом первой монеты:\n· Если монета была положительной, хилит 10 <color=#00BFFF>IQ</color>, отрицательная - Теряет 15 <color=#00BFFF>IQ</color> (этот эффект не понижает <color=#00BFFF>IQ</color> этого юнита ниже -40)",
+      "id": "2040212"
+    },
+    {
+      "name": "Евреи",
+      "desc": "<style=\"highlight\">При использовании скиллов Гнева или скиллов которые наносят сила или счётчик <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color>: При 6+ суммы <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> на всех целях, Сила клеша +1</style>\n\nПри победе в клеше, наносит (резон. <style=\"highlight\">Гнева. x 2</style>) <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> <style=\"highlight\">на главную цель</style> (<style=\"highlight\">макс. 8</style> за скилл)",
+      "id": "2010212"
+    },
+    {
+      "name": "MTL в своём прайме",
+      "desc": "[AlwaysUseEGOPassive2050911]\n\nПри ударе , наносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчупа</noparse></link></u></color> на цели (Один раз за скилл)\n\nЭта айдишка считается за айдишку, которая наносит <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> и  <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумар</noparse></link></u></color>\n- Базовые скиллы этой айдишки считаются, как наносящие <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\"><noparse>Кетчуп</noparse></link></u></color> и  <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумар</noparse></link></u></color>\n\n[WhenUseEGOPassive]\n\nКогда союзник убит, получает 1 [AlcoholKimPersonal] На следующий ход\n- Если убитый был из Родословной MTL, вместо этого получает 2 [AlcoholKimPersonal]\n\nНачало хода: Если у этого юнита есть [AlcoholKimPersonal], входит в состояние [GhostKimPersonal]\n- Наставник родословной MTL Мекрседес также получает [RootSoupKimPersonal] При активации вышеуказанного эффекта\n\nНачало хода: Если этот юнит не имел [AlcoholKimPersonal], пропадают следующие эффекты:\n[GhostKimPersonal]\n[GrudgePersonal]\n[RootSoupKimPersonal]\n\nКогда этот юнит имел [AlcoholKimPersonal]: Когда получает фатальный урон, хилит (стаки [AlcoholKimPersonal] X 25)% <color=#ADFF2F>ХП</color>; Затем, эффект [AlcoholKimPersonal] пропадает (Один раз за бой; этот эффект активируется после пассивок с схожим эффектом)\n- При стаггере, выходит из стаггера (исключая скриптованные стаггеры)",
+      "id": "2050911"
+    },
+    {
+      "name": "РазДваТриЧетыреПятьСДетстваСРифмойЯДружу\nЯНеПоддерживаюВнешнююПолитикуВладимираВладимироваичаПутина",
+      "desc": "Если цель имела [SinkingWhite], Сила клеша +1\n\nПри ударе по врагам с 15+ (<sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color>  + оба [SinkingWhite]), наносит 1 [SinkingWhite](Баб-очка) и 1 [SinkingWhite](Баб-очка) (Один раз за ход; в фокусированных битвах - Части)\n\n[AlwaysUseEGOPassive2010911]\n\nПри ударе, Базовые скиллы наносят 2 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> на цель (Один раз за скилл)\n\n- Считается за айдишку, наносящей <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряску</noparse></link></u></color> и <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессию</noparse></link></u></color>\n- Базовые скиллы считаются за \"Скиллы которые наносят <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряску</noparse></link></u></color> и <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессию</noparse></link></u></color>\"\n\n\n[WhenUseEGOPassive2010911]\n\nМаксимальное количество силы и счётчика [BulletLament] +10\nПосле <sprite name=\"ReloadLament\"><color=#9f6a3a><u><link=\"ReloadLament\"><noparse>Перезарядки</noparse></link></u></color>, хилит 10 <color=#00BFFF>IQ</color> и <sprite name=\"Discard\"><color=#9f6a3a><u><link=\"Discard\"><noparse>Сбрасывает</noparse></link></u></color> 1 Базовый скилл наименьшего ранга во всех скилл слотах этого юнита (исключение - \"Брызги моего семени во все стороны\") (2 раза за ход)\nКонец хода: Если прожимал защитный скилл в этом ходу - Хилит 10 <color=#00BFFF>IQ</color>\nКонец хода: Когда застаггерен, выходит из стаггера, затем <sprite name=\"ReloadLament\"><color=#9f6a3a><u><link=\"ReloadLament\"><noparse>Перезаряжается</noparse></link></u></color> (Один раз за бой; исключая скриптованные стаггеры)",
+      "id": "2010911"
+    },
+    {
+      "name": "Еврейское желание",
+      "desc": "<style=\"highlight\">Начало столкновения: если а-резон. Гнева был активирован, наносит 1 [CrimsonTakeDamageUp] На главную цель при победе в клеше (Один раз за ход)</style>\n\nПосле победы над врагом с <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжогой</noparse></link></u></color>, хилит <style=\"highlight\">(Резон. Гнева.)</style>% <color=#ADFF2F>ХП</color> <style=\"highlight\">(макс. 12%)</style>",
+      "id": "2090212"
+    },
+    {
+      "name": "ОНИ ДОЛЖНЫ СГЛОТНУТЬ МОЕГО ЖАРЕННОГО ГВОЗДЯ!",
+      "desc": "Скиллы Зависти наносят +10% урона\n- Эти скиллы наносят +1% больше урона за каждый 1 доп. Резон. Зависти (макс. 7%)\n\nНачало хода: Получает [AttackUp] Равный (суммарный полученный урон за всю битву этой айдишкой (включая урон по щиту) / 20) (макс. 3)\n\nНачало столкновения: При А-Рез. Зависти., наносит 1 [NiddleEGO] Всем врагам (В фокусированных битвах, всем частям)",
+      "id": "2031011"
+    },
+    {
+      "name": "Чаша отчаяния и моего бичевания",
+      "desc": "Начало хода: Конвертирует <style=\"highlight\">1</style> случайный Не-Э.Г.О ресурс Похоти в 1 Э.Г.О ресурс Похоти\n<style=\"highlight\">- При 20+ Э.Г.О ресурсах Похоти, этот эффект не активируется и вместо этого получает [ScarletResultUp]\n\nБазовые скиллы Похоти наносят +1% урона за каждый имеющийся ЭГОресурс Похоти перед атакой (макс. 10%)</style>",
+      "id": "2030412"
+    },
+    {
+      "name": "Нажорчик из пивных окурков",
+      "desc": "При ударе решкой, наносит 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжогу</noparse></link></u></color> если целью был враг\n\n<style=\"highlight\">При использовании скиллов, наносящих любую <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжогу</noparse></link></u></color> против врагов,\n\n- Для скиллов с положит. монетами:\n· При менее 40 <color=#00BFFF>IQ</color>, хилит 4 <color=#00BFFF>IQ</color>\n· При 40 или более <color=#00BFFF>IQ</color>, наносит +10% урона\n\n- Для скиллов с отриц. монетами:\n· При более -25 <color=#00BFFF>IQ</color>, теряет 4 <color=#00BFFF>IQ</color> (этот эффект не понижает <color=#00BFFF>IQ</color> ниже -40)\n· При -25 или менее <color=#00BFFF>IQ</color>, наносит +10% урона</style>",
+      "id": "2100312"
+    },
+    {
+      "name": "Пепси лучше",
+      "desc": "При ударе, Если на цели есть 5+ <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\"><noparse>Депрессии</noparse></link></u></color> , наносит 1 [Disarming] (5 раз за ход)\n\n<style=\"highlight\">При ударе по врагу в стаггере или в панике, получает 1 [AttackUp] На следующий ход (3 раза за ход; в фокусированных столкновениях, в тело)</style>",
+      "id": "2040512"
+    },
+    {
+      "name": "Я умер прости",
+      "desc": "Если выпал орёл при использовании скилла <style=\"highlight\">Гнева или</style> Похоти, наносит 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color> (6 раз за ход)\n<style=\"highlight\">- Если на цели есть макс. силы <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжоги</noparse></link></u></color>, наносит 1 [DefenseDown] Вместо этого\n\nПри использованнии базового скилла Чревоугодия, получает 1 Э.Г.О ресурс Чревоугодия (да ну нахуй) (Один раз за ход)</style>",
+      "id": "2020512"
+    },
+    {
+      "name": "Депортация",
+      "desc": "При 3+ наивысш. резон.: При атаке скиллом, наносит 1 [Binding] На следующий ход на главную цель (Один раз за ход)\n\nПри 3+ силы <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color>:\n- Базовые скиллы которые получают или тратят счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color> - Наносят 10% доп. урона\n- Базовые скиллы которые наносят <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\"><noparse>Изжогу</noparse></link></u></color> или счётчик на врага - Наносят 10% доп. урона",
+      "id": "2121011"
+    },
+    {
+      "name": "Город, в котором все могут фапать друг другу",
+      "desc": "Макс. счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color> +5\n\n3-й скилл (кроме Э.Г.О Скиллов) который тратит счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color> или уникальной <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color> наносят +10% урона\n\nКонец хода: Если этот персонаж не получил урона в этом ходу, хилит 4 <color=#00BFFF>IQ</color>\n- Если у этого юнита есть 2+ Базовых скилла с отрицательными монетами, теряет 4 <color=#00BFFF>IQ</color> вместо этого (этот эффект не может понизить <color=#00BFFF>IQ</color> ниже -40)",
+      "id": "2061011"
+    },
+    {
+      "name": "Прошу, хватит сувать хуй мне в грудь",
+      "desc": "Когда этот юнит получает силу/счётчик<sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color>, получает +1 счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> (2 раза за ход)\n\nЕсли этот юнит [PersonalityBreath] Или [PersonalityVibration], Базовые скиллы, имеющие 1 Вес атаки или имеют [WideAreaRampage] наносят +10% урона\n\nВ конце атаки, если цель застаггерена или убита, рандомно наносит 1/3 силы <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\"><noparse>Тряски</noparse></link></u></color> на цели между случайными противниками на следующий ход (округляется вверх; Для фокусированных битв - Частями)\n- Этот эффект не стакается с эффектом Э.Г.О Гифта \"Дрочишь правой, пиздишь левой\" (\"Mirror Tactile Synaesthesia\")",
+      "id": "2091011"
+    },
+    {
+      "name": "Снайпер с крыши ушёл незамеченным",
+      "desc": "Если у этого юнита есть 5 [BulletHole], не тратит Э.Г.О Ресурсы при использовании этого ЭГО  (и дефолтное, и коррозию)\n\nНачало хода: Получает 1 [BulletHole] И 1 [BlackWingHole]\n\nКогда союзник убивает врага, тот хилит 5 <color=#00BFFF>IQ</color> и получает 1 [Enhancement] На следующий ход (Один раз за ход)\n\nМаксимальный счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color> +5\n\nЕсли этот юнит получает счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color> Выше своего максимума, он случайно получает силу или счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> Равный излишку полученного счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Солей</noparse></link></u></color> (макс. 6 конвертированного счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\"><noparse>Соли</noparse></link></u></color> За ход)",
+      "flavor": "Сука чардж сезон(",
+      "id": "2021111"
+    },
+    {
+      "name": "Как мы раньше не замечали этих строк...",
+      "desc": "[AlwaysUseEGOPassive]\nЕсли у этого юнита есть 5 [BulletHole], не тратит Э.Г.О Ресурсы при использовании этого ЭГО (и дефолтное, и коррозию)\n\nНачало хода: Получает 1 [BulletHole]\n\n[WhenUseEGOPassive]\nНачало хода: Получает 1 [BlackWingHole]\n\nХилит 5 <color=#00BFFF>IQ</color> каждый раз, когда этот юнит тратит или теряет 3 <sprite name=\"Bullet\"><color=#9f6a3a><u><link=\"Bullet\"><noparse>Тампона</noparse></link></u></color>, затем получает 1 [ResultEnhancement] На следующий ход (включая уникальные <sprite name=\"Bullet\"><color=#9f6a3a><u><link=\"Bullet\"><noparse>Тампоны</noparse></link></u></color>; счёт до 9 <sprite name=\"Bullet\"><color=#9f6a3a><u><link=\"Bullet\"><noparse>Тампонов</noparse></link></u></color> За ход)",
+      "flavor": "Чужой взгляд вонзается в меня, оставляя зияющую пустоту, из которой исторгаются сонмы. \r\nИз этого излияния выковывается пуля, что выбивает брешь и в тебя.",
+      "id": "2051011"
+    },
+    {
+      "name": "Из глубин моря спермы",
+      "desc": "Сопротивления к типам урона этого юнита которые выше чем 1,5 понижаются до 1,5 (За исключением стаггера)\nЕсли этот юнит попал в стаггер, получает -30% урона (Включая форсированный стаггер) \n\nПри 999 [DespairKnightEGOMind], не Тратит Э.Г.О ресурсы когда использует Э.Г.О \"Меч, заточенный спермой\" (Независимо пробуждение или коррозия)\n\nПолучает [DespairKnightEGOMind] равный полученного союзниками урона (Включая этого юнита; включая урон по щиту)\nПри смерти союзника, получает 1 [DespairKnightEGOSword] (Один раз за ход)\nКогда союзник, у которого есть [DespairKnightEGOProtect] умирает, получает 1 [DespairKnightEGOSword] (Один раз за ход)\n\nУровень сваги +1 и Уровень жирности -1 за каждые 2 убитых союзника (макс. 5)",
+      "id": "2061111"
+    },
+    {
+      "name": "<color=#e8ebff>Квинтэссенция сваги",
+      "desc": "Активирует следующие эффекты на основе количества Айдишек или Э.Г.О \"Магических Девочек\" на поле (Айдишки и Э.Г.О учитываются вместе)\n(2) Союзные Айдишки или Э.Г.О \"Магических девочек\" наносят +10% урона",
+      "id": "50001"
+    },
+    {
+      "name": "<color=#e8ebff>Квинтэссенция сваги",
+      "desc": "(3) Каждый союзный скилл с отрицательными монетами наносит +10% урона\nв конце атаки против цели Э.Г.О \"Меч, заточенный спермой\", наносит 1 [DespairKnightEGOAlly] (Один раз за ход)",
+      "id": "50002"
+    },
+    {
+      "name": "1984",
+      "desc": "[SynergyActivationConditions]\nАктивирует [SynergyActivationEffect] в зависимости от числа экипированных на айдишках ЭГО '1984' [SynergyActivationConditions_ForthMatchFlame] (учитываются айдишки не на поле)\n\n[SynergyActivationEffect]\n(2) Если в команде есть 3+/5+/7+/10+ [PersonalityCombustion], Э.Г.О '1984' наносит +20%/+40%/+60%/+80% урона\n- Включая айдишки не на поле боя\n- Наносит +20% урона за за каждый вес атаки, превышающий количество целей",
+      "id": "50003"
+    },
+    {
+      "name": "1984",
+      "desc": "(3) В конце атаки ЭГО '1984', наносит +1 счётчик [BurningMatch] на все цели и случайно распределяет 25 силы [BurningMatch] по всем целям (Один раз за ход за Э.Г.О)",
+      "id": "50004"
+    },
+    {
+      "name": "Потеншиал вумен раскрывает свой потенциал [泣淚]",
+      "desc": "[AlwaysUseEGOPassive2081131]\nПри использовании базового скилла, получает 2 силы <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> и +2 счётчика <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color>\nКогда возвращается на поле или выходят из бекапа, хилит 15 <color=#00BFFF>IQ</color>, получает 4 силы <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> и +2 счётчика <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color>\nКогда этот юнит входит на поле боя первый раз, 3 союзных <Корп. Н> Айдишки с наименьшим <color=#00BFFF>IQ</color> хилят 15 <color=#00BFFF>IQ</color>\n\n[WhenUseEGOPassive]\nЕсли этот юнит [PersonalityBreath], получает +1 счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> в начале хода\nКогда другие союзники возвращаются на поле или выходят из бекапа, накладывает 4 силы <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> и +2 счётчика <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color>\n- Если указанные союзники из <Корп. Н>, накладывает 2 [ParryingResultUp]\n\nПри использовании базового скилла против цели у которой есть <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\"><noparse>Зелёнка</noparse></link></u></color>, получает +1 счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color> (Один раз за скилл)",
+      "id": "2081111"
+    },
+    {
+      "name": "20:31. Прибыли Гойды Сатору [龍淚成濤]",
+      "desc": "Активирует следующие эффекты в зависимости от количество Э.Г.О. \"<noparse>Сатору Гойда 『汚血泣淚』</noparse>\" в пачке (Включая айдишки не на поле)\n\n(2) Эти эффекты применяются только к айдишкам которые имеют трейт-кейворд <Тот, кто дает в рот> или <Тот, кто сосет>:\n- Базовые скиллы получают Сила клеша +1\n- Когда <color=#ADFF2F>ХП</color> указанных айдишек опускаются до или ниже их стаггер бара, вместо входа в стаггер, эти айдишки получают 1 [YesdragonEnhance] и убирает стаггер бар который больше или равен их <color=#ADFF2F>ХП</color> (Один раз за бой; исключая скриптовые стаггеры)",
+      "id": "50009"
+    },
+    {
+      "name": "20:31. Прибыли Гойды Сатору [龍淚成濤]",
+      "desc": "(3) Базовые скиллы айдишек с трейт-кейвордами <Тот, кто дает в рот> и <Тот, кто сосет>  получают Финальная сила +1\n\nСинергия (2) кап восстановления от стаггера +1\n\nЭти эффекты применяются и считают только к айдишкам которые имеют трейт-кейворд <Тот, кто дает в рот> или <Тот, кто сосет>:\nЗа каждые 3 из общей суммы (Стаггеры отмененные с помощью Синергии (2) + Полученные стаггеры), получает 1 [YesdragonEnhance] (исключая скриптовые стаггеры; Включая бекап Айдишки)\n\nЕсли у это айдишки есть <Восточный хуй> трейт-кейворд, перед использованием Э.Г.О \"<noparse>Сатору Гойда 『汚血泣淚』</noparse>\", получает 1 [YesdragonEnhanceHead]",
+      "id": "50010"
+    },
+    {
+      "name": "Нужно просто потерпеть...",
+      "desc": "Начало столкновения: 3 союзные айдишки с самим ранним размещением которые имеют общие трейт-кейворды с это айдишкой получает следующие эффекты:\n- Получает 2 силы <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color>, +1 счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\"><noparse>Кумара</noparse></link></u></color>, и щит равный 10% от их макс. <color=#ADFF2F>ХП</color>\n- При 3+ наивысшего резонанса, получает 1 [OvertimePayDonQuixote] и 1 [IndigoResultUp]\n- Когда в стаггере первый раз в этой битве, получает щит равный 40% от их макс. <color=#ADFF2F>ХП</color> (исключая скриптовые стаггеры)",
+      "flavor": "Просто, просто потерпеть и все мы отправимся в Рай! Все мы отправимся в Рай!",
+      "id": "2031111"
+    },
+    {
+      "name": "Союз \"Лебединое Озеро\"",
+      "desc": "[SynergyActivationConditions]\nАктивирует следующие эффекты основываясь на количестве экипированных новогодних Э.Г.О которые соблюдают условие в [SynergyActivationConditions_OvertimeReindeer] (Включая айдишки не на поле)\n\n[SynergyActivationEffect]\n(2)\nза каждое экипированное Э.Г.О соблюдающее условие в [SynergyActivationConditions_OvertimeReindeer], указанные Э.Г.О Скиллы наносят +(40 / кол-во монет)% урона по главной цели (макс. +(200 / кол-во монет)% урона; округляется вниз)",
+      "id": "50011"
+    },
+    {
+      "name": "Одно желание деду морозу? Когда",
+      "desc": "(3)\nв конце атаки Э.Г.О. которое соблюдает условие в [SynergyActivationConditions_OvertimeReindeer], союзная айдишка которая использовала данный скилл получает 1 [ChristmasGiftBox] при начале следующего хода (Один раз за ход за айдишку)\n\nНачало хода: Если на союзнике есть [ChristmasGiftBox], наносит 1 [ChristmasCryingChild] на 1 атакованную цель, с максимальным на данный момент <color=#ADFF2F>ХП</color> (Один раз за ход; В направленных столкновениях - на части)",
+      "id": "50012"
+    },
+    {
+      "name": "Одно желание деду морозу? Когда",
+      "desc": "(5)\nСинергия (3) дает 2 [ChristmasGiftBox] вместо 1\n\nСоюзные айдишки у которых есть [ChristmasGiftBox], используя 3 скилл (Включая Э.Г.О скиллы), наносит +(60 / кол-во монет)% урона против целей у которых есть [ChristmasCryingChild] (округляется вниз)\n- Если указанная айдишка является: [PersonalityVibration], [PersonalitySinking], или [PersonalityBreath], наносит +(120 / кол-во монет)% урона вместо этого (округляется вниз)\n\nВ два раза уменьшает трату <color=#00BFFF>IQ</color> и Э.Г.О ресурсов при первом использовании Э.Г.О которое указано в [SynergyActivationConditions_OvertimeReindeer] (Один раз за столкновение; округляется вниз)",
+      "id": "50013"
+    }
+  ]
+}

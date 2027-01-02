@@ -1,0 +1,538 @@
+﻿{
+  "dataList": [
+    {
+      "id": "AtkDamageMultiplier",
+      "desc": "Наносимый урон {0}%",
+      "variation": "Наносимый урон {1}% ({0})"
+    },
+    {
+      "id": "AtkAndTakeAtkDamageMultiplier",
+      "desc": "{0}% к нанесённому и получаемому урону",
+      "variation": "{1}% к нанесённому и получаемому урону греха: {0}"
+    },
+    {
+      "id": "GiveBuffOnSucceedAttack",
+      "desc": "Наносит {0}: {1}"
+    },
+    {
+      "id": "MaxHpMultiplierRail",
+      "desc": "{0}% максимальных <color=#00ff9c>ОЗ</color>"
+    },
+    {
+      "id": "SlotWeightAdder",
+      "desc": "Количество слотов навыков {0}"
+    },
+    {
+      "id": "AtkAdder",
+      "desc": "Уровень атаки {0}"
+    },
+    {
+      "id": "DefAdder",
+      "desc": "Уровень защиты {0}"
+    },
+    {
+      "id": "AtkAdderIfNotDamagedPrevTurn",
+      "desc": "Уровень атаки {0}, пока не было получено урона по <color=#00ff9c>ОЗ</color> во время хода\n(Урон по щиту ≠ урон по <color=#00ff9c>ОЗ</color>)"
+    },
+    {
+      "id": "MaxSpeedAdderAsStack",
+      "desc": "Максимальная скорость {0}"
+    },
+    {
+      "id": "MaxSpeedAdder",
+      "desc": "Максимальная скорость {0}"
+    },
+    {
+      "id": "MinSpeedAdder",
+      "desc": "Минимальная скорость {0}"
+    },
+    {
+      "id": "TakeHpHealMultiplier",
+      "desc": "Восстановление <color=#00ff9c>ОЗ</color> от эффектов навыков и монет {0}%"
+    },
+    {
+      "id": "RecoverSelfHpOnSucceedAttackByDmg",
+      "desc": "Восстанавливает <color=#00ff9c>ОЗ</color> на {0}% от наносимого урона"
+    },
+    {
+      "id": "RecoverSelfHpOnSucceedAttackByDmgRR2",
+      "desc": "Восстанавливает <color=#00ff9c>ОЗ</color> на {0}% от наносимого урона"
+    },
+    {
+      "id": "RailEnemyBuffF",
+      "desc": "{0} к количеству затрачиваемых ЭГО Ресурсов при использовании ЭГО навыков"
+    },
+    {
+      "id": "MaxHpMultiplier",
+      "desc": "Максимальные <color=#00ff9c>ОЗ</color> {0}%"
+    },
+    {
+      "id": "AtkAndDefAdder",
+      "desc": "Уровень атаки {0}, Уровень защиты {0}"
+    },
+    {
+      "id": "GiveBuffOnRoundStartToAllAlly",
+      "desc": "Даёт всем союзникам в начале хода '{0}' × {1} и повышает его счётчик на {2}",
+      "variation": "Даёт всем союзникам в начале хода '{0}' × {1}",
+      "variation2": "Повышает в начале хода счётчик {0} всем союзникам на {1}"
+    },
+    {
+      "id": "GiveBuffOnRoundStartToAllAllyExtra",
+      "desc": "Даёт в начале хода всем союзникам '{0}' × {1} и также повышает его счётчик на {2} тем союзникам, кто его уже имеет"
+    },
+    {
+      "id": "GiveBuffOnRoundStartToAllEnemyExtra",
+      "desc": "В начале хода наносит '{0}' × {1} всем противникам и также повышает его счётчик на {2} тем противникам, кто его уже имеет"
+    },
+    {
+      "id": "LoseTurnOnRoundEnd",
+      "desc": "Счётчик понижается на {0} в конце хода"
+    },
+    {
+      "id": "Vibration",
+      "desc": "Граница Выносливости поднимется на {0} при <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провокации Тремора</link></u></color>"
+    },
+    {
+      "id": "DefAdderByStackCeilToInt",
+      "desc": "Уровень защиты понижается на 1 за каждые 4 <sprite name=\"VibrationCollapse\"><color=#e30000><u><link=\"VibrationCollapse\">Тремора</link></u></color> на себе"
+    },
+    {
+      "id": "Crack",
+      "desc": "<b>【<sprite name=\"VibrationCrack\"><color=#e30000><u><link=\"VibrationCrack\">Тремор - Разлом</link></u></color>】</b>\n· Если сумма силы и счётчика своего <sprite name=\"VibrationCrack\"><color=#e30000><u><link=\"VibrationCrack\">Тремора</link></u></color> будучи в Оглушении равна 20 и более, то уровень Оглушения повышается на 1 (Не может превысить максимальный уровень Оглушения)\n"
+    },
+    {
+      "id": "VibrationEcho",
+      "desc": "<b>【<sprite name=\"VibrationEcho\"><color=#e30000><u><link=\"VibrationEcho\">Тремор - Эхо</link></u></color>】</b>\n· <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провокация</link></u></color> этого <sprite name=\"VibrationEcho\"><color=#e30000><u><link=\"VibrationEcho\">Тремора</link></u></color> <b>наносит урон <color=#fed133>Леностью</color></b>, равный его силе\n"
+    },
+    {
+      "id": "VibrationDistribution",
+      "desc": "<b>【<sprite name=\"VibrationDistribution\"><color=#f8c200><u><link=\"VibrationDistribution\">Тремор - Распределение</link></u></color>】</b>\n· Конец хода: получает (Сумма счётчика <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> всех союзников / число живых союзников) <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышений уровня атаки</link></u></color> на следующий ход (До 5)\n"
+    },
+    {
+      "id": "VibrationChain",
+      "desc": "<b>【<sprite name=\"VibrationChain\"><color=#e30000><u><link=\"VibrationChain\">Тремор - Цепи</link></u></color>】</b>\n· <b>Сила в столкновении понижается</b> на 1 за каждые 10 <sprite name=\"VibrationChain\"><color=#e30000><u><link=\"VibrationChain\">Тремора</link></u></color> на себе (До 3)\n"
+    },
+    {
+      "id": "VibrationContinue",
+      "desc": "<b>【<sprite name=\"VibrationContinue\"><color=#e30000><u><link=\"VibrationContinue\">Тремор - Вечность</link></u></color>】</b>\n· При <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провокации</link></u></color> этого <sprite name=\"VibrationContinue\"><color=#e30000><u><link=\"VibrationContinue\">Тремора</link></u></color> эффектами навыков или монет:\n  - С шансом (Сила своего <sprite name=\"VibrationContinue\"><color=#e30000><u><link=\"VibrationContinue\">Тремора</link></u></color>)% он может спровоцироваться <b>ещё раз</b> (До 50% шанса)\n  - С шансом (Счётчик своего <sprite name=\"VibrationContinue\"><color=#e30000><u><link=\"VibrationContinue\">Тремора</link></u></color>)% он может спровоцироваться <b>ещё раз</b> (До 50% шанса)\n"
+    },
+    {
+      "id": "TimeSuspend",
+      "desc": "При активации наносит {3} урона Леностью и вызывает {0} <sprite name=\"VibrationContinue\"><color=#e30000><u><link=\"VibrationContinue\">Провокаций Тремора</link></u></color>"
+    },
+    {
+      "id": "TimeRentalTwoPersonality",
+      "name": "Одолженное время",
+      "desc": "Конец хода: получает {1} <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешки</link></u></color>, <sprite name=\"ParryingResultUp\"><color=#f8c200><u><link=\"ParryingResultUp\">Повышений силы в столкновении</link></u></color> и <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимостей</link></u></color> на следующий ход; Когда счётчик достигает 1 к концу хода, получает {0} <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывания</link></u></color> на следующий ход вместо этого",
+      "summary": ""
+    },
+    {
+      "id": "VibrationChainPersonality",
+      "name": "Тремор - Цепи",
+      "desc": "<b>【<sprite name=\"VibrationChainPersonality\"><color=#e30000><u><link=\"VibrationChainPersonality\">Тремор - Цепи</link></u></color>】</b>\n· <b>Сила в столкновении понижается</b> на 1 за каждые 10 <sprite name=\"VibrationChainPersonality\"><color=#e30000><u><link=\"VibrationChainPersonality\">Тремора</link></u></color> на себе (До 3)\n",
+      "summary": ""
+    },
+    {
+      "id": "DefSkillPowerResultAdder",
+      "desc": "Итоговая сила навыков защиты {0}"
+    },
+    {
+      "id": "TakeAtkDamageMultiplier",
+      "desc": "Получаемый урон {0}%"
+    },
+    {
+      "id": "ParryingResultAdder",
+      "desc": "Сила в столкновении {0}"
+    },
+    {
+      "id": "SkillPowerResultAdder",
+      "desc": "Итоговая сила {0}"
+    },
+    {
+      "id": "SkillPowerAdder",
+      "desc": "Базовая сила {0}"
+    },
+    {
+      "id": "PlusCoinScaleAdder",
+      "desc": "Сила положительных монет {0}"
+    },
+    {
+      "id": "MinusCoinScaleAdder",
+      "desc": "Сила отрицательных монет {0}"
+    },
+    {
+      "id": "DefaultMaxHpMultiplier",
+      "desc": "Максимальные <color=#00ff9c>ОЗ</color> {0}%"
+    },
+    {
+      "id": "ResistAdderForLastBoss",
+      "desc": "{0} сопротивление финального босса третьей секции {1}"
+    },
+    {
+      "id": "MRR519P",
+      "desc": "Каждый раз, когда союзник умирает, наносит фиксированный урон всем противникам, равный 20% от максимальных <color=#00ff9c>ОЗ</color>"
+    },
+    {
+      "id": "HealSelfOnSucceedAttackByDmgRatio",
+      "desc": "При ударе, если удар нанёс урон цели, восстанавливает {0}% от нанесённого урона"
+    },
+    {
+      "id": "MRR524P",
+      "desc": "Навыки всех союзников наносят на 1% больше урона за каждые 10 {0} на себе (До 30%)"
+    },
+    {
+      "id": "MRR525",
+      "desc": "Конец хода: счётчик {0} понижается на {0}"
+    },
+    {
+      "id": "CoinScaleAdderByAtkType",
+      "desc": "{0} навыки получают +{1} к Силе положительных монет и -{1} к Силе отрицательных"
+    },
+    {
+      "id": "GiveBuffOnReleaseStandBy",
+      "desc": "Получает '{0}' × {1} при входе в бой"
+    },
+    {
+      "id": "MRR532",
+      "desc": "После использования ЭГО навыков (Не коррозии), тратит 1 ЭГО Ресурс трёх 3 случайных типов грехов с более чем 1 количеством"
+    },
+    {
+      "id": "LacerationStackAndTurnAdder",
+      "desc": "+{0} к наносимым силе и счётчику {1} эффектами навыков и монет"
+    },
+    {
+      "id": "MRR536",
+      "desc": "При получении урона от навыка, получает один из следующих эффектов: {0}, {1} (До 4 раз)"
+    },
+    {
+      "id": "MRR540",
+      "desc": "Навыки, которые тратят {0}, получают +1 к Итоговой силе и наносят на 10% больше урона"
+    },
+    {
+      "id": "MRR541",
+      "desc": "Когда главной целью является противник с наименьшим {1}, Итоговая сила навыка +{0}"
+    },
+    {
+      "id": "MRR518P",
+      "desc": "Начало боевой фазы: 3 самые первые выбранные Идентичности получают 10 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color>"
+    },
+    {
+      "id": "MRR520P",
+      "desc": "При смерти, наносит фиксированный урон всем противникам или частям аномалии, равный {0}% от своих максимальных <color=#00ff9c>ОЗ</color>"
+    },
+    {
+      "id": "MRR517",
+      "desc": "При получении урона от навыка, получает 2 Повышения уровня атаки на следующий ход (До 6)"
+    },
+    {
+      "id": "MRR5051",
+      "desc": "При попадании навыками, которые тратят 8 и более единиц счётчика {0}: {1} сопротивление цели ослабляется на 0.1 до конца битвы (Единожды за навык на противника; до ослабления на 0.3 в итоге)"
+    },
+    {
+      "id": "MRR5052",
+      "desc": "Навыки, которые повышают или тратят счётчик {0} наносят на (10 + (Потраченный счётчик × 2))% больше урона (До 50%)"
+    },
+    {
+      "id": "MRR506",
+      "desc": "Конец хода: для каждого статусного эффекта, против противников с 2+ единицами его счётчика, наносит урон {1}, равный {0} на каждой цели; затем снижает счётчик {0} на 1, провоцирует {2} единожды и понижает счётчик {3} на 1"
+    },
+    {
+      "id": "MRR507",
+      "desc": "Навыки, которые наносят {0} или повышают его счётчик, получают +2 к Итоговой силе"
+    },
+    {
+      "id": "MRR508",
+      "desc": "На ({0} цели)% целям с менее чем 0 <color=#80c9ff>СД</color> или без <color=#80c9ff>СД</color> (До 45%)"
+    },
+    {
+      "id": "MRR509P",
+      "desc": "На {0}% больше урона повреждённым или оглушённым частям"
+    },
+    {
+      "id": "GiveBuffOnFirstRoundStartPerWave",
+      "desc": "Начало первого хода волны: даёт '{0}' × {1} и повышает его счётчик на {2}"
+    },
+    {
+      "id": "GiveBuffOnBattleStartAR",
+      "desc": "Если был активирован резонанс {0}, все союзники получают {2} {1} и его счётчик повышается на {3} в начале боевой фазы"
+    },
+    {
+      "id": "MRR511PMaxSpeedAdder",
+      "desc": "#1 Выбранная Идентичность: максимальная скорость +1"
+    },
+    {
+      "id": "MRR511PMinSpeedAdder",
+      "desc": "#1 Выбранная Идентичность: минимальная скорость +1"
+    },
+    {
+      "id": "MRR511PMinSpeedChangeSkill",
+      "desc": "#1 Выбранная Идентичность: количество копий первого навыка -1, количество копий третьего навыка +1"
+    },
+    {
+      "id": "MRR512",
+      "desc": "Начиная с #7 Выбранной Идентичности, в начале хода вступления на поле боя, восстанавливает {0} <color=#80c9ff>СД</color>, получает {2} {1} на эту битву, а так же {3} ЭГО Ресурсов за каждый грех своего первого, второго и третьего навыков"
+    },
+    {
+      "id": "AddSinStockOnKillTargetByUsedSkillAttribute",
+      "desc": "После использования атаки или контратаки, если противник убит, даёт {0} ЭГО Ресурсов греха использованного навыка (Единожды за навык; ЭГО навыки тоже учитываются)"
+    },
+    {
+      "id": "MRR514",
+      "desc": "Когда запасные противники входят на поле боя, наносит им 5 Кровотечения и повышает его счётчик на 3 в начале боевой фазы. Если среди союзников имеется <Кровожад>: при соблюдении вышеописанных условий активирует кровотечение на всех противниках и понижает его счётчик на 1"
+    },
+    {
+      "id": "EnemyLevelTextOnly",
+      "desc": "Уровень противников {0}"
+    },
+    {
+      "id": "MRR501",
+      "desc": "{0} к <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огню</link></u></color>, <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечению</link></u></color>, <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремору</link></u></color>, <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыву</link></u></color>, и <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопанию</link></u></color>, наносимым противникам эффектами навыков или монет"
+    },
+    {
+      "id": "TakeBuffTurnAdder",
+      "desc": "{1} к счётчику {0}, полученному от союзников от эффектов монет или навыков"
+    },
+    {
+      "id": "MRR503",
+      "desc": "{0} союзников с наименьшей <color=#80c9ff>СД</color> восстанавливают {1} <color=#80c9ff>СД</color> в конце хода (За исключением паники или <sprite name=\"EgoErode\"><color=#9f6a3a><u>Коррозии ЭГО</u></color>)"
+    },
+    {
+      "id": "CriticalDamageBoostWithBuffUse",
+      "desc": "При критическом попадании и более чем '{0}' × {1}, тратит до {1} после этого числа, что бы нанести на (Потраченное количество × {2})% больше урона при критическом попадании (До {3}%)"
+    },
+    {
+      "id": "GainSinStockOnDieByDefaultSkill",
+      "desc": "При смерти даёт ЭГО Ресурсы, равные греху и рангу каждого из своих навыков"
+    },
+    {
+      "id": "MRR547",
+      "desc": "Начало хода: все навыки противников получают +1~3 к Итоговой силе"
+    },
+    {
+      "id": "MRR544",
+      "desc": "Начало хода: все навыки союзников получают +1~3 к Итоговой силе"
+    },
+    {
+      "id": "MRR551",
+      "desc": "Начало хода: при максимальных <color=#00ff9c>ОЗ</color> получает '{0}' × {1} и повышает его счётчик на {2} (Единожды за часть аномалии в битве)"
+    },
+    {
+      "id": "MRR552",
+      "desc": "При смерти 1 союзник с наименьшими текущими <color=#00ff9c>ОЗ</color> получает '{0}' × {1} на следующий ход"
+    },
+    {
+      "id": "MRR553",
+      "desc": "ЭГО навыки наносят на {0}% больше урона"
+    },
+    {
+      "id": "MRR521",
+      "desc": "Убирает первую границу выносливости"
+    },
+    {
+      "id": "MRR557",
+      "desc": "На (10 + (Сила + счётчик '{0}')% больше урона при критическом попадании (До 50%)"
+    },
+    {
+      "id": "LacerationStackAndTurnAdderIfNotZero",
+      "desc": "+{0} к наносимым силе и счётчику '{1}' эффектами навыков и монет"
+    },
+    {
+      "id": "AttackDmgMultiplierSpecificType",
+      "desc": "{0} навыки наносят на 30% больше урона"
+    },
+    {
+      "id": "MRR565MaxSpeedAdder",
+      "desc": "Максимальная скорость {0}"
+    },
+    {
+      "id": "MRR565MinSpeedAdder",
+      "desc": "Минимальная скорость {0}"
+    },
+    {
+      "id": "DefaultLevelAdder",
+      "desc": "Базовый Уровень атаки {0}, Базовый Уровень защиты {0}"
+    },
+    {
+      "id": "VibrationIgnition",
+      "desc": "【<sprite name=\"VibrationIgnition\"><color=#e30000><u><link=\"VibrationIgnition\">Тремор - Ожог</link></u></color>】\n· <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провокация</link></u></color> этого <sprite name=\"VibrationIgnition\"><color=#e30000><u><link=\"VibrationIgnition\">Тремора</link></u></color> <b>наносит урон <color=#fe0101>Гневом</color></b> в количестве (Сумма силы <sprite name=\"VibrationIgnition\"><color=#e30000><u><link=\"VibrationIgnition\">Тремора</link></u></color> и <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color> / 2), понижая счётчик <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color> на 1\n"
+    },
+    {
+      "id": "Heishou10212",
+      "desc": "<b>【Стая Хэйшоу - Адепт Ветви «Мао» Фауст】</b>\nПолучает на 5% меньше урона от атак\n"
+    },
+    {
+      "id": "Heishou10411",
+      "desc": "<b>【Стая Хэйшоу - Ветвь «Мао» Рёшу】</b>\nНаносит на 5% больше урона целям с меньшей Скоростью\n"
+    },
+    {
+      "id": "Heishou11112",
+      "desc": "<b>【Стая Хэйшоу - Ветвь «Мао» Отис】</b>\nПовышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> на 1 своей первой за ход Односторонней атакой\n"
+    },
+    {
+      "id": "Heishou10912",
+      "desc": "<b>【Стая Хэйшоу - Ветвь «Сы» Родион】</b>\nНаносит 1 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыв</link></u></color> при Критическом попадании (До 3 раз за ход)\n"
+    },
+    {
+      "id": "Heishou11212",
+      "desc": "<b>【Стая Хэйшоу - Ветвь «Сы» Грегор】</b>\nПовышает счётчик своего <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> на 1 при нанесении урона эффектом <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> (Единожды за ход)\n"
+    },
+    {
+      "id": "Heishou11014",
+      "desc": "<b>【Стая Хэйшоу - Ветвь «Ю» Синклер】</b>\nНаносит цели 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color> при нанесении <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> или повышении его счётчика своими навыками (До 3 раз за ход)\n"
+    },
+    {
+      "id": "Heishou10114",
+      "desc": "<b>【Стая Хэйшоу - Адепт Ветви «У» И Сан】</b>\n<sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провоцирует Тремор</link></u></color> при попадании последней монетой своих <link=\"ATL_Breath\"><u>Б</u>азовых</link> навыков (Единожды за ход)\n"
+    },
+    {
+      "id": "GiveMpDmgAsValueOnRESelf",
+      "desc": "Конец каждого хода: союзники теряют {0} <color=#80c9ff>СД</color>"
+    },
+    {
+      "id": "GiveHpDmgAsValueAndIncreaseOnRESelf",
+      "desc": "Конец хода: союзники получают {0} фиксированного урона, фиксированный урон увеличивается на {1} с каждым ходом (До {2})"
+    },
+    {
+      "id": "CantRecoverMpOverValue",
+      "desc": "<color=#80c9ff>СД</color> не поднимается выше {0}"
+    },
+    {
+      "id": "MD6LimitTest105",
+      "desc": "Затрачиваемые ЭГО Ресурсы увеличиваются на {0}"
+    },
+    {
+      "id": "RemoveFirstBreakSection",
+      "desc": "Первая граница выносливости исчезает"
+    },
+    {
+      "id": "MinSpeedAdderIncludeFirstTurn",
+      "desc": "Минимальная скорость {0}"
+    },
+    {
+      "id": "MaxSpeedAdderIncludeFirstTurn",
+      "desc": "Максимальная скорость {0}"
+    },
+    {
+      "id": "DefaultMaxHpMultiplierBossRoomOnly",
+      "desc": "Максимальные <color=#00ff9c>ОЗ</color> босса {0}%"
+    },
+    {
+      "id": "MaxHpReducerMirrorDungeonPersonality",
+      "desc": "Максимальные <color=#00ff9c>ОЗ</color> {0}%"
+    },
+    {
+      "id": "VibrationBleeding",
+      "desc": "<b>【<sprite name=\"VibrationBleeding\"><color=#e30000><u><link=\"VibrationBleeding\">Тремор - Кровоизлияние</link></u></color>】</b>\n· <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провокация</link></u></color> этого <sprite name=\"VibrationBleeding\"><color=#e30000><u><link=\"VibrationBleeding\">Тремора</link></u></color> <b>наносит урон <color=#fe6f01>Похотью</color></b> в количестве (Сумма силы своего <sprite name=\"VibrationBleeding\"><color=#e30000><u><link=\"VibrationBleeding\">Тремора</link></u></color> и <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> / 2), понижая счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> на 1\n"
+    },
+    {
+      "id": "Heishou10714",
+      "desc": "<b>【Стая Хэйшоу - Адепт ветви «Ю» Хитклиф】</b>\nПри попадании <link=\"ATL_Breath\"><u>Б</u>азовыми</link> навыками с грехом <color=#a5fe06>Чревоугодия</color> наносит ещё 5% от нанесённого урона в виде дополнительного урона <color=#fe0101>Гневом</color>\n"
+    },
+    {
+      "id": "Heishou10313",
+      "desc": "<b>【Стая Хэйшоу - Ветвь «Вэй» Дон Кихот】</b>\nНаносит 1 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color> при нанесении силы или счётчика <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> своими навыками (До 3 раз за ход)\n"
+    },
+    {
+      "id": "MD7LimitGiveBuffAllyDie",
+      "desc": "Следующий ход после смерти союзника: получает '{0}' × {1} и его счётчик повышается на {2} (До {3} раз за ход)",
+      "variation": "При смерти союзника: получает '{0}' × {1} на следующий ход (До {2} раз за ход)",
+      "variation2": "При смерти союзника: счётчик эффекта '{0}' повышается на {1} в следующем ходе (До {2} раз за ход)"
+    },
+    {
+      "id": "MD7LimitGiveBuffAllyDieAlt",
+      "desc": "Следующий ход после смерти союзника: получает '{0}' × {1} и его счётчик повышается на {2} (До {3} раз за ход)",
+      "variation": "При смерти союзника: получает '{0}' × {1} на следующий ход (До {2} раз за ход)",
+      "variation2": "При смерти союзника: счётчик эффекта '{0}' повышается на {1} в следующем ходе (До {2} раз за ход)"
+    },
+    {
+      "id": "RecoverSelfMpOnRoundStart",
+      "desc": "Начало хода: восстанавливает {0} <color=#80c9ff>СД</color>"
+    },
+    {
+      "id": "MD7LimitGiveShield",
+      "desc": "Получает {0} <color=#366ffb>OЗ Щита</color>"
+    },
+    {
+      "id": "MD7LimitSinBuffGiveBooster",
+      "desc": "Навыки наносят в {0} раз(а) больше <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color>, <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>, <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color>, <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> и <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>"
+    },
+    {
+      "id": "GiveRandomNegativeSinbuffOnRoundStart",
+      "desc": "Начало хода: получает {0} силы одного из следующих эффектов: <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color>, <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>, <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремор</link></u></color>, <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыв</link></u></color> или <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color>"
+    },
+    {
+      "id": "MD7LimitMpAdjuster",
+      "desc": "Начало хода: восстанавливает {0} <color=#80c9ff>СД</color> (Если все свои навыки имеют отрицательные монеты, теряет {1} <color=#80c9ff>СД</color> вместо этого)"
+    },
+    {
+      "id": "SpiderHouse10115",
+      "desc": "<b>「Отец-воспитатель Указательного」</b> И Сан: последняя монета <link=\"ATL_Breath\"><u>Б</u>азовых</link> Атакующих навыков становится <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечной</link></u></color>, наносит на 10% больше урона <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Вечными монетами</link></u></color> <link=\"ATL_Breath\"><u>Б</u>азовых</link> Атакующих навыков"
+    },
+    {
+      "id": "SpiderHouse10314",
+      "desc": "<b>「Посредник Указательного」</b> Дон Кихот: получает 2 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> при использовании <link=\"ATL_Breath\"><u>Б</u>азовых</link> Атакующих навыков, наносит 1 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color> при Критических попаданиях <link=\"ATL_Breath\"><u>Б</u>азовыми</link> Атакующими навыками"
+    },
+    {
+      "id": "SpiderHouse10814",
+      "desc": "<b>「Ученица Среднего」</b> Измаил: получает 2 Уровня Защиты, наносит на 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color> больше своими <link=\"ATL_Breath\"><u>Б</u>азовыми</link> навыками"
+    },
+    {
+      "id": "SpiderHouse10614",
+      "desc": "<b>「Отец-воспитатель Безымянного」</b> Хон Лу: получает <sprite name=\"MelodyBodyArt\"><color=#f8c200><u><link=\"MelodyBodyArt\">Мелодию, вызывающую трепет</link></u></color>"
+    },
+    {
+      "id": "SpiderHouse10215",
+      "desc": "<b>「Ученица Безымянного」</b> Фауст: получает <color=#366ffb>OЗ Щита</color> в начале каждого хода, равные 10% от текущих <color=#00ff9c>ОЗ</color>"
+    },
+    {
+      "id": "SpiderHouse11015",
+      "desc": "<b>「Ученик Мизинца」</b> Синклер: повышает свой счёчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> на 1 и получает 1 <sprite name=\"CriticalDamageUp\"><color=#f8c200><u><link=\"CriticalDamageUp\">Повышение Критического урона</link></u></color> в начале каждого хода."
+    },
+    {
+      "id": "SojiRyoshuEntangle",
+      "desc": "Максимальное значение: 4\n· Значение этого эффекта повышается на 1 каждый раз, когда Идентичности Отцов-воспитателей Дома Пауков умирают во время битвы\n- Получает уникальные эффекты в зависимости от умерших Идентичностей Дома Пауков\n· Получает на 7.5% меньше урона за каждую единицу значения"
+    },
+    {
+      "id": "Railway6PowderBuff",
+      "desc": "· Сопротивление к греху \"{0}\" ослабляется на {2}\n· Сопротивление к типу физ. урона \"{1}\" ослабляется на {2}",
+      "variation": "Сопротивление к типу урона \"{1}\" ослабляется на {2}",
+      "variation2": "Без эффекта"
+    },
+    {
+      "id": "SpiderHouse11115",
+      "desc": "<b>「Отец-воспитатель Среднего」</b> Отис: получает на 20% меньше урона, получает 1 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышение уровня атаки</link></u></color> будучи атакованной (До 2 раз за ход)"
+    },
+    {
+      "id": "SpiderHouse10916",
+      "desc": "<b>「Отец-воспитатель Большого」</b> Родион: Защитные навыки получают +1 к Силе монет, <link=\"ATL_Breath\"><u>Б</u>азовые</link> Атакующие навыки наносят на 10% больше урона имеющим <color=#366ffb>OЗ Щита</color> целям"
+    },
+    {
+      "id": "SpiderHouse10716",
+      "desc": "<b>「Ученик Большого」</b> Хитклиф: при победе в столкновении своим <link=\"ATL_Breath\"><u>Б</u>азовым</link> навыком наносит цели 2 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> и <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провоцирует его</link></u></color>, понижая счётчик на 1 (До 2 раз за ход)"
+    },
+    {
+      "id": "VibrationFocusing",
+      "desc": "<b>【<sprite name=\"VibrationContinue\"><color=#e30000><u><link=\"VibrationContinue\">Тремор - Консервация</link></u></color>】</b>\n· <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провокация</link></u></color> этого <sprite name=\"VibrationFocusing\"><color=#e30000><u><link=\"VibrationFocusing\">Тремора</link></u></color> <b>наносит урон <color=#fed133>Леностью</color></b> в размере (60 + (Сила <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color> атакующего × 8))% от силы <sprite name=\"VibrationFocusing\"><color=#e30000><u><link=\"VibrationFocusing\">Тремора</link></u></color> (До 120%), после чего его счётчик понижается на 1\n  - Счётчик <sprite name=\"VibrationFocusing\"><color=#e30000><u><link=\"VibrationFocusing\">Тремора</link></u></color> не понижается, если атакующим является Идентичность «Ле Нуар»\n· Граница Выносливости повышается на силу своего <sprite name=\"VibrationFocusing\"><color=#e30000><u><link=\"VibrationFocusing\">Тремора</link></u></color> при получении урона от навыков, которые <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провоцируют Тремор</link></u></color>\n"
+    },
+    {
+      "id": "RougeFamilySinclair",
+      "desc": "Следующие эффекты активируются для <b>「От-кутюр::Багряного бога «Ле Руж»」</b> Синклера в зависимости от текущего состояния других Идентичностей «Ле Руж» (Эффекты остаются активными даже после их смерти):\n"
+    },
+    {
+      "id": "RougeFamily10816",
+      "desc": "<b>「От Кутюр::Бутик дю «Руж»」</b> Измаил:\n· Когда Измаил в состоянии <sprite name=\"RougeIshmaelEclose\"><color=#a16a3b><u><link=\"RougeIshmaelEclose\">Полного преображения</link></u></color>: максимальные <color=#00ff9c>ОЗ</color> Синклера увеличиваются на 10%, Синклер восстанавливает свои <color=#00ff9c>ОЗ</color> на 5% от наносимого своими <link=\"ATL_Breath\"><u>Б</u>азовыми</link> Атакующими навыками урона (До 5 раз за ход; округляется вверх)\n"
+    },
+    {
+      "id": "RougeFamily10717",
+      "desc": "<b>「От-кутюр::Король иглоделия «Ле Руж»」</b> Хитклиф:\n· При попадании альтернативным третьим навыком <color=#014fd6>「Требование 【La Demande】」</color> повышает счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRougeAlly\">Пульсации</link></u></color> на 1 и восстанавливает себе 5% <color=#00ff9c>ОЗ</color>\n"
+    },
+    {
+      "id": "RougeFamily11217",
+      "desc": "<b>「От-кутюр::Гнездо мотков «Ле Руж» 2-го подземного этажа」</b> Грегор:\n· Когда Грегор имеет максимальное значение <sprite name=\"RougeGregWarmUp\"><color=#f8c200><u><link=\"RougeGregWarmUp\">Переплетённости в багрянце</link></u></color>: максимальный счётчик <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRougeAlly\">Пульсации</link></u></color> Синклера увеличивается на 5; Синклер повышает счётчик своей <sprite name=\"ChargeRouge\"><color=#f8c200><u><link=\"ChargeRougeAlly\">Пульсации</link></u></color> на 5 при использовании альтернативных третьих навыков <color=#fe6f01>「Ненасытность 【La Voracité】」</color> и <color=#fe6f01>「Кастрация 【La Castration】」</color>\n"
+    },
+    {
+      "id": "Heishou10516",
+      "desc": "<b>【Стая Хэйшоу - Адепт ветви «Сы» Мерсо】</b>\n<link=\"ATL_Breath\"><u>Б</u>азовые</link> навыки получают +2 к Итоговой силе; при активации <sprite name=\"HeishouCombo\"><color=#9f6a3a><u><link=\"HeishouCombo\">Возвышенного указа</link></u></color> даёт участвующей Идентичности 2 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышения урона</link></u></color>; когда Идентичности Корп. H входят в битву из запаса или возвращаются из <link=\"ATL_Agility\"><u>О</u>тступления</link>, даёт им 2 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышения урона</link></u></color>"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+﻿{
+  "dataList": [
+    {
+      "id": 9840,
+      "name": "Кепка Корп. W стандартного выпуска",
+      "desc": "При использовании навыка, который повышает счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>, даёт <sprite name=\"EmergencyChargeForceField\"><color=#f8c200><u><link=\"EmergencyChargeForceField\">Экстренную барьерную батарею</link></u></color> в количестве полученного счётчика. (До 7)",
+      "simpleDesc": [
+        {
+          "abilityID": 9840,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9841,
+      "name": "Снаряжение агента зачистки - Тип C",
+      "desc": "При использовании навыка, который повышает счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>, даёт <sprite name=\"EmergencyChargeForceField\"><color=#f8c200><u><link=\"EmergencyChargeForceField\">Экстренную барьерную батарею</link></u></color> в количестве полученного счётчика. (До 7)\n\nНавыки, которые тратят счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>, наносят на (Количество Идентичностей в текущей команде, которые получают или тратят счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>)% больше урона.\n\nНавыки, которые тратят счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>, получают +3 к Силе в столкновении и наносят на 15% больше урона.\n- Использование этих навыков повышает счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> на 1 и даёт 1 <sprite name=\"ChargeForceField\"><color=#f8c200><u><link=\"ChargeForceField\">Зарядный барьер</link></u></color>. (Единожды за ход на Идентичность)\n\nСледующие эффекты активируются для Идентичностей Корп. W:\n- Даёт (Количество Идентичностей Корп. W на поле боя / 3) <sprite name=\"ChargeLoad\"><color=#f8c200><u><link=\"ChargeLoad\">Нагрузки</link></u></color> в начале хода; (До 2; округляется вниз)\n- Даёт 1 <sprite name=\"PlusCoinValueUp\"><color=#f8c200><u><link=\"PlusCoinValueUp\">Усиление положительных монет</link></u></color> Агентам зачистки 2-го уровня;\n- При попадании по противнику (ЭГО навыки тоже учитываются) наносит ему 2 <sprite name=\"TakeHpHealReduce\"><color=#e30000><u><link=\"TakeHpHealReduce\">Понижения восстановления ОЗ</link></u></color>; (Единожды за ход на противника)\n- Даёт 5 <sprite name=\"ChargeForceField\"><color=#f8c200><u><link=\"ChargeForceField\">Зарядных барьеров</link></u></color> при получении урона от любого эффекта кроме прямого урона; (Единожды за ход)\n- Второй навык получает +3 к Силе в столкновении и наносит на 15% больше урона;\n- Третий навык наносит на (Количество Идентичностей Корп. W на поле боя × 6.25)% больше урона.\n\nСреди наносящих своими <link=\"ATL_Breath\"><u>Б</u>азовыми</link> навыками <sprite name=\"DimensionRift\"><color=#e30000><u><link=\"DimensionRift\">Пространственный разлом</link></u></color> Идентичностей на поле боя, одна из них с самым ранним порядковым номером начинает считаться Идентичностью Корп. W.",
+      "simpleDesc": [
+        {
+          "abilityID": 9841,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 98411,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 98412,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 98413,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 98414,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 98415,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 98416,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 98417,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 98418,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9842,
+      "name": "Кровавая плоть, плотская кровь",
+      "desc": "Этот ЭГО Дар усиливается в зависимости от числа Идентичностей в текущей команде, которые могут поглощать <sprite name=\"BloodDinner\"><color=#9f6a3a><u><link=\"BloodDinner\">Кровавое пиршество</link></u></color> своими <link=\"ATL_Breath\"><u>Б</u>азовыми</link> Атакующими навыками. Их количество отмечается буквой \"N\" ниже.\n\nНачало первого хода волны: увеличивает <sprite name=\"BloodDinner\"><color=#9f6a3a><u><link=\"BloodDinner\">Кровавое пиршество</link></u></color> на (N × 20), после чего наносит 3 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> и повышает его счётчик на 3 всем противникам. (До 100 <sprite name=\"BloodDinner\"><color=#9f6a3a><u><link=\"BloodDinner\">Кровавого пиршества</link></u></color>)\n\nСоюзники получают на (N × 10)% меньше урона от <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>. (До 40%; округляется вверх; не влияет на количество создаваемого <sprite name=\"BloodDinner\"><color=#9f6a3a><u><link=\"BloodDinner\">Кровавого пиршества</link></u></color>)\n\nПротивники получают на (N × 5)% больше урона от <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>. (До 20%)",
+      "simpleDesc": [
+        {
+          "abilityID": 9842,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 98421,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 98422,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9843,
+      "name": "Глефа из застывшей крови",
+      "desc": "Начало битвы: все союзники получают (Число Идентичностей в текущей команде, которые могут поглощать <sprite name=\"BloodDinner\"><color=#9f6a3a><u><link=\"BloodDinner\">Кровавое пиршество</link></u></color> своими <link=\"ATL_Breath\"><u>Б</u>азовыми</link> Атакующими навыками - 2) <sprite name=\"BloodArmorCasting\"><color=#f8c200><u><link=\"BloodArmorCasting\">Литой застывшей крови</link></u></color>. (До 3)",
+      "simpleDesc": [
+        {
+          "abilityID": 9843,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9205,
+      "name": "Колба с цельной кровью",
+      "desc": "При убийстве противников увеличивает <sprite name=\"BloodDinner\"><color=#9f6a3a><u><link=\"BloodDinner\">Кровавое пиршество</link></u></color> на (Максимальные <color=#00ff9c>ОЗ</color> убитого противника / 10). (До 50)\n\nКонец хода: если во время хода умер кто-либо из союзников, то все остальные получают 2 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышения силы атаки</link></u></color> на следующий ход.",
+      "simpleDesc": [
+        {
+          "abilityID": 9205,
+          "simpleDesc": "Увеличивает <sprite name=\"BloodDinner\"><color=#9f6a3a><u><link=\"BloodDinner\">Кровавое пиршество</link></u></color>"
+        },
+        {
+          "abilityID": 92051,
+          "simpleDesc": "Даёт <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышение силы атаки</link></u></color>"
+        }
+      ]
+    },
+    {
+      "id": 9206,
+      "name": "Опускающийся сангвинический аромат",
+      "desc": "Союзник, чьи текущие <color=#00ff9c>ОЗ</color> были наименьшими перед началом боевой фазы, восстаналивает на протяжении хода 3% от максимальных <color=#00ff9c>ОЗ</color> при попаданиях наносящими <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> или <sprite name=\"PersonalityLaceration\"><color=#a16a3b><u>Особое Крoвотечение</u></color> Атакующими навыками. (До 2 раз за ход)\n\nСила в столкновении +1 против целей с <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечением</link></u></color> или <sprite name=\"PersonalityLaceration\"><color=#a16a3b><u>Особым Кровотечением</u></color> теми навыками, которые наносят <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> или <sprite name=\"PersonalityLaceration\"><color=#a16a3b><u>Особое Крoвотечение</u></color>.\n- Если 5 и более Идентичностей в команде имеют такие Атакующие навыки, то урон дополнительно повышается на 10%;\n- Если 10 и более Идентичностей в команде имеют такие Атакующие навыки, то Сила в столкновении +2 и на 15% больше урона вместо этого.",
+      "simpleDesc": [
+        {
+          "abilityID": 9206,
+          "simpleDesc": ""
+        },
+        {
+          "abilityID": 92061,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9818,
+      "name": "Отбракованная пространственная перчатка",
+      "desc": "При нанесении противнику урона навыком, который тратит счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>: его наиболее слабое физическое <link=\"MDHcFaBd\"><u>С</u>опротивление</link> дополнительно ослабляется на <b>0.1</b> в течение хода. (Единожды за ход)",
+      "simpleDesc": [
+        {
+          "abilityID": 9818,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 19818,
+      "name": "Отбракованная пространственная перчатка+",
+      "desc": "При нанесении противнику урона навыком, который тратит счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>: его наиболее слабое физическое <link=\"MDHcFaBd\"><u>С</u>опротивление</link> дополнительно ослабляется на <b>0.1</b> в течение хода<style=\"upgradeHighlight\">, а также ему наносится 1 <sprite name=\"VioletResistDown\"><color=#e30000><u><link=\"VioletResistDown\">Ослабление сопротивления к Зависти</link></u></color></style>. (Единожды за ход)",
+      "simpleDesc": [
+        {
+          "abilityID": 19818,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 29818,
+      "name": "Отбракованная пространственная перчатка++",
+      "desc": "При нанесении противнику урона навыком, который тратит счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>: его наиболее слабое физическое <link=\"MDHcFaBd\"><u>С</u>опротивление</link> дополнительно ослабляется на <b>0.1</b> в течение хода, а также ему наносится 1 <sprite name=\"VioletResistDown\"><color=#e30000><u><link=\"VioletResistDown\">Ослабление сопротивления к Зависти</link></u></color><style=\"upgradeHighlight\"> и 1 <sprite name=\"AzureResistDown\"><color=#e30000><u><link=\"AzureResistDown\">Ослабление сопротивления к Унынию</link></u></color></style>. (<style=\"upgradeHighlight\">До 2 раз</style> за ход)",
+      "simpleDesc": [
+        {
+          "abilityID": 29818,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9817,
+      "name": "Синий звёздный осколок",
+      "desc": "Противники в Низком Духе или Панике получают -1 к Итоговой силе. (Активируется для противников без Силы Духа, если они имеют 25 и более <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>)\n- Наносит 2 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижения уровня защиты</link></u></color> на следующий ход этим противникам при нанесении им урона навыками, которые наносят <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color>, повышают его счётчик или наносят <sprite name=\"PersonalitySinking\"><color=#a16a3b><u>Особое Утoпание</u></color>. (До 2 раз за ход)",
+      "simpleDesc": [
+        {
+          "abilityID": 9817,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 19817,
+      "name": "Синий звёздный осколок+",
+      "desc": "Противники в Низком Духе или Панике получают -<style=\"upgradeHighlight\">2</style> к Итоговой силе. (Активируется для противников без Силы Духа, если они имеют <style=\"upgradeHighlight\">15</style> и более <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>)\n- Наносит <style=\"upgradeHighlight\">3</style> <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижения уровня защиты</link></u></color> на следующий ход этим противникам при нанесении им урона навыками, которые наносят <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color>, повышают его счётчик или наносят <sprite name=\"PersonalitySinking\"><color=#a16a3b><u>Особое Утoпание</u></color>. (До 2 раз за ход)",
+      "simpleDesc": [
+        {
+          "abilityID": 19817,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 29817,
+      "name": "Синий звёздный осколок++",
+      "desc": "Противники в Низком Духе или Панике получают -<style=\"upgradeHighlight\">3</style> к Итоговой силе. (Активируется для противников без Силы Духа, если они имеют <style=\"upgradeHighlight\">10</style> и более <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>)\n- Наносит 3 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижения уровня защиты</link></u></color> на следующий ход этим противникам при нанесении им урона навыками, которые наносят <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color>, повышают его счётчик или наносят <sprite name=\"PersonalitySinking\"><color=#a16a3b><u>Особое Утoпание</u></color>. (До <style=\"upgradeHighlight\">3</style> раз за ход)",
+      "simpleDesc": [
+        {
+          "abilityID": 29817,
+          "simpleDesc": ""
+        }
+      ]
+    }
+  ]
+}

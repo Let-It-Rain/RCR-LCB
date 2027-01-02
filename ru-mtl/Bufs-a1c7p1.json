@@ -1,0 +1,186 @@
+﻿{
+  "dataList": [
+    {
+      "id": "BloodScissor",
+      "name": "Окровавленные лезвия ножниц",
+      "desc": "Первая фаза <sprite name=\"BloodScissor\"><color=#f8c200><u><link=\"BloodScissor\">Окровавленных лезвий ножниц</link></u></color>\nМаксимальное значение: 10\n\n· Когда значение превысит 10 и 20, перейдёт во вторую и третью фазу соответственно",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "BloodScissorTwo",
+      "name": "Окровавленные лезвия ножниц II",
+      "desc": "Вторая фаза <sprite name=\"BloodScissorTwo\"><color=#f8c200><u><link=\"BloodScissorTwo\">Окровавленных лезвий ножниц</link></u></color>\nМаксимальное значение: 20\n· Получает 1 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышение уровня атаки</link></u></color> и 1 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижение уровня защиты</link></u></color> в начале хода за каждые 5 накопленного значения\n\n· Когда значение превысит 20, перейдёт в третью фазу\n· Когда значение упадёт до 10 и ниже, вернётся на предыдущую фазу",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "BloodScissorThree",
+      "name": "Окровавленные лезвия ножниц III",
+      "desc": "Третья фаза <sprite name=\"BloodScissorThree\"><color=#f8c200><u><link=\"BloodScissorThree\">Окровавленных лезвий ножниц</link></u></color>\nМаксимальное значение: 30\n· Получает 2 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> и 1 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижение уровня защиты</link></u></color> в начале хода за каждые 5 накопленного значения\n\n· Когда значение упадёт до 20 и ниже, вернётся на предыдущую фазу",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "BloodDinner",
+      "name": "Кровавое пиршество",
+      "desc": "Может достигать 999\n· Значение этого эффекта отражает весь урон от <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>, нанесённый в этой битве (Оно общее для всех участников битвы)\n· Если среди союзников есть более старший Сородич, который также поглощает <sprite name=\"BloodDinner\"><color=#9f6a3a><u><link=\"BloodDinner\">Кровавое пиршество</link></u></color>, то этот не сможет поглотить его, пока более старший Сородич не сделает это первым",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "BloodDinner_Accumulation",
+      "name": "Поглощённое кровавое пиршество",
+      "desc": "Может достигать 999\n· Общее количество поглощённого <sprite name=\"BloodDinner\"><color=#9f6a3a><u><link=\"BloodDinner\">Кровавого пиршества</link></u></color> этим участником битвы: {0}",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "FamineBlood_LowMorale",
+      "name": "Голод (Низкий Дух)",
+      "desc": "Получает 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color> и 2 <sprite name=\"ResultEnhancement\"><color=#f8c200><u><link=\"ResultEnhancement\">Повышения силы</link></u></color>",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "FamineBlood_Panic",
+      "name": "Голод (Паника)",
+      "desc": "Получает 2 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывания</link></u></color> и 4 <sprite name=\"ResultEnhancement\"><color=#f8c200><u><link=\"ResultEnhancement\">Повышения силы</link></u></color>",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "DuelDeclaration_Camille",
+      "name": "Вызван Камиллом на дуэль",
+      "desc": "· В столкновении между Камиллом и целью, которой была <sprite name=\"DuelDeclaration\"><color=#9f6a3a><u><link=\"DuelDeclaration\">Объявлена дуэль</link></u></color>, первый получает +1 к Силе в столкновении, а также 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> на следующий ход при успешном попадании (До 4 за ход)\n· Исчезает, когда Камилл объявляет дуэль другой цели\n· Заменяется, когда дуэль объявляет другой участник битвы",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RecklessDuel",
+      "name": "Безрассудная дуэль",
+      "desc": "В конце хода получает 1 <sprite name=\"ParryingResultUp\"><color=#f8c200><u><link=\"ParryingResultUp\">Повышение силы в столкновении</link></u></color> и 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color> на следующий ход за каждые 10% потерянных <color=#00ff9c>ОЗ</color> (До 5)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "ConcentratedAttack",
+      "name": "Сосредоточенная атака",
+      "desc": "Камилл получает следующие приемущества против слота навыков, по которому успешно нанёс удар в прошлом ходе:\n  - 1 последовательное попадание: Сила в столкновении +1\n  - 2 последовательных попадания: Базовая сила +1\n  - 3 последовательных попадания: Базовая сила +1, Сила монет +1",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "TrulyWeak",
+      "name": "Слабость",
+      "desc": "Наносит на 10% меньше урона",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RealPaperBear",
+      "name": "Настоящий Медведь",
+      "desc": "Он ест людей. Как страшно!",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "BloodScissorScars",
+      "name": "Глубокий Порез",
+      "desc": "· Повышает счётчик <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> на 2 и активирует его\n· Прекращает своё действие в конце хода",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "LineCutting",
+      "name": "Цель шитья",
+      "desc": "· Является приоритетной целью для ???\n· Истекает в конце хода",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "StarvingBarberOne",
+      "name": "Иссушение",
+      "desc": "<i>Голодает по крови очень, очень давно</i>\n· Уровень Атаки снижен на 15\n· Уровень Защиты снижен на 15",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "StarvingBarberTwo",
+      "name": "Иссушение",
+      "desc": "<i>Голодает по крови очень, очень давно</i>\n· Уровень Атаки снижен на 25\n· Уровень Защиты снижен на 25",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "BloodShooting",
+      "name": "Кровопускание!!",
+      "desc": "После смерти:\n· <sprite name=\"BloodDinner\"><color=#9f6a3a><u><link=\"BloodDinner\">Кровавое пиршество</link></u></color> увеличивается на 30\n· Добавляет 2 ЭГО Ресурса к наименее имеющемуся\n· На следующий ход: физические <link=\"MDHcFaBd\"><u>С</u>опротивления</link> всех союзников ослабляютсяна <b>0.1</b> (Накапливается до <b>0.5</b>)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RighteousFeeling",
+      "name": "КАКАЯ ПРАВЕДНОСТЬ!!",
+      "desc": "· В конце каждого хода получает 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color>, 3 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> и 3 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижения уровня защиты</link></u></color> на следующий ход\n  - Получает ещё 2 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> после каждых 3 прошедших ходов (До 6)\n· При победе в столкновении восстанавливает 3 <color=#80c9ff>СД</color>\n· При убийстве получает 1 <sprite name=\"ParryingResultUp\"><color=#f8c200><u><link=\"ParryingResultUp\">Повышение силы в столкновении</link></u></color> на следующий ход (Единожды за ход)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "DuelDeclarationMeursault",
+      "name": "Вызван Мерсо на дуэль",
+      "desc": "· В столкновении между Мерсо и целью, которой была <sprite name=\"DuelDeclaration\"><color=#9f6a3a><u><link=\"DuelDeclaration\">Объявлена дуэль</link></u></color>, первый получает +1 к Силе в столкновении, а также 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> на следующий ход при успешном попадании (До 4 за ход)\n· Исчезает, когда Мерсо объявляет дуэль другой цели\n· Заменяется, когда дуэль объявляет другой участник битвы",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "ConcentratedAttackMeursault",
+      "name": "Сосредоточенная атака - Мерсо",
+      "desc": "(Активно только в фокусированных битвах)\n· Мерсо получает следующие приемущества против слота навыков в зависимости от значения <sprite name=\"ConcentratedAttackMeursault\"><color=#e30000><u><link=\"ConcentratedAttackMeursault\">Сосредоточенной атаки - Мерсо</link></u></color> на нём:\n  - 1x: Сила в столкновении +1\n  - 2x: Базовая сила +1\n  - 3x: Базовая сила +1, Сила монет +1\n· Исчезает в конце хода, если Мерсо не нанёс удар по этому слоту навыков\n· Исчезает, когда Мерсо снова накладывает её на другой слот навыков\n· Заменяется, когда накладывается альтернативная <sprite name=\"ConcentratedAttackMeursault\"><color=#e30000><u><link=\"ConcentratedAttackMeursault\">Сосредоточенная атака</link></u></color>\n· Переместится на другой слот навыков, если этот будет побеждён",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "Duello_LowMorale",
+      "name": "Специалист по дуэлям (Низкий Дух)",
+      "desc": "· Получает 2 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color>\n· При поражении в столкновении получает 1 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижение уровня защиты</link></u></color> (До 3 раз за ход)\n· Минимальная Скорость снижается на 1",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "Duello_Panic",
+      "name": "Специалист по дуэлям (Паника)",
+      "desc": "· Получает 4 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color>\n· При поражении в столкновении получает 2 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижения уровня защиты</link></u></color> (До 6 раз за ход)\n· Минимальная Скорость снижается на 1",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RighteousFeelingSancho",
+      "name": "Я возьму ответственность через кровавые слёзы.",
+      "desc": "· Получает на 1 <sprite name=\"BloodArmorPersonalityFirst\"><color=#f8c200><u><link=\"BloodArmorPersonalityFirst\">Кровавую броню</link></u></color> больше (До 5 раз за ход)\n· В конце каждого хода получает 2 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешки</link></u></color> и 3 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> на следующий ход\n  - Получает 2 дополнительных <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> после каждых 3 прошедших ходов (До 6)\n· При победе в столкновении восстанавливает 3 <color=#80c9ff>СД</color>\n· При убийстве получает 1 <sprite name=\"ParryingResultUp\"><color=#f8c200><u><link=\"ParryingResultUp\">Повышение силы в столкновении</link></u></color> на следующий ход (Единожды за ход)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "UnfinishedDreamSancho",
+      "name": "В которой повествуется о порабощении кровью гуще воды.",
+      "desc": "· Получает на 2 <sprite name=\"BloodArmorPersonalityFirst\"><color=#f8c200><u><link=\"BloodArmorPersonalityFirst\">Кровавой брони</link></u></color> больше (До 5 раз за ход)\n· В конце каждого хода получает 2 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешки</link></u></color> и 3 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> на следующий ход\n  - Получает 2 дополнительных <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> после каждых 3 прошедших ходов (До 6)\n· При победе в столкновении восстанавливает 3 <color=#80c9ff>СД</color>\n· При убийстве получает 2 <sprite name=\"ParryingResultUp\"><color=#f8c200><u><link=\"ParryingResultUp\">Повышения силы в столкновении</link></u></color> на следующий ход (Единожды за ход)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "FragmentOfHopeSancho",
+      "name": "Что готовит кровавый пир для страдающей Семьи.",
+      "desc": "· Получает <sprite name=\"ParryingResultUp\"><color=#f8c200><u><link=\"ParryingResultUp\">Повышение силы в столкновении</link></u></color>, равное количеству этого эффекта\n· На 10% больше наносимого урона",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "FragmentOfHopeTwoSancho",
+      "name": "О том, как некий Кровожад в одиночку понёс вину за отцеубийство.",
+      "desc": "· Сила в столкновении +4 за каждую единицу значения\n· Накладывает щит на себя и на всех союзников в начале боевой фазы\n· На 20% больше наносимого урона\n· Наносит 1 фиксированный урон при ударе",
+      "summary": "",
+      "undefined": "-"
+    }
+  ]
+}

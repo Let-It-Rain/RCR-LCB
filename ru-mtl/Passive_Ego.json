@@ -1,0 +1,732 @@
+﻿{
+  "dataList": [
+    {
+      "id": 2010111,
+      "name": "Тишина",
+      "desc": "Когда получает удар от противника: получает 3 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывания</link></u></color> на следующий ход, а также наносит в нём на 20% больше урона противникам, если их <link=\"MDHcFaBd\"><u>С</u>опротивление</link> к физическому типу или греху используемого навыка является \"Слабым\" или \"Фатальным\" (><b>x1.0</b>). (Единожды за ход)"
+    },
+    {
+      "id": 2010211,
+      "name": "Уголёк",
+      "desc": "При победе в столкновении наносит главной цели используемого навыка (Число грехов в абсолютном резонансе <color=#fe0101>Гнева</color> / 2) <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color>."
+    },
+    {
+      "id": 2010311,
+      "name": "Толь харыбан",
+      "desc": "Получает 3 <sprite name=\"HitTakeDamageDown\"><color=#f8c200><u><link=\"HitTakeDamageDown\">Защищённости от Дробящего урона</link></u></color> и 3 <sprite name=\"AmberTakeDamageDown\"><color=#f8c200><u><link=\"AmberTakeDamageDown\">Защищённости от Лености</link></u></color> до конца битвы."
+    },
+    {
+      "id": 2020111,
+      "name": "Апатия",
+      "desc": "Когда атакует Оглушённого противника, даёт +2 к <sprite name=\"MentalSystemResultIncrease_Typo\"><color=#9f6a3a><u><link=\"MentalSystemResultIncrease_Typo\">Эффективности восстановления СД</link></u></color> в следующем ходе для Идентичности с наименьшей <color=#80c9ff>СД</color>. (До 3 раз за ход)"
+    },
+    {
+      "id": 2020211,
+      "name": "Обволакивающая жидкость",
+      "desc": "Начало хода: даёт 2 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённости</link></u></color> Идентичности с наименьшими текущими <color=#00ff9c>ОЗ</color>."
+    },
+    {
+      "id": 2020311,
+      "name": "Больно!",
+      "desc": "Наносит на 10% больше урона за каждый тип негативных эффектов на себе. (До 50%)"
+    },
+    {
+      "id": 2030111,
+      "name": "Неумеренный энтузиазм",
+      "desc": "Если цель имеет <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> в момент попадания по ней, то восстанавливает себе 3 <color=#80c9ff>СД</color>."
+    },
+    {
+      "id": 2030211,
+      "name": "Волны тоски",
+      "desc": "Если атакует противника навыком из своего самого левого слота навыков, то он теряет (Число грехов в абсолютном резонансе <color=#1cc7f1>Уныния</color> × 2) <color=#80c9ff>СД</color> после принятия атаки. (Противники без <color=#80c9ff>Силы Духа</color> получают урон <color=#1cc7f1>Унынием</color> вместо этого)"
+    },
+    {
+      "id": 2040111,
+      "name": "Искусство",
+      "desc": "Наносит и получает на 5% больше урона за каждого самостоятельно убитого в предшествующем ходе противника."
+    },
+    {
+      "id": 2040211,
+      "name": "Пламя четвёртой спички",
+      "desc": "Каждый четвёртый используемый Рёшу навык получает +4 к Итоговой силе и наносит 4 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color> при каждом попадании."
+    },
+    {
+      "id": 2040212,
+      "name": "Пламя четвёртой спички",
+      "desc": "Каждый четвёртый используемый Рёшу навык получает +4 к Итоговой силе и наносит 4 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color> при каждом попадании.\n<style=\"highlight\">- Если используемый навык имеет грех <color=#fe0101>Гнева</color>, то его урон повышается на (Сумма силы <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color> на всех целях навыка / 2)%; (До 20%)\n- Если используемый навык является ЭГО навыком, то следующие эффекты применяются к его последней монете:\n   · Если эта монета положительная, то восстанавливает себе 10 <color=#80c9ff>СД</color>;\n   · Если эта монета отрицательная, то теряет 15 <color=#80c9ff>СД</color>. (Этот эффект не опускает <color=#80c9ff>СД</color> ниже -40)</style>",
+      "summary": "Каждый четвёртый используемый навык усиливается"
+    },
+    {
+      "id": 2050111,
+      "name": "Отказ судить",
+      "desc": "Начало боевой фазы: если является целью 3 и более навыков, то получает 3 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённости</link></u></color>."
+    },
+    {
+      "id": 2050211,
+      "name": "Финальная аугментация",
+      "desc": "Если ЭГО навык <color=#9808de>「Шарики за ролики」</color> был использован, когда свои текущие <color=#00ff9c>ОЗ</color> были ниже 25%: получает 3 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышения силы атаки</link></u></color>, 3 <sprite name=\"Endurance\"><color=#f8c200><u><link=\"Endurance\">Повышения силы защиты</link></u></color> и 3 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешки</link></u></color> каждый ход, но спустя 3 хода умирает."
+    },
+    {
+      "id": 2050311,
+      "name": "Откровение свыше",
+      "desc": "Конец атаки навыком, используемым из своего самого левого слота навыков: даёт случайной Идентичности 1 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышение силы атаки</link></u></color> или <sprite name=\"Endurance\"><color=#f8c200><u><link=\"Endurance\">Повышение силы защиты</link></u></color> на следующий ход."
+    },
+    {
+      "id": 2060111,
+      "name": "Рябь",
+      "desc": "Начало боевой фазы: восстанавливает (Число грехов в наибольшем абсолютном резонансе) <color=#80c9ff>СД</color> для Идентичности с наименьшей <color=#80c9ff>СД</color>. (За исключением Идентичностей в Панике или <sprite name=\"EgoErode\"><color=#9f6a3a><u>Коррозии ЭГО</u></color>)"
+    },
+    {
+      "id": 2060211,
+      "name": "Связывающие ленты",
+      "desc": "Конец атаки навыком, используемым из своего самого левого слота навыков: наносит цели (Число грехов в абсолютном резонансе <color=#fe6f01>Похоти</color> / 4) <sprite name=\"ScarletTakeDamageUp\"><color=#e30000><u><link=\"ScarletTakeDamageUp\">Уязвимости к Похоти</link></u></color> на следующий ход."
+    },
+    {
+      "id": 2070111,
+      "name": "Дух соперничества",
+      "desc": "Получает 1 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышение силы атаки</link></u></color> и 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> на следующий ход, когда другая Идентичность убивает противника. (До 3 за ход)"
+    },
+    {
+      "id": 2070211,
+      "name": "Рёв",
+      "desc": "Когда убивает противника, повышает счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> на (Число грехов в абсолютном резонансе <color=#9808de>Зависти</color> / 2)."
+    },
+    {
+      "id": 2080111,
+      "name": "Компульсия",
+      "desc": "Сила в столкновении +2 в столкновениях, где изначальный показатель выигрыша в свою пользу. (\"Предпочтительный\" / \"Доминирующий\")\n\nСила в столкновении -2 в столкновениях, где изначальный показатель выигрыша не в свою пользу. (\"Едва сможет\" / \"Безнадёжный\")"
+    },
+    {
+      "id": 2080211,
+      "name": "Розовые ленты",
+      "desc": "При победе в столкновении наносит главной цели используемого навыка 1 <sprite name=\"PinkRibbon_Ishmael\"><color=#e30000><u><link=\"PinkRibbon_Ishmael\">Розовую ленту</link></u></color>."
+    },
+    {
+      "id": 2080311,
+      "name": "Огненный душ",
+      "desc": "Если цель имеет <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color> в момент попадания по ней своим навыком, то наносит 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color> трём случайным противникам."
+    },
+    {
+      "id": 2090111,
+      "name": "Отсечение",
+      "desc": "Получает +1 к <sprite name=\"MentalSystemResultIncrease_Typo\"><color=#9f6a3a><u><link=\"MentalSystemResultIncrease_Typo\">Эффективности восстановления СД</link></u></color> и -1 к <sprite name=\"MentalSystemResultDecrease_Typo\"><color=#9f6a3a><u><link=\"MentalSystemResultDecrease_Typo\">Эффективности потери СД</link></u></color>."
+    },
+    {
+      "id": 2090211,
+      "name": "Искра пламени",
+      "desc": "Когда убивает противника, который имеет <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color>: восстанавливает себе (Число грехов в абсолютном резонансе <color=#fe0101>Гнева</color>)% <color=#00ff9c>ОЗ</color> в конце атаки."
+    },
+    {
+      "id": 2090212,
+      "name": "Искра пламени",
+      "desc": "<style=\"highlight\">При победе в столкновении наносит главной цели используемого навыка 1 <sprite name=\"CrimsonTakeDamageUp\"><color=#e30000><u><link=\"CrimsonTakeDamageUp\">Уязвимость к Гневу</link></u></color>, если в начале боевой фазы был активирован абсолютный резонанс <color=#fe0101>Гнева</color>. (Единожды за ход)</style>\n\nКогда убивает противника, который имеет <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color>: восстанавливает себе (Число грехов <style=\"highlight\">в резонансе</style> <color=#fe0101>Гнева</color>)% <color=#00ff9c>ОЗ</color> в конце атаки. <style=\"highlight\">(До 12%)</style>",
+      "summary": "Наносит <sprite name=\"CrimsonTakeDamageUp\"><color=#e30000><u><link=\"CrimsonTakeDamageUp\">Уязвимость к Гневу</link></u></color>\nВосстанавливает <color=#00ff9c>ОЗ</color> после убийства противника с <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огнём</link></u></color>"
+    },
+    {
+      "id": 2090311,
+      "name": "Холод",
+      "desc": "Если на цели 5 и более <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> в момент попадания по ней своим навыком, то наносит 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color> и 1 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\">Понижение силы атаки</link></u></color> на следующий ход. (До 3 раз на противника за ход)"
+    },
+    {
+      "id": 2100111,
+      "name": "Нестабильность",
+      "desc": "Если монета своего навыка совершает удар стороной, отличающейся от предыдущей монеты в том же навыке: теряет 5 <color=#80c9ff>СД</color> и получает 1 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышение урона</link></u></color>. (До 3 раз за ход)"
+    },
+    {
+      "id": 2100211,
+      "name": "Жертвоприношение",
+      "desc": "После убийства противника с помощью Атакующего навыка или Контратаки добавляет 5 ЭГО Ресурсов к греху использованного навыка."
+    },
+    {
+      "id": 2110111,
+      "name": "Тактическое совершенство",
+      "desc": "Конец хода: если не было получено урона в течение хода, то получает 1 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышение урона</link></u></color> на следующий ход. (Получает на 1 больше за каждый последовательно предшествующий ход, в котором не было получено урона; до 3 в итоге)"
+    },
+    {
+      "id": 2110211,
+      "name": "Стебель сомнения",
+      "desc": "Получает 1 <sprite name=\"PenetrateDamageUp\"><color=#f8c200><u><link=\"PenetrateDamageUp\">Повышение Пронзающего урона</link></u></color> до конца битвы.\n\nКогда монета своего навыка выпадает Орлом в момент попаданя по цели, наносит ей 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color> на следующий ход и повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> на 1 в следующем ходе.",
+      "summary": "Наносит 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color> и повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> на 1"
+    },
+    {
+      "id": 2110311,
+      "name": "Пустота",
+      "desc": "Получает 1 <sprite name=\"ScarletDamageUp\"><color=#f8c200><u><link=\"ScarletDamageUp\">Повышение урона Похотью</link></u></color> до конца битвы.\n- Если <color=#80c9ff>СД</color> ниже 0 в начале хода, то получает на 1 <sprite name=\"ScarletDamageUp\"><color=#f8c200><u><link=\"ScarletDamageUp\">Повышение урона Похотью</link></u></color> больше в течение хода."
+    },
+    {
+      "id": 2120111,
+      "name": "Неконтролируемое превращение",
+      "desc": "Начало хода: если свои текущие <color=#00ff9c>ОЗ</color> ниже 25%, то восстанавливает 15 <color=#00ff9c>ОЗ</color> и получает 2 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённости</link></u></color>.\n- При активации этого эффекта даёт другой случайной Идентичности и случайному противнику +2 к <sprite name=\"MentalSystemResultDecrease_Typo\"><color=#9f6a3a><u><link=\"MentalSystemResultDecrease_Typo\">Эффективности потери СД</link></u></color>."
+    },
+    {
+      "id": 2120211,
+      "name": "Опарыши",
+      "desc": "Когда попадает своим навыком по противнику, наносит ему 5 <sprite name=\"Muckworm\"><color=#e30000><u><link=\"Muckworm\">Опарышей</link></u></color> с вероятностью (Число грехов в абсолютном резонансе <color=#a5fe06>Чревоугодия</color> × 8)%."
+    },
+    {
+      "id": 2120311,
+      "name": "Усвоение удобрений",
+      "desc": "Когда убивает имеющего <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыв</link></u></color> противника, восстанавливает себе (Число грехов в абсолютном резонансе <color=#a5fe06>Чревоугодия</color>)% <color=#00ff9c>ОЗ</color>."
+    },
+    {
+      "id": 2030311,
+      "name": "Беспорядочный разряд",
+      "desc": "Начало боевой фазы: повышает счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> на (Число грехов в абсолютном резонансе <color=#9808de>Зависти</color> / 2) для случайной Идентичности, которая имеет <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряд</link></u></color>."
+    },
+    {
+      "id": 2020411,
+      "name": "Адаптивное вызволение",
+      "desc": "Наносит на (Текущий счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> × 2)% больше урона.\n\nТратит на 2 единицы счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> меньше своим навыками.",
+      "summary": "На 2% больше урона за каждую единицу счётчика своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color>"
+    },
+    {
+      "id": 2030411,
+      "name": "Котёл обжорства",
+      "desc": "Начало хода: превращает 2 случайных других ЭГО Ресурса в ЭГО Ресурс <color=#fe6f01>Похоти</color>."
+    },
+    {
+      "id": 2100311,
+      "name": "Взрыв рагу",
+      "desc": "Когда монета своего навыка выпадает Решкой в момент попаданя по цели, наносит ей 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color>.",
+      "summary": "Наносит 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color> решками"
+    },
+    {
+      "id": 2010411,
+      "name": "Блуждающий",
+      "desc": "Начало хода: повышает счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> на 4, если не было получено урона в предыдущем ходе.\n\nКогда попадает своим навыком по более медленному противнику, повышает счётчик его <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> на 1. (До 3 раз за ход)",
+      "summary": "Повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> более медленного противника на 1"
+    },
+    {
+      "id": 2060311,
+      "name": "Восстановление беспорядочного феномена",
+      "desc": "Повышает счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> на 1, когда попадает своим навыком по противнику, имеющему негативные эффекты. (До 4 раз за ход)\n\nКогда получает смертельный урон: тратит весь счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> и восстанавливает столько же <color=#00ff9c>ОЗ</color>. (Единожды за битву; не более 25% от максимальных <color=#00ff9c>ОЗ</color>)",
+      "summary": "Повышает счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> на 1, если попадает по противнику с негативными эффектами"
+    },
+    {
+      "id": 2050411,
+      "name": "Необузданная взбудораженность",
+      "desc": "Если является целью двух и более навыков противников в начале боевой фазы: наносит 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color> атаковавшему при получении удара в течение хода (До 5 раз за ход), а также получает +1 к Базовой силе навыков.",
+      "summary": "Базовая сила +1\nНаносит атаковавшему 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color> "
+    },
+    {
+      "id": 2080411,
+      "name": "Убийство под аплодисменты",
+      "desc": "Наносит на 20% больше урона навыками с грехом <color=#fe0101>Гнева</color>, если текущие <color=#00ff9c>ОЗ</color> атакуемой цели ниже 30%."
+    },
+    {
+      "id": 2110411,
+      "name": "Охотничье чутьё",
+      "desc": "Получает 2 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> после столкновений.\n\nПолучает 2 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённости</link></u></color>, когда находится в Оглушении.\nПолучает 5 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> при выходе из Оглушения."
+    },
+    {
+      "id": 2070311,
+      "name": "Вспыльчивый разряд",
+      "desc": "При получении удара тратит 1 единицу счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> для восстановления 2.5% <color=#00ff9c>ОЗ</color>.\n- Если текущие <color=#00ff9c>ОЗ</color> ниже 40% в этот момент, то повышает счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> на 1 перед восстановлением <color=#00ff9c>ОЗ</color>. (До 10 единиц счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> за ход)"
+    },
+    {
+      "id": 2120411,
+      "name": "Переменный разряд",
+      "desc": "Когда монета своего навыка выпадает Орлом в момент попаданя по цели: тратит 2 единицы счётчика своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color>, чтобы повысить его на 1 для Идентичности с наименьшим счётчиком <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color>.",
+      "summary": "Тратит счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> для повышения счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> союзника"
+    },
+    {
+      "id": 2010511,
+      "name": "Луч солнца после дождя",
+      "desc": "Начало хода: восстанавливает 3 <color=#80c9ff>СД</color> всем Идентичностям."
+    },
+    {
+      "id": 2040311,
+      "name": "Паутина",
+      "desc": "При победе в столкновении наносит главной цели используемого навыка 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color> на следующий ход. (До 3 раз за ход)"
+    },
+    {
+      "id": 2040411,
+      "name": "Хищница",
+      "desc": "Если восстанавливает более 10% от максимальных <color=#00ff9c>ОЗ</color> за ход, то получает 1 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышение силы атаки</link></u></color> на следующий ход."
+    },
+    {
+      "id": 2040511,
+      "name": "Открытая банка",
+      "desc": "Если цель имеет 5 и более <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> в момент попадания по ней своим навыком, то наносит ей 1 <sprite name=\"Disarming\"><color=#e30000><u><link=\"Disarming\">Понижение силы защиты</link></u></color> на следующий ход. (До 5 раз за ход)",
+      "summary": "Наносит 1 <sprite name=\"Disarming\"><color=#e30000><u><link=\"Disarming\">Понижение силы защиты</link></u></color> на следующий ход"
+    },
+    {
+      "id": 2040512,
+      "name": "Открытая банка",
+      "desc": "Если цель имеет 5 и более <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> в момент попадания по ней своим навыком, то наносит ей 1 <sprite name=\"Disarming\"><color=#e30000><u><link=\"Disarming\">Понижение силы защиты</link></u></color> на следующий ход. (До 5 раз за ход)\n\n<style=\"highlight\">При попадании по Паникующему или Оглушённому противнику получает 1 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышение уровня атаки</link></u></color> на следующий ход. (До 3 раз за ход)</style>"
+    },
+    {
+      "id": 2060411,
+      "name": "Крики чаек с дальних морей",
+      "desc": "Когда умирает противник, восстанавливает 1 <color=#80c9ff>СД</color> Идентичности с наименьшей <color=#80c9ff>СД</color>.\n- Восстановление <color=#80c9ff>СД</color> увеличивается на 2 с каждым убитым в текущей волне противником. (До 9 в итоге; количество сбрасывается в начале новой волны)"
+    },
+    {
+      "id": 2100411,
+      "name": "Фея-приманка",
+      "desc": "Если убивает противника, для которого являлся главной целью одного из Атакующих навыков в начале боевой фазы: восстанавливает себе (3 + Число грехов в резонансе <color=#a5fe06>Чревоугодия</color>)% <color=#00ff9c>ОЗ</color>."
+    },
+    {
+      "id": 2070411,
+      "name": "Дхьяна",
+      "desc": "Когда восстанавливается от Оглушения:\n- Свои максимальные <color=#00ff9c>ОЗ</color> увеличиваются на 15% от базового значения до конца битвы; (До 3 раз за битву)\n- Восстанавливает себе 15% <color=#00ff9c>ОЗ</color>. (Если текущие <color=#00ff9c>ОЗ</color> были ниже 30% в этот момент, то восстанавливает 25% <color=#00ff9c>ОЗ</color> вместо этого)"
+    },
+    {
+      "id": 2050511,
+      "name": "Скованный гнев",
+      "desc": "Навык, используемый из своего самого левого слота навыков, получает -1 к Базовой силе и +2 к Силе монет.\n\nНачало хода: если своя текущая Скорость ниже 5, то получает 1 <sprite name=\"HitResultUp\"><color=#f8c200><u><link=\"HitResultUp\">Повышение силы Дробящих атак</link></u></color>."
+    },
+    {
+      "id": 2020511,
+      "name": "Пламенный меч",
+      "desc": "Если монета своего навыка с грехом <color=#fe6f01>Похоти</color> выпадает Орлом в момент попадания по цели, то наносит ей 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color>. (До 6 раз за ход)",
+      "summary": "Наносит 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color>"
+    },
+    {
+      "id": 2020512,
+      "name": "Пламенный меч",
+      "desc": "Наносит 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color>, если монета своего навыка с грехом <color=#fe6f01>Похоти</color> <style=\"highlight\">или <color=#fe0101>Гнева</color></style> выпадает Орлом при попадании по цели. (До 6 раз за ход)\n<style=\"highlight\">- Если сила <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color> на цели имеет своё максимальное значение, то наносит ей 1 Понижение уровня атаки вместо этого.</style>\n\n<style=\"highlight\">При использовании <link=\"ATL_Breath\"><u>Б</u>азового</link> навыка с грехом <color=#a5fe06>Чревоугодия</color> добавляет 1 дополнительный ЭГО Ресурс к <color=#a5fe06>Чревоугодию</color>. (Единожды за ход)</style>"
+    },
+    {
+      "id": 2060511,
+      "name": "Зелёная слизь",
+      "desc": "Если свои текущие <color=#00ff9c>ОЗ</color> ниже 50% в момент получения удара от противника, то наносит ему 1 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыв</link></u></color>. (Активируется (Число грехов в наибольшем абсолютном резонансе <color=#a5fe06>Чревоугодия</color>) раз за ход)"
+    },
+    {
+      "id": 2040611,
+      "name": "Пожирание сновидений",
+      "desc": "Повышает счётчик своего <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> на 1, когда Критически попадает навыком с грехом <color=#014fd6>Гордыни</color>. (До 3 раз за ход)"
+    },
+    {
+      "id": 2080511,
+      "name": "Безрассудный вояж",
+      "desc": "Конец хода: наносит 5 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> другой Идентичности с наименьшими текущими <color=#00ff9c>ОЗ</color>, но также даёт ей 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> и 3 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> на следующий ход."
+    },
+    {
+      "id": 2090411,
+      "name": "Липкие нечистоты",
+      "desc": "Если монета своего Пронзающего навыка выпадает Орлом в момент попадания по цели, то наносит ей 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color> на следующий ход. (До 2 раз за ход)",
+      "summary": "Наносит 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color> на следующий ход"
+    },
+    {
+      "id": 2100511,
+      "name": "Пророчество о гибели",
+      "desc": "Если наносит удар навыком с грехом <color=#fe6f01>Похоти</color>, то теряет 4 <color=#80c9ff>СД</color> вместе с целью. (Не распространяется на противников без <color=#80c9ff>Силы Духа</color>)\n\nПри убийстве навыком с грехом <color=#fe6f01>Похоти</color> добавляет 5 ЭГО Ресурсов к греху <color=#fe6f01>Похоти</color>."
+    },
+    {
+      "id": 2090511,
+      "name": "Небесный приговор",
+      "desc": "Восстанавливает 4% <color=#00ff9c>ОЗ</color> для Идентичности с наименьшим процентом текущих <color=#00ff9c>ОЗ</color>, когда Оглушается противник. (Единожды за ход)"
+    },
+    {
+      "id": 2070511,
+      "name": "Нескончаемая ненависть",
+      "desc": "Если Хитклиф имеет нейтральные или негативные эффекты, а цель его навыка (Атакующий Хитклифа противник в случае Защитных навыков) имеет положительные эффекты:\n- Наносит на 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color>, <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>, <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремор</link></u></color>, <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыв</link></u></color> или<sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color> больше на себя и противников эффектами этого навыка или его монет;\n- Повышает счётчики <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> и <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> ещё на 1 эффектами этого навыка или его монет."
+    },
+    {
+      "id": 2110511,
+      "name": "Заслуженный подарок",
+      "desc": "Когда даёт другим Идентичностям положительные эффекты через эффекты своих навыков или монет, случайным образом наносит 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color>, <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>, <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремор</link></u></color>, <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыв</link></u></color> или <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color> на случайного противника. (Наносит случайной Части в фокусированных битвах; до 5 раз за ход; до 5 на одного противника)"
+    },
+    {
+      "id": 2030511,
+      "name": "Рухнувший гурий",
+      "desc": "Получает 2 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> и повышает его счётчик на 2, когда убивает противника, имеющего <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>. (До 3 раз за ход)"
+    },
+    {
+      "id": 2120511,
+      "name": "Венец из роз",
+      "desc": "Начало хода: наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> случайному противнику. (Всем его Частям в фокусированных битвах)\n\nНачало боевой фазы: если был активирован абсолютный резонанс, то наносит 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> всем противникам."
+    },
+    {
+      "id": 2120611,
+      "name": "Если бы я только мог обратить всё вспять…",
+      "desc": "Когда убивает цель, добавляет в конце атаки 1 ЭГО Ресурс к наименее имеющемуся греху.\n- Добавляет ещё 1 ЭГО Ресурс за каждые 5 единиц в сумме силы и счётчика <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> на убитой цели. (До 3; если среди ЭГО Ресурсов несколько наименее имеющихся, то получаемые ЭГО Ресурсы распределяются между ними в случайном порядке)"
+    },
+    {
+      "id": 2010611,
+      "name": "Осколки вчерашнего дня",
+      "desc": "Сила в столкновении +1 против целей с 6 и более <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>.\nСила в столкновении +1 против целей, чей счётчик <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> равен 4 и более.",
+      "summary": "Сила в столкновении +1"
+    },
+    {
+      "id": 2030611,
+      "name": "Штормовой вопль",
+      "desc": "Получает 1 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышение силы атаки</link></u></color> на следующий ход, когда убивает противника Рубящим навыком или навыком с грехом <color=#9808de>Зависти</color>. (Единожды за ход)"
+    },
+    {
+      "id": 2050611,
+      "name": "Перегруженный кабель",
+      "desc": "Начало боевой фазы: если в наибольшем резонансе 4 и более греха, то получает 2 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> и 2 <sprite name=\"DefenseUp\"><color=#f8c200><u><link=\"DefenseUp\">Повышения уровня защиты</link></u></color>.\n- Если грехом этого резонанса является <color=#9808de>Зависть</color>, то также даёт эти эффекты двум Идентичностям рядом с собой приборной панели."
+    },
+    {
+      "id": 2070611,
+      "name": "Сковывающие цепи",
+      "desc": "Начало боевой фазы: если в наибольшем резонансе 4 и более греха включая навыки Хитклифа, то он и все другие Идентичности, чьи навыки находятся в этом резонансе, получают 3 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> и 3 <sprite name=\"DefenseUp\"><color=#f8c200><u><link=\"DefenseUp\">Повышения уровня защиты</link></u></color>.\n- Если резонанс является абсолютным, то даёт ещё по 2 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышения уровня атаки</link></u></color> и <sprite name=\"DefenseUp\"><color=#f8c200><u><link=\"DefenseUp\">Повышения уровня защиты</link></u></color>."
+    },
+    {
+      "id": 2110611,
+      "name": "Грандиозный приём",
+      "desc": "Когда Оглушает или убивает цель: добавляет в конце атаки 1 ЭГО Ресурс к греху <color=#014fd6>Гордыни</color> и 1 ЭГО Ресурс к другому случайному греху. (До 3 раз за ход)"
+    },
+    {
+      "id": 2080611,
+      "name": "Обжорство",
+      "desc": "Если главная цель получала урон по <color=#00ff9c>ОЗ</color> в этом ходе и её <color=#00ff9c>ОЗ</color> не максимальны при использовании на ней навыка, то монеты этого навыка приобретают следующий эффект:\n\n[OnSucceedAttack]\n- Если свои текущие <color=#00ff9c>ОЗ</color> максимальны, то наносит этой монетой на 5~10% больше урона\n- Если свои текущие <color=#00ff9c>ОЗ</color> не максимальны, то восстанавливает себе 2~5 <color=#00ff9c>ОЗ</color> (До 7 раз за ход)",
+      "summary": "Наносит больше урона или восстанавливает <color=#00ff9c>ОЗ</color> при ударе"
+    },
+    {
+      "id": 2090611,
+      "name": "Увлечённость",
+      "desc": "Наносит вдвое больше силы <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> навыком, используемым из своего самого левого слота навыков. (Единожды за ход)",
+      "summary": "Навык наносит двойное количество <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>"
+    },
+    {
+      "id": 2060611,
+      "name": "Чувство уныния",
+      "desc": "При <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провокации Тремора</link></u></color> на противнике с помощью своих навыков наносит им 1 <sprite name=\"AttackDown\"><color=#e30000><u><link=\"AttackDown\">Понижение уровня атаки</link></u></color> и 2 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижения уровня защиты</link></u></color> на следующий ход. (До 3 раз за ход; учитывая ЭГО навыки)",
+      "summary": "Наносит 1 <sprite name=\"AttackDown\"><color=#e30000><u><link=\"AttackDown\">Понижение уровня атаки</link></u></color> и 2 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижение уровня защиты</link></u></color> на следующий ход"
+    },
+    {
+      "id": 2100611,
+      "name": "Слёзная оболочка",
+      "desc": "Начало хода: получает 1 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённость</link></u></color>, если имеет <color=#366ffb>OЗ Щита</color>.\n- Получает ещё 1 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённость</link></u></color> при наличии <sprite name=\"ShieldManagerCryingToad\"><color=#9f6a3a><u><link=\"ShieldManagerCryingToad\">Слезинки</link></u></color>.",
+      "summary": "Получает <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённость</link></u></color> при наличии <sprite name=\"ShieldManagerCryingToad\"><color=#9f6a3a><u><link=\"ShieldManagerCryingToad\">Слезинки</link></u></color>"
+    },
+    {
+      "id": 2020611,
+      "name": "Бег времени",
+      "desc": "Получает 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> на следующий ход, когда <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провоцирует Тремор</link></u></color> на противнике при помощи своего навыка. (До 4 раз за ход; учитывая ЭГО навыки)",
+      "summary": "Получает 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> при <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провокации Тремора</link></u></color>"
+    },
+    {
+      "id": 2040711,
+      "name": "Метка взора",
+      "desc": "При использовании Атакующих навыков на противниках: добавляет 1 ЭГО Ресурс к случайному греху среди наименее имеющихся, отличных от греха использованного навыка. (До 2 раз за ход)"
+    },
+    {
+      "id": 2070711,
+      "name": "Разбитый медальон",
+      "desc": "Начало боевой фазы: получает 3 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color>, если в наибольшем резонансе 3 и более греха."
+    },
+    {
+      "id": 2110711,
+      "name": "Блуждающая",
+      "desc": "Максимальный счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> повышается на 5.\n\nНаносит на (2 × (Сила своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> - 1))% больше урона навыками, которые тратят счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color>. (До 10%)",
+      "summary": "Навыки, которые тратят счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color>, наносят больше урона"
+    },
+    {
+      "id": 2120711,
+      "name": "Скорбь",
+      "desc": "Конец хода: если на себе имеются негативные эффекты, то получает 1 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышение силы атаки</link></u></color> на следующий ход.\n\nНаносит на 15% больше урона противникам, находящимся в Панике.",
+      "summary": "На 15% больше урона целям, находящимся в Панике"
+    },
+    {
+      "id": 2080711,
+      "name": "Приём незваных гостей",
+      "desc": "Сила в столкновении +1 против <sprite name=\"UninvitedGuestPersonality\"><color=#e30000><u><link=\"UninvitedGuestPersonality\">Незваных гостей</link></u></color> и целей с эффектами, меняющими тип Паники.\n- При попадании по этой цели восстанавливает 5 <color=#80c9ff>СД</color> Идентичности с наименьшей <color=#80c9ff>СД</color>. (Единожды за ход)"
+    },
+    {
+      "id": 2020711,
+      "name": "Раскидистое лассо",
+      "desc": "Повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> на 1 двум случайным противникам (Частям противников в фокусированных битвах), когда убивает или Оглушает цель своим навыком. (Единожды за ход; не суммируется на одном противнике)",
+      "summary": "Повышает счётчик <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> на 1 двум случайным противникам"
+    },
+    {
+      "id": 2060711,
+      "name": "Время охоты",
+      "desc": "Когда участник битвы умирает от урона <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрывом</link></u></color> или <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечением</link></u></color>, получает 1 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешку</link></u></color> на следующий ход и наносит другому случайному противнику 2 <sprite name=\"Snare\"><color=#e30000><u><link=\"Snare\">Лассо</link></u></color>. (Единожды за ход)"
+    },
+    {
+      "id": 2030711,
+      "name": "Распускающийся алый цветок",
+      "desc": "Восстанавливает 1 <color=#80c9ff>СД</color> каждый раз, когда в битве наносится 10 суммарного урона <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечением</link></u></color>. (До 10 за ход)"
+    },
+    {
+      "id": 2090711,
+      "name": "Железный кол в сердце",
+      "desc": "Когда наносит <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> или <sprite name=\"PersonalityLaceration\"><color=#a16a3b><u>Особое Кровотечение</u></color> с помощью своих <link=\"ATL_Breath\"><u>Б</u>азовых</link> Атакующих навыков, наносит цели 1 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижение уровня защиты</link></u></color> вместе с этим. (Единожды за ход)\n- Если цель уже имеет <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> или <sprite name=\"PersonalityLaceration\"><color=#a16a3b><u>Особое Кровотечение</u></color>, то наносит ей ещё 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color>. (Единожды за ход)\n\nКогда Родя или другая Идентичность получает прямой урон по <color=#00ff9c>ОЗ</color> от противника, наносит ему 1 <sprite name=\"Curse\"><color=#e30000><u><link=\"Curse\">Проклятие</link></u></color>. (До 2 раз за ход)",
+      "summary": ""
+    },
+    {
+      "id": 2100711,
+      "name": "Грязная шкура",
+      "desc": "Начало боевой фазы: если имеются негативные эффекты, то получает 1 <sprite name=\"ParryingResultUp\"><color=#f8c200><u><link=\"ParryingResultUp\">Повышение силы в столкновении</link></u></color> и 1 <sprite name=\"Endurance\"><color=#f8c200><u><link=\"Endurance\">Повышение силы защиты</link></u></color>.\n- Получает 1 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённость</link></u></color> вместе с этим за каждые 3 негативных эффекта на себе. (До 2)"
+    },
+    {
+      "id": 2050711,
+      "name": "Кровожадное пиршество",
+      "desc": "Когда Мерсо наносит или получает урон <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечением</link></u></color>, он восстанавливает свои <color=#00ff9c>ОЗ</color> на количество этого урона <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечением</link></u></color>. (До 10 за ход)\n\nЕсли цель имеет <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\">Шип розы</link></u></color> при нанесении ей <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> эффектами навыков или монет, то наносит ей 1 дополнительное <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color>. (До 2 раз за ход)"
+    },
+    {
+      "id": 2010711,
+      "name": "Следующий",
+      "desc": "Повышает счётчик своего <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> на 2 в конце атаки навыком, если им удалось убить цель. (До 2 раз за ход)"
+    },
+    {
+      "id": 2070811,
+      "name": "Разбитый колокол",
+      "desc": "Наносит 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> противникам, на которых был <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Спровоцирован Тремор</link></u></color> от эффектов навыков, монет или пассивных умений. (Единожды на противника за ход)\n\n※ Если в Зеркальном Подземелье активны ЭГО Дары с идентичным эффектом, то наносимая этим пассивным умением <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> вычитается из наносимых ими эффектов.",
+      "summary": "Наносит 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> при <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провокации Тремора</link></u></color>"
+    },
+    {
+      "id": 2080811,
+      "name": "Взгляд в тени",
+      "desc": "Увеличивает получаемый Идентичностями счётчик <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> на 1, когда они повышают его эффектами навыков или монет. (До 2 раз за ход)\n- Если цель навыка, в состоянии Паники или Низкого Духа, то счётчик дополнительно повышается на 2 вместо 1;\n- Эффект не складывается с ЭГО Дарами, имеющими идентичный эффект. (Или вычитается из наносимых улучшенными ЭГО Дарами эффектов)",
+      "summary": "Повышает счётчик своего <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> ещё на 1"
+    },
+    {
+      "id": 2120811,
+      "name": "Бессонная ночь",
+      "desc": "Начало боевой фазы: наносит (Количество противников, которые Оглушены, в состоянии Низкого Духа или Паники) <sprite name=\"AttackDown\"><color=#e30000><u><link=\"AttackDown\">Понижений уровня атаки</link></u></color> или <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижений уровня защиты</link></u></color> всем противникам. (До 2 раз за ход)\n\n※ Если в Зеркальном Подземелье активны ЭГО Дары с идентичным эффектом, то наносимые этим пассивным умением <sprite name=\"AttackDown\"><color=#e30000><u><link=\"AttackDown\">Понижение уровня атаки</link></u></color> и <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижение уровня защиты</link></u></color> вычитаются из наносимых ЭГО Дарами эффектов."
+    },
+    {
+      "id": 2110811,
+      "name": "Семь пуль",
+      "desc": "При попадании <link=\"ATL_Breath\"><u>Б</u>азовыми</link> Атакующими навыками наносит цели (Количество имеющихся <sprite name=\"FreischutzShotCount\"><color=#9f6a3a><u><link=\"FreischutzShotCount\">Магических пуль</link></u></color> / 3) <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color>. (До 3 раз за ход)\n- Если текущий Идентичностью Отис является <b>「ЭГО «Лоботомии»::Магическaя пуля」</b>: наносит цели <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color> в количестве имеющихся <sprite name=\"FreischutzShotCount\"><color=#9f6a3a><u><link=\"FreischutzShotCount\">Магических пуль</link></u></color> вместо этого; (До 3 раз за ход)\n- Если цель имеет 30 и более <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color>, то наносит ей 1 <sprite name=\"DarkFlame\"><color=#e30000><u><link=\"DarkFlame\">Тёмное пламя</link></u></color> вместо эффекта выше. (До 2 раз за ход)",
+      "summary": "Наносит <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color> или <sprite name=\"DarkFlame\"><color=#e30000><u><link=\"DarkFlame\">Тёмное пламя</link></u></color>"
+    },
+    {
+      "id": 2040811,
+      "name": "Дыхание",
+      "desc": "Начало следующего хода после использования этого ЭГО навыка: получает 1 <sprite name=\"NebulizerInhale\"><color=#f8c200><u><link=\"NebulizerInhale\">Небулайзер β</link></u></color>. (Единожды за ход)\n- Если этим ЭГО навыком удалось убить цель, то получает дополнительный <sprite name=\"NebulizerInhale\"><color=#f8c200><u><link=\"NebulizerInhale\">Небулайзер β</link></u></color> в количестве убитых целей;\n- Если навык убил других Идентичностей (<sprite name=\"EgoErode\"><color=#9f6a3a><u>Коррозия ЭГО</u></color>), то получает (Целей убито × 2) дополнительного <sprite name=\"NebulizerInhale\"><color=#f8c200><u><link=\"NebulizerInhale\">Небулайзера β</link></u></color>."
+    },
+    {
+      "id": 2020811,
+      "name": "Дыхание",
+      "desc": "Начало следующего хода после использования этого ЭГО навыка: получает 1 <sprite name=\"NebulizerExhale\"><color=#f8c200><u><link=\"NebulizerExhale\">Небулайзер α</link></u></color>. (Единожды за ход)\n\nПолучает 1 <sprite name=\"NebulizerExhale\"><color=#f8c200><u><link=\"NebulizerExhale\">Небулайзер α</link></u></color> каждый раз, когда повышает счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> суммарно на 10 для себя или других Идентичностей с помощью эффекта <sprite name=\"NebulizerExhale\"><color=#f8c200><u><link=\"NebulizerExhale\">Небулайзера α</link></u></color>.\n\nКонец хода: восстанавливает (Текущее начение <sprite name=\"NebulizerExhale\"><color=#f8c200><u><link=\"NebulizerExhale\">Небулайзера α</link></u></color>)% <color=#00ff9c>ОЗ</color> для (Число грехов в наибольшем резонансе) Идентичностей по возрастанию их процента текущих <color=#00ff9c>ОЗ</color>. (До 6 Идентичностей)\n- Если затронутая Идентичность имеет 20 и более <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color>, то восстанавливает ей вдвое больше <color=#00ff9c>ОЗ</color>."
+    },
+    {
+      "id": 2090811,
+      "name": "Пылающая потеха",
+      "desc": "Когда Родя убивает противника, чей счётчик <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color> был равен 10 и более: разносит счётчик его <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color> между всеми остальными противниками и восстанавливает себе 8 <color=#80c9ff>СД</color>. (До 3 на противника; до 2 раз за ход)\n- При максимальной <color=#80c9ff>СД</color> восстанавливает 5 <color=#80c9ff>СД</color> Идентичности с наименьшей <color=#80c9ff>СД</color> вместо этого.",
+      "summary": "Наносит <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color> всем остальным противникам"
+    },
+    {
+      "id": 2030811,
+      "name": "Ослабляющий талисман",
+      "desc": "При попадании по цели своим навыком: если попадание было Критическим или сила <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыва</link></u></color> на цели равна 15 и более, то наносит ей 1 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижение уровня защиты</link></u></color>. (До 6 за ход)\n\n※ Не складывается с эффектом ЭГО Дара <color=#fe0101>「Старая деревянная кукла」</color> в Зеркальном Подземелье.",
+      "summary": "Наносит 1 <sprite name=\"DefenseDown\"><color=#e30000><u><link=\"DefenseDown\">Понижение уровня защиты</link></u></color>"
+    },
+    {
+      "id": 2080911,
+      "name": "Посягание на одиночество",
+      "desc": "Когда Измаил наносит Утопание, повышает его счётчик или наносит <sprite name=\"PersonalitySinking\"><color=#a16a3b><u>Особое Утопaние</u></color> своими Атакующими навыками, она получает 1 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышение уровня атаки</link></u></color> на следующий ход. (До 2 за ход)\n- При 3 и более грехах в резонансе может получить до 3 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышений уровня атаки</link></u></color> на следующий ход вместо 2.",
+      "summary": "Получает 1 <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышение уровня атаки</link></u></color> на следующий ход"
+    },
+    {
+      "id": 2060811,
+      "name": "Проливая слёзы【泣淚】",
+      "desc": "Если противник убит после своего Атакующего навыка или Контратаки (Единожды за ход):\n- Получает 2 <sprite name=\"Agility\"><color=#f8c200><u><link=\"Agility\">Спешки</link></u></color> на следующий ход;\n- Наносит всем противникам 1 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\">Понижение силы атаки</link></u></color> на следующий ход;\n- Даёт себе и всем Идентичностям 1 <sprite name=\"AmberDamageUp\"><color=#f8c200><u>Повышение урона</u></color> Грехом и Типом урона навыка, которым был убит противник.\n\nЕсли Хон Лу умирает:\n- Даёт 1 <sprite name=\"ShamrockDamageUp\"><color=#f8c200><u><link=\"ShamrockDamageUp\">Повышение урона Чревоугодием</link></u></color> и <sprite name=\"PenetrateDamageUp\"><color=#f8c200><u><link=\"PenetrateDamageUp\">Повышение Пронзающего урона</link></u></color> на следующий ход всем Идентичностям;\n- Наносит 1 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\">Понижение силы атаки</link></u></color> на следующий ход всем противникам."
+    },
+    {
+      "id": 2100811,
+      "name": "Проливая слёзы【泣淚】",
+      "desc": "Конец хода: восстанавливает 5 <color=#80c9ff>СД</color>, если на себе есть негативные эффекты или <color=#80c9ff>СД</color> была потеряна во время хода.\n\nЕсли другая Идентичность или сам Синклер умирает, то наносит 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> на следующий ход всем противникам. (Единожды за ход)"
+    },
+    {
+      "id": 2030911,
+      "name": "Схема способностей арканы",
+      "desc": "Получает 1 силу <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> каждый раз, когда тратит 10-ую единицу счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color>. (Не складывается с точно такими же эффектами, которые уже активны)\n\nНаносит на (Сила своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> × 5)% больше урона своими <link=\"ATL_Breath\"><u>Б</u>азовыми</link> Атакующими навыками, которые тратят счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color>. (До 25%)\n\nЕсли текущей Идентичностью Дон Кихот является <nobr><b>「ЭГО «Лоботомии»::Во имя Любви и Ненависти」</b></nobr>, то количество копий её третьего навыка увеличивается на 1.",
+      "summary": "На (Сила своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> × 5)% больше урона"
+    },
+    {
+      "id": 2050811,
+      "name": "Метроном",
+      "desc": "Начало хода:\n- Если текущий ход нечётный, получает 1 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышение урона</link></u></color>;\n- Если текущий ход чётный, получает 1 <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённость</link></u></color>.\n(Эффект на себе не складывается вместе с ЭГО Даром <color=#edc427>「Метроном」</color>, а его улучшенные версии дают на 1 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышение урона</link></u></color> или <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Защищённость</link></u></color> меньше)\n\nПосле использования этого ЭГО навыка получает 1 <sprite name=\"AccumulatedPastSinner\"><color=#f8c200><u><link=\"AccumulatedPastSinner\">Накопленное прошлое</link></u></color> на следующий ход. (Единожды за битву)\n- <sprite name=\"AccumulatedPastSinner\"><color=#f8c200><u><link=\"AccumulatedPastSinner\">Накопленное прошлое</link></u></color> увеличивается на 1 с каждым проходящим ходом."
+    },
+    {
+      "id": 2020911,
+      "name": "Доктор",
+      "desc": "Начало хода: восстанавливает <color=#00ff9c>ОЗ</color> себе и другой Идентичности с наименьшим процентом текущих <color=#00ff9c>ОЗ</color> на (Текущее значение <sprite name=\"CuredFilm\"><color=#f8c200><u><link=\"CuredFilm\">Отвердевшей оболочки</link></u></color>)% от своих максимальных <color=#00ff9c>ОЗ</color>.\n- Если свои <color=#00ff9c>ОЗ</color> максимальны в этот момент, то восстанавливает <color=#00ff9c>ОЗ</color> двум другим Идентичностям вместо этого;\n- Если <color=#00ff9c>ОЗ</color> затронутой Идентичности ниже 25% или она находится в Оглушении, то восстанавливает ей в полтора раза больше <color=#00ff9c>ОЗ</color>.\n\nКонец хода: если последним использованным Фауст ЭГО навыком был <color=#a5fe06>「Приказ: Распад」</color>, то значение <sprite name=\"CuredFilm\"><color=#f8c200><u><link=\"CuredFilm\">Отвердевшей оболочки</link></u></color> понижается всего на 1 в конце хода вместо 3.",
+      "summary": ""
+    },
+    {
+      "id": 2060911,
+      "name": "Как и писание, ода вину",
+      "desc": "Конец хода: среди потраченных ЭГО Ресурсов на активацию этого ЭГО навыка (<color=#fed133>Леность</color>, <color=#1cc7f1>Уныние</color> и <color=#014fd6>Гордыня</color>), восстанавливает 1 наименее имеющийся из них.\n\nНаносит на 1% больше урона за каждую потраченную или потерянную в битве единицу значения <sprite name=\"Cianjing\"><color=#f8c200><u><link=\"Cianjing\">Громовержца</link></u></color> или <sprite name=\"SeniorCianjing\"><color=#f8c200><u><link=\"SeniorCianjing\">Высшего громовержца</link></u></color>. (До 15%)",
+      "summary": "Наносит на 1% больше урона за потраченного в битве <sprite name=\"Cianjing\"><color=#f8c200><u><link=\"Cianjing\">Громовержца</link></u></color> или <sprite name=\"SeniorCianjing\"><color=#f8c200><u><link=\"SeniorCianjing\">Высшего громовержца</link></u></color>"
+    },
+    {
+      "id": 2081011,
+      "name": "Танец бездны",
+      "desc": "Начало боевой фазы: если на поле боя всего 1 противник, то Атакующий навык в своём самом левом слоте навыков получает +1 к Силе в столкновении и наносит на 11.5% больше урона после победы в столкновении.\n\nКогда входит в битву из запаса или возвращается из <link=\"ATL_Agility\"><u>О</u>тступления</link>: получает на время хода +1 к Силе в столкновении и +1 к Максимальной и Минимальной Скорости."
+    },
+    {
+      "id": 2120911,
+      "name": "Странник",
+      "desc": "Эффект <sprite name=\"MlynarWaiting\"><color=#f8c200><u><link=\"MlynarWaiting\">Человека в ножнах</link></u></color> увеличивается в следующих случаях:\n- На 1 за каждые 3 потерянных обычных <color=#00ff9c>ОЗ</color>;\n- На 1 за каждые 5 потерянных <color=#366ffb>OЗ Щита</color>;\n- На 10 за каждого Оглушённую Идентичность на поле боя в тот момент, когда кто-то из них Оглушается;\n- На 20 за каждую мёртвую Идентичность в тот момент, когда кто-то из них умирает.\n\nНачало хода: если Грегор Оглушён и имеет 40 единиц эффекта <sprite name=\"MlynarWaiting\"><color=#f8c200><u><link=\"MlynarWaiting\">Человека в ножнах</link></u></color>, то он выходит из Оглушения и все его <link=\"MDHcFaBd\"><u>С</u>опротивления</link> меняются на <color=#fe4343><b>x2.0</b></color> (\"Фатальные\") в течение хода. (Единожды за ход; не учитывая Неснимаемое Оглушение)"
+    },
+    {
+      "id": 2110911,
+      "name": "Наказание проигравшего: Вуду",
+      "desc": "Наносит цели 4 урона <color=#9808de>Завистью</color> при победе в столкновении с ней.\n- Если свои <color=#00ff9c>ОЗ</color> или <color=#00ff9c>ОЗ</color> цели ниже 33% в этот момент, то также наносит 1 <sprite name=\"ResultReduction\"><color=#e30000><u><link=\"ResultReduction\">Понижение силы</link></u></color> на следующий ход. (Единожды за ход)\n\n※ Не складывается с эффектом ЭГО Дара <color=#9800df>「Кукла вуду」</color> в Зеркальном Подземелье.",
+      "summary": "Наносит урон <color=#9808de>Завистью</color> при победе в столкновении"
+    },
+    {
+      "id": 2070911,
+      "name": "Схема электропроводки",
+      "desc": "Если попадает по цели навыком с грехом <color=#9808de>Зависти</color> или навыком, который наносит силу <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color> или <sprite name=\"PersonalityCombustion\"><color=#a16a3b><u>Особого Огня</u></color>: наносит дополнительный Огонь в количестве половины оставшихся монет использованного навыка. (До 3 раз за ход; округляется вверх)",
+      "summary": "Наносит дополнительный <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color>"
+    },
+    {
+      "id": 2010811,
+      "name": "Плетение неба",
+      "desc": "Если цель имеет <sprite name=\"ThreeMirrorpartYiSang\"><color=#e30000><u><link=\"ThreeMirrorpartYiSang\">Разбитый мир</link></u></color>, то наносит ей на 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color> и <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color> больше своими <link=\"ATL_Breath\"><u>Б</u>азовыми</link> Атакующими навыками. (До 8 за ход в сумме)\n\nПри смерти противников от <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color> получает 1 <sprite name=\"PenetrateDamageUp\"><color=#f8c200><u><link=\"PenetrateDamageUp\">Повышение случайного урона</link></u></color> на следующий ход. (До 3 раз за ход)",
+      "summary": "Наносит на 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color> или <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color> больше"
+    },
+    {
+      "id": 2040911,
+      "name": "Три пути<nobr>【三途】</nobr>",
+      "desc": "Когда убивает или Оглушает противника, то получает 1 <sprite name=\"CriticalDamageUp\"><color=#f8c200><u><link=\"CriticalDamageUp\">Повышение Критического урона</link></u></color> на следующий ход в конце атаки. (До 3 раз за ход)",
+      "summary": ""
+    },
+    {
+      "id": 2100911,
+      "name": "Это... действительно был ритм",
+      "desc": "Начало хода: получает 2 <sprite name=\"ThatIsRhythm\"><color=#e30000><u><link=\"ThatIsRhythm\">Ритма</link></u></color>.\n\nПри убийстве цели восстанавливает себе 5% <color=#00ff9c>ОЗ</color> и 5 <color=#80c9ff>СД</color>. (Единожды за ход)\n- Если цель была убита ЭГО навыком <color=#fe0101>「Гармония」</color>, то восстановление увеличивается вдвое.\n\nКонец хода: если Синклер терял <color=#80c9ff>СД</color> в течение хода, то он восстанавливает ((Cумма силы <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color> и <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> на всех противниках / 10) + 4) <color=#80c9ff>СД</color>. (До 10; округляется вниз)",
+      "summary": "Восстанавливает 5% <color=#00ff9c>ОЗ</color> и 5 <color=#80c9ff>СД</color> при убийстве"
+    },
+    {
+      "id": 2021011,
+      "name": "Неугасшие угли",
+      "desc": "※ Это пассивное умение активируется сразу после использования ЭГО навыка.\n\nНаносимая своими <link=\"ATL_Breath\"><u>Б</u>азовыми</link> Атакующими навыками сила <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color> увеличивается на 1 за каждые 10 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color> на себе. (До 2; не учитывая <sprite name=\"PersonalityCombustion\"><color=#a16a3b><u>Особый Огонь</u></color>)\n\nЕсли текущей Идентичностью Фауст является <b>「ЭГО «LCE»:: Вспышка алых лепестков」</b> и она впервые за битву использует свой альтернативный третий навык <color=#fe0101>「Предельная сонастройка 【Деградированная коррозия】」</color>: вместо смерти в его конце восстанавливает 40% <color=#00ff9c>ОЗ</color> и получает 2 <sprite name=\"HitDamageUp\"><color=#f8c200><u><link=\"HitDamageUp\">Повышения Дробящего урона</link></u></color> с 1 <sprite name=\"CrimsonDamageUp\"><color=#f8c200><u><link=\"CrimsonDamageUp\">Повышением урона Гневом</link></u></color> на следующий ход.",
+      "summary": "Наносит больше <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color> своими навыками"
+    },
+    {
+      "id": 2090911,
+      "name": "Что отличает мотыльков от бабочек?",
+      "desc": "Если <link=\"ATL_Breath\"><u>Б</u>азовый</link> Атакующий навык в своём самом левом слоте навыков имеет грех <color=#fe0101>Гнева</color> или <color=#fe6f01>Похоти</color>, то он приобретает следующий эффект:\n- [EndSkill] Наносит случайному противнику урон грехом этого навыка, равный 30% от урона, нанесённого главной цели (До 30 урона; в фокусированных битвах урон наносится Частям)\n\nЕсли эффект выше нанёс максимально возможный урон, то получает на следующий ход 1 <sprite name=\"AmberDamageUp\"><color=#f8c200><u>Повышение урона[TabExplain] Грехом</u></color>, соответствующим использованному навыку, а сам эффект перестаёт активироваться в течение следующих 2 ходов."
+    },
+    {
+      "id": 2010212,
+      "name": "Уголёк",
+      "desc": "<style=\"highlight\">При использовании навыков с грехом <color=#fe0101>Гнева</color>, которые наносят <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color> или повышают его счётчик: Сила в столкновении +1, если сумма силы <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огня</link></u></color> на всех целях навыка равна 6 и более.</style>\n\nПри победе в столкновении наносит главной цели используемого навыка <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color>, равный (Число грехов в абсолютном резонансе <color=#fe0101>Гнева</color> <style=\"highlight\">×</style> 2). (<style=\"highlight\">До 8</style> за навык)",
+      "summary": "Сила в столкновении повышается"
+    },
+    {
+      "id": 2050911,
+      "name": "Бусины спиртного в острие клинка",
+      "desc": "Получает 1 <sprite name=\"AlcoholKimPersonal\"><color=#f8c200><u><link=\"AlcoholKimPersonal\">Выпивание за павших</link></u></color> на следующий ход при смерти другой Идентичности.\n- Получает на 1 <sprite name=\"AlcoholKimPersonal\"><color=#f8c200><u><link=\"AlcoholKimPersonal\">Выпивание за павших</link></u></color> больше, если умершая Идентичность принадлежала «Родословной клинка».\n\nНачало хода:\n- Если есть <sprite name=\"AlcoholKimPersonal\"><color=#f8c200><u><link=\"AlcoholKimPersonal\">Выпивание за павших</link></u></color>, то входит в состояние <sprite name=\"GhostKimPersonal\"><color=#f8c200><u><link=\"GhostKimPersonal\">Горечи</link></u></color>; (Если текущей Идентичностью Мерсо является <b>「Наставник «Родословной клинка»」</b>, то он получает <sprite name=\"RootSoupKimPersonal\"><color=#f8c200><u><link=\"RootSoupKimPersonal\">Ножны горечи</link></u></color> вместе с этим)\n- Если нет <sprite name=\"AlcoholKimPersonal\"><color=#f8c200><u><link=\"AlcoholKimPersonal\">Выпивания за павших</link></u></color>, то следующие эффекты исчезают: <sprite name=\"GhostKimPersonal\"><color=#f8c200><u><link=\"GhostKimPersonal\">Горечь</link></u></color>, <sprite name=\"RootSoupKimPersonal\"><color=#f8c200><u><link=\"RootSoupKimPersonal\">Ножны горечи</link></u></color>, <sprite name=\"GrudgePersonal\"><color=#f8c200><u><link=\"GrudgePersonal\">Растущая горечь</link></u></color> (От <sprite name=\"RootSoupKimPersonal\"><color=#f8c200><u><link=\"RootSoupKimPersonal\">Ножен горечи</link></u></color>). \n\nЕсли получает смертельный урон при наличии <sprite name=\"AlcoholKimPersonal\"><color=#f8c200><u><link=\"AlcoholKimPersonal\">Выпивания за павших</link></u></color>, то сразу восстанавливает (Текущее значение <sprite name=\"AlcoholKimPersonal\"><color=#f8c200><u><link=\"AlcoholKimPersonal\">Выпивания за павших</link></u></color> × 25)% <color=#00ff9c>ОЗ</color>, а эффект <sprite name=\"AlcoholKimPersonal\"><color=#f8c200><u><link=\"AlcoholKimPersonal\">Выпивание за павших</link></u></color> исчезает. (Единожды за битву; выходит из Оглушения вместе с этим; активируется после эффектов пассивных умений Идентичностей Мерсо, имеющих такой же эффект игнорирования смертельного урона)\n\n\n[AlwaysUseEGOPassive2050911]\n\nНаносит 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечения</link></u></color> при попаданиях своими <link=\"ATL_Breath\"><u>Б</u>азовыми</link> Атакующими навыками. (Единожды за навык)\n\nЭта Идентичность и все её навыки начинают считаться наносящими <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Кровотечение</link></u></color> и получающими <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхание</link></u></color>.",
+      "summary": "Получает <sprite name=\"AlcoholKimPersonal\"><color=#f8c200><u><link=\"AlcoholKimPersonal\">Выпивание за павших</link></u></color>"
+    },
+    {
+      "id": 2010911,
+      "name": "ВялокрылаяБабочкаКормитсяСкуднойРосойВТуманномДыхании",
+      "desc": "Сила в столкновении +1 против целей, имеющих <sprite name=\"SinkingWhite\"><color=#e30000><u><link=\"SinkingWhite\">Бабочек</link></u></color>.\n\nЕсли сумма силы <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color> и Живущих и Почивших <sprite name=\"SinkingWhite\"><color=#e30000><u><link=\"SinkingWhite\">Бабочек</link></u></color> на цели равна 15 и более при попадании по ней своим навыком, то наносит ей 1 Живущую и 1 Почившую <sprite name=\"SinkingWhite\"><color=#e30000><u><link=\"SinkingWhite\">Бабочку</link></u></color>. (Единожды за ход)\n\n\n[WhenUseEGOPassive2010911]\n\nМаксимальная сумма силы и счётчика <sprite name=\"BulletLament\"><color=#9f6a3a><u><link=\"BulletLament\">Живущих и Почивших</link></u></color> увеличивается на 10. После <sprite name=\"ReloadLament\"><color=#9f6a3a><u><link=\"ReloadLament\">Перезарядки</link></u></color> восстанавливает 10 <color=#80c9ff>СД</color> и <sprite name=\"Discard\"><color=#9f6a3a><u><link=\"Discard\">Сбрасывает</link></u></color> 1 <link=\"ATL_Breath\"><u>Б</u>азовый</link> Атакующий навык наименьшего <link=\"MDcFcBe\"><u>Р</u>анга</link> из всех своих слотов навыков (За исключением третьего навыка).\n\nКонец хода:\n- Если имел экипированный Защитный навык, то всстанавливает <nobr>10 <color=#80c9ff>СД</color></nobr>;\n- Если в Оглушении, то выходит из него и <sprite name=\"ReloadLament\"><color=#9f6a3a><u><link=\"ReloadLament\">Перезаряжается</link></u></color>. (Единожды за битву; не учитывая Неснимаемое Оглушение)\n\n\n[AlwaysUseEGOPassive2010911]\n\nНаносит 2 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> при попаданиях своими <link=\"ATL_Breath\"><u>Б</u>азовыми</link> навыками. (Единожды за навык)\n\nЭта Идентичность и все её навыки начинают считаться наносящими <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color> и <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремор</link></u></color>.",
+      "summary": ""
+    },
+    {
+      "id": 2031011,
+      "name": "Ныне твой черёд проглотить иглу!",
+      "desc": "Наносит на (10 + Число грехов в резонансе <color=#9808de>Зависти</color>)% больше урона навыками с грехом <color=#9808de>Зависти</color>. (До 17%)\n\nНачало хода: получает (Сумма полученного в этой битве Дон Кихот урона по <color=#00ff9c>ОЗ</color> или <color=#366ffb>OЗ Щита</color> / 20) <sprite name=\"AttackUp\"><color=#f8c200><u><link=\"AttackUp\">Повышений уровня атаки</link></u></color>. (До 3)\n\nНачало боевой фазы: если был активирован абсолютный резонанс <color=#9808de>Зависти</color>, то наносит всем противникам 1 <sprite name=\"NiddleEGO\"><color=#e30000><u><link=\"NiddleEGO\">Иглу</link></u></color>. (Частям всех противников в фокусированных битвах)"
+    },
+    {
+      "id": 2030412,
+      "name": "Котёл обжорства",
+      "desc": "Начало хода: превращает <style=\"highlight\">1</style> случайный другой ЭГО Ресурс в ЭГО Ресурс <color=#fe6f01>Похоти</color>.\n<style=\"highlight\">- При 20 и более ЭГО Ресурсах <color=#fe6f01>Похоти</color> получает 1 <sprite name=\"ScarletResultUp\"><color=#f8c200><u><link=\"ScarletResultUp\">Повышение силы Похоти</link></u></color> вместо этого.\n\nНаносит на 1% больше урона навыками с грехом <color=#fe6f01>Похоти</color> за каждый имевшийся перед атакой ЭГО Ресурс <color=#fe6f01>Похоти</color>. (До 10%)</style>"
+    },
+    {
+      "id": 2100312,
+      "name": "Взрыв рагу",
+      "desc": "Когда монета своего навыка выпадает Решкой в момент попаданя по цели, наносит ей 1 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color>.\n\n<style=\"highlight\">При использовании <link=\"ATL_Breath\"><u>Б</u>азовых</link> Атакующих навыков, которые наносят <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color> или повышают его счётчик:\n- Если монеты навыка положительные: при <color=#80c9ff>СД</color> ниже 40 восстанавливает 4 <color=#80c9ff>СД</color>; при 40 <color=#80c9ff>СД</color> и выше наносит на 10% больше урона;\n- Если монеты навыка отрицательные: при <color=#80c9ff>СД</color> выше -25 теряет 4 <color=#80c9ff>СД</color> (Не опуская <color=#80c9ff>СД</color> ниже -40); при -25 <color=#80c9ff>СД</color> и ниже наносит на 10% больше урона."
+    },
+    {
+      "id": 2121011,
+      "name": "Обработка передачи регистрации",
+      "desc": "При 3 и более грехах в наибольшем резонансе: наносит главной цели своих навыков 1 <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Связывание</link></u></color> на следующий ход при успешном попадании. (Единожды за ход)\n\nЕсли сила своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> равна 3 и более, то наносит на 10% больше урона следующими навыками:\n- Которые тратят или повышают счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color>;\n- Которые наносят противникам <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color> или повышают его счётчик."
+    },
+    {
+      "id": 2061011,
+      "name": "Город, где никто не может причинить вред другому",
+      "desc": "Максимальный счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> повышается на 5.\n\nЕсли третий навык текущей Идентичности Хон Лу тратит счётчик <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> или <sprite name=\"PersonalityCharge\"><color=#a16a3b><u>Особого Заряда</u></color>, то его урон повышается на 10%.\n\nКонец хода: если не было получено урона в течение хода, то восстанавливает 4 <color=#80c9ff>СД</color>.\n- Если у текущей Идентичности Хон Лу имеется хотя бы 2 навыка с отрицательными монетами, то он теряет 4 <color=#80c9ff>СД</color> вместо этого. (Этот эффект не опускает <color=#80c9ff>СД</color> ниже -40)"
+    },
+    {
+      "id": 2091011,
+      "name": "Схизматический стереогнозис",
+      "desc": "При получении силы или счётчика <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color>: счётчик своего <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> дополнительно повышается на 1. (До 2 раз за ход)\n\nЕсли текущая Идентичность Роди способна использовать <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхание</link></u></color> или <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремор</link></u></color>, то её <link=\"ATL_Breath\"><u>Б</u>азовые</link> Атакующие навыки с одной целью или <sprite name=\"WideAreaRampage\"><color=#9f6a3a><u><link=\"WideAreaRampage\">Нефокусированным залпом</link></u></color> наносят на 10% больше урона.\n\nКонец атаки: если цель Оглушена или убита, то разносит случайным образом 1/3 её силы <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> между оставшимися противниками в следующем ходе. (Округляется вверх)\n※ Не складывается с эффектом ЭГО Дара <color=#014fd6>「Зеркально-тактильная синестезия」</color>."
+    },
+    {
+      "id": 2021111,
+      "name": "Опустошающее отверстие【Le Trou de Vidange】",
+      "desc": "Максимальный счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> повышается на 5.\n\nНачало хода: получает 1 <sprite name=\"BulletHole\"><color=#a16a3b><u><link=\"BulletHole\">Пепельную пулю</link></u></color> и 1 <sprite name=\"BlackWingHole\"><color=#f8c200><u><link=\"BlackWingHole\">Чёрные крылья</link></u></color>.\n\nЕсли имеется 5 <sprite name=\"BulletHole\"><color=#a16a3b><u><link=\"BulletHole\">Пепельных пуль</link></u></color>, то не тратит ЭГО Ресурсы на использование ЭГО Навыка <color=#014fd6>「Пустота[TabExplain]」</color>.\n\nКогда другой Грешник или сама Фауст убивает противника: восстанавливает убившему 5 <color=#80c9ff>СД</color> и даёт 1 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышение силы атаки</link></u></color> на следующий ход. (Единожды за ход)\n\nКогда счётчик своего <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color> повышается сверх максимума: получает в случайном соотношении силу и счётчик <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> в количестве излишне полученного счётчика <sprite name=\"Charge\"><color=#f8c200><u><link=\"Charge\">Заряда</link></u></color>. (До 6 за ход в сумме)",
+      "flavor": "Не проникновение проделывает брешь; её образует сама пустота.\nПустота жаждет быть заполненной, но вместо этого всё лишь вечно изливается изнутри."
+    },
+    {
+      "id": 2051011,
+      "name": "Внутреннее кровотечение【L'Hémorragie interne】",
+      "desc": "Начало хода: получает 1 <sprite name=\"BlackWingHole\"><color=#f8c200><u><link=\"BlackWingHole\">Чёрные крылья</link></u></color>\n\nВосстанавливает 5 <color=#80c9ff>СД</color> и получает 1 <sprite name=\"ResultEnhancement\"><color=#f8c200><u><link=\"ResultEnhancement\">Повышение силы</link></u></color> на следующий ход каждый раз, когда тратит или теряет 3-ий <sprite name=\"Bullet\"><color=#9f6a3a><u><link=\"Bullet\">Патрон</link></u></color>. (До 9 за ход; учитывая <color=#a16a3b><u>Особые Патроны</u></color>)\n\n\n[AlwaysUseEGOPassive]\n\nНачало хода: получает 1 <sprite name=\"BulletHole\"><color=#a16a3b><u><link=\"BulletHole\">Пепельную пулю</link></u></color>.\n\nЕсли есть 5 <sprite name=\"BulletHole\"><color=#a16a3b><u><link=\"BulletHole\">Пепельных пуль</link></u></color>, то не тратит ЭГО Ресурсы на использование ЭГО Навыка <color=#014fd6>「Пустота[TabExplain]」</color>.",
+      "flavor": "    Взор другого вонзается в меня гвоздём, пробивая брешь, из которой выплёскиваются массы.\n    Это истечение затем перековывается в пулю, что пробивает брешь в тебе."
+    },
+    {
+      "id": 2061111,
+      "name": "Из глубин отчаяния",
+      "desc": "Значения своих <link=\"MDHcFaBd\"><u>С</u>опротивлений</link> к физическим типам урона, которые превышают x1.5, опускаются до x1.5. (За исключением Оглушения)\nПолучает на 30% меньше урона находясь в Оглушении. (Не учитывая Неснимаемое Оглушение)\n\nУровень Атаки +1 и Уровень Защиты -1 за каждую мёртвую Идентичность.\n\nКогда умирает другая Идентичность, Хон Лу получает 1 <sprite name=\"SwordCutwithTear\"><color=#f8c200><u><link=\"DespairKnightEGOSword\">Заточенный слезами меч</link></u></color>. (Единожды за ход)\n\nКогда умирает другая Идентичность с эффектом <sprite name=\"KnightBless\"><color=#f8c200><u><link=\"DespairKnightEGOProtect\">Верной защиты рыцаря</link></u></color>, Хон Лу получает 1 <sprite name=\"SwordCutwithTear\"><color=#f8c200><u><link=\"DespairKnightEGOSword\">Заточенный слезами меч</link></u></color>. (Единожды за ход)\n\nКогда другие Идентичности или сам Хон Лу получают урон, значение <sprite name=\"DespairAlly\"><color=#a16a3b><u><link=\"DespairKnightEGOMind\">Выцветшей гордости</link></u></color>  Хон Лу повышается на величину этого урона. (Учитывая урон по <color=#366ffb>OЗ Щита</color>)\n\nЕсли значение <sprite name=\"DespairAlly\"><color=#a16a3b><u><link=\"DespairKnightEGOMind\">Выцветшей гордости</link></u></color>  достигло максимума, то не тратит ЭГО Ресурсы на активацию ЭГО Навыка <color=#014fd6>「Меч, заточенный слезами」</color>. (Учитывая <sprite name=\"EGOErode\"><color=#f8c200><u>Коррозию ЭГО</u></color>)",
+      "summary": "Сопротивления усиливаются"
+    },
+    {
+      "id": 50001,
+      "name": "Магическая аркана",
+      "desc": "<b>Эффекты синергии активируются в зависимости от</b> количества Идентичностей в ЭГО Снаряжении Магических девочек или Грешников с надетыми ЭГО Навыками Магических девочек:\n\n- 2: Увеличивает урон этих Идентичностей и ЭГО Навыков на 10%;",
+      "summary": "Идентичности и ЭГО Навыки Магических девочек наносят больше урона"
+    },
+    {
+      "id": 50002,
+      "name": "Магическая аркана",
+      "desc": "- 3: Увеличивает урон отрицательных монет всех Идентичностей на 10%. Конец атаки ЭГО Навыком <color=#014fd6>「Меч, заточенный слезами」</color>: наносит главной цели <sprite name=\"DespairKnightEGOAlly\"><color=#e30000><u><link=\"DespairKnightEGOAlly\">Меч забытого рыцаря</link></u></color>.",
+      "summary": "Отрицательные монеты наносят на 10% больше урона"
+    },
+    {
+      "id": 50003,
+      "name": "Пламя четвёртой спички",
+      "desc": "<b>Эффекты синергии активируются в зависимости от</b> количества Грешников в текущей команде, имеющих надетый ЭГО Навык <color=#fe0101>「Пламя четвёртой спички[TabExplain]」</color> с 5-м уровнем связи (И Сан, Рёшу, Родя):\n\n- 2 ЭГО Навыка:\n   · Если в текущей команде находится 3+/5+/7+/10+ Идентичностей, которые способны использовать <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Огонь</link></u></color>, то ЭГО Навыки <color=#fe0101>「Пламя четвёртой спички[TabExplain]」</color> наносит на 20%/40%/60%/80% больше урона соответственно;\n   · Урон ЭГО Навыков <color=#fe0101>「Пламя четвёртой спички[TabExplain]」</color> повышается на (Излишнее Количество целей навыка по сравнению с фактическим × 20)%.",
+      "summary": "ЭГО Навыки <color=#fe0101>「Пламя четвёртой спички[TabExplain]」</color> наносят больше урона"
+    },
+    {
+      "id": 50004,
+      "name": "Пламя четвёртой спички",
+      "desc": "- 3 ЭГО Навыка: В конце атаки ЭГО Навыками <color=#fe0101>「Пламя четвёртой спички[TabExplain]」</color> повышает счётчик <sprite name=\"BurningMatch\"><color=#e30000><u><link=\"BurningMatch\">Пламени четвёртой спички</link></u></color> на 1 всем целям, по которым попал навык, а также случайным образом наносит между ними 25 силы <sprite name=\"BurningMatch\"><color=#e30000><u><link=\"BurningMatch\">Пламени четвёртой спички</link></u></color> (Единожды за ход на ЭГО Навык конкретного Грешника)",
+      "summary": "ЭГО Навыки <color=#fe0101>「Пламя четвёртой спички[TabExplain]」</color> наносят <sprite name=\"BurningMatch\"><color=#e30000><u><link=\"BurningMatch\">Пламя четвёртой спички</link></u></color>"
+    },
+    {
+      "id": 2081111,
+      "name": "Проливая слёзы【泣淚】",
+      "desc": "Если текущая Идентичность Измаил способна использовать <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхание</link></u></color>, то счётчик её <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> повышается на 1 в начале каждого хода.\n\nПовышает счётчик своего <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> на 1 при попадании <link=\"ATL_Breath\"><u>Б</u>азовыми</link> навыками по противникам, имеющим <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Разрыв</link></u></color>. (Единожды за навык)\n\nКогда другие Идентичности входят в битву из запаса или возвращаются из <link=\"ATL_Agility\"><u>О</u>тступления</link>, даёт им 4 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> и повышает его счётчик на 2.\n- Если эта Идентичность принадлежит <b>Корп. H</b>, то даёт ей 2 <sprite name=\"ParryingResultUp\"><color=#f8c200><u><link=\"ParryingResultUp\">Повышение силы в столкновении</link></u></color> вместе с этим.\n\n\n[AlwaysUseEGOPassive2081131]\n\nПри использовании <link=\"ATL_Breath\"><u>Б</u>азовых</link> навыков получает 2 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> и повышает его счётчик на 2.\n\nКогда впервые входит в битву: восстанавливает 15 <color=#80c9ff>СД</color> для 3 Идентичностей <b>Корп. H</b> с наименьшей <color=#80c9ff>СД</color>.\n\nКогда входит в битву из запаса или возвращается из <link=\"ATL_Agility\"><u>О</u>тступления</link>: восстанавливает 15 <color=#80c9ff>СД</color>, а также получает 4 <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхания</link></u></color> и повышает его счётчик на 2.",
+      "summary": "Получает <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Дыхание</link></u></color>"
+    },
+    {
+      "id": 50009,
+      "name": "Волны, рождённые в слезах дракона【龍淚成濤】",
+      "desc": "<b>Эффекты синергии активируются в зависимости от</b> количества Грешников в текущей команде, имеющих надетый ЭГО Навык <color=#a5fe06>「Слёзы[TabExplain] оскверённой крови」</color> (Хон Лу, Синклер, Измаил):\n\n- 2 ЭГО Навыка: следующие эффекты активируются для Идентичностей, относящихся к <b>Тем, кто служит</b> и <b>Тем, кто правит</b>:\n   · <link=\"ATL_Breath\"><u>Б</u>азовые</link> навыки получают +1 к Силе в столкновении;\n   · Когда <color=#00ff9c>ОЗ</color> падают до Границы Оглушения: получает 1 <sprite name=\"YesdragonKaboom\"><color=#f8c200><u><link=\"YesdragonEnhance\">Требование дракона【龍取】</link></u></color> вместо Оглушения, а соответствующая Граница Выносливости исчезает. (Единожды за битву (<i>До 2 раз за битву при 3 ЭГО Навыках а Синергии</i>))",
+      "summary": ""
+    },
+    {
+      "id": 50010,
+      "name": "Волны, рождённые в слезах дракона【龍淚成濤】",
+      "desc": "- 3 ЭГО Навыка: следующие эффекты активируются для Идентичностей, относящихся к <b>Тем, кто служит</b> и <b>Тем, кто правит</b>:\n   · <link=\"ATL_Breath\"><u>Б</u>азовые</link> навыки получают +1 к Итоговой силе;\n   · Получает 1 <sprite name=\"YesdragonKaboom\"><color=#f8c200><u><link=\"YesdragonEnhance\">Требование дракона</link></u></color> за каждые 3 случая предотвращения Оглушения посредством предыдущего эффекта Синергии 2-ух ЭГО Навыков; (Не учитывая случаи с Неснимаемым Оглушением; также применяется к Идентичностям в запасе)\n   · Если Идентичность относится к <b>Востоку</b>, то она получает <sprite name=\"YesdragonEnhanceHead\"><color=#f8c200><u><link=\"YesdragonEnhanceHead\">Одиночную стойку - Владыка</link></u></color> перед использованием ЭГО Навыка <color=#a5fe06>「Слёзы[TabExplain] осквернённой крови」</color>.",
+      "summary": ""
+    },
+    {
+      "id": 2031111,
+      "name": "Compulsory Habitual Rumination for Late Night Overtime",
+      "desc": "Combat Start: 3 allied Identities with the earliest Deployment Order that share a Trait Keyword with this unit gain the following effects:\n- Gain 2 [Breath] Potency, +1 [Breath] Count, and Shield equal to 10% of their respective max HP\n- At 3+ highest Reson., gain 1 [OvertimePayDonQuixote] and 1 [IndigoResultUp]\n- When Staggered for the first time in this Encounter, gain Shield equal to 40% of its max HP (excluding forced Staggers)"
+    },
+    {
+      "id": 50011,
+      "name": "Holiday Gifts, Christmas Trees, and a Bawling Child",
+      "desc": "[SynergyActivationConditions]\nActivate the following effects based on the number of equipped Holiday E.G.O, Christmas Nightmare E.G.O, and TV Special: Christmas Shift E.G.O that meet the conditions stipulated in [SynergyActivationConditions_OvertimeReindeer] (includes Identities not on the field)\n\n[SynergyActivationEffect]\n(2)\nFor every equipped E.G.O that meets the [SynergyActivationConditions_OvertimeReindeer], their respective E.G.O Skills deal +(40 / # of Coins)% damage on the main target (max +(200 / # of Coins)% damage; rounded down)",
+      "summary": "(2) E.G.O Skills that meet the [SynergyActivationConditions_OvertimeReindeer] deal more damage"
+    },
+    {
+      "id": 50012,
+      "name": "Holiday Gifts, Christmas Trees, and a Bawling Child",
+      "desc": "(3)\nAt Attack End of an E.G.O Skill that meets the [SynergyActivationConditions_OvertimeReindeer], the allied Identity that used the said Skill gains 1 [ChristmasGiftBox] at the next Turn Start (once per turn per Identity)\n\nTurn Start: If an ally has [ChristmasGiftBox], inflict 1 [ChristmasCryingChild] on 1 targetable enemy that has the highest max HP (once per turn; in Focused Encounters, the part)",
+      "summary": "(3) At Attack End of an E.G.O Skill that meets the [SynergyActivationConditions_OvertimeReindeer], apply [ChristmasGiftBox] at the next Turn Start on the allied unit who used the said Skill. If an ally has [ChristmasGiftBox] at Turn Start, inflict [ChristmasCryingChild] on 1 enemy that has the highest max HP"
+    },
+    {
+      "id": 50013,
+      "name": "Holiday Gifts, Christmas Trees, and a Bawling Child",
+      "desc": "(5)\nSynergy (3) effects give 2 [ChristmasGiftBox] instead of 1\n\nAllied Identities that have [ChristmasGiftBox], using Skill 3 (including E.G.O Skills), deal +(60 / # of Coins)% damage against targets that have [ChristmasCryingChild] (rounded down)\n- If the said Identity is either a [PersonalityVibration], [PersonalitySinking], or [PersonalityBreath], deal +(120 / # of Coins)% damage instead (rounded down)\n\nHalve the amount of SP and E.G.O resources consumed when using an Awakening Skill of an E.G.O that meets the [SynergyActivationConditions_OvertimeReindeer] for the first time in an Encounter (rounded down)",
+      "summary": "(5) Deal more damage using Skill 3 (including E.G.O Skills) against targets that have [ChristmasCryingChild]; when using an E.G.O Awakening Skill for the first time in an Encounter, halve the amount of SP and E.G.O resources consumed"
+    }
+  ]
+}

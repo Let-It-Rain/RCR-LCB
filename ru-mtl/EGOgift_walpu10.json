@@ -1,0 +1,103 @@
+﻿{
+  "dataList": [
+    {
+      "id": 9292,
+      "name": "Ролевая модель",
+      "desc": "Начало хода: Идентичности Корректировщиков восстанавливают (Число Идентичностей Корректировщиков на поле боя × 2) <color=#80c9ff>СД</color>.\n\nЕсли в команде находится 2 и более Идентичности Корректировщиков, то даёт <sprite name=\"Emulation\"><color=#f8c200><u><link=\"Emulation\">Обучение на примерах</link></u></color> одной из них с самым поздним порядковым номером в команде, когда она входит в битву.\n\nЕсли на поле боя находится 3 и более Идентичности Корректировщиков из одной фракции, то Идентичность с эффектом <sprite name=\"Emulation\"><color=#f8c200><u><link=\"Emulation\">Обучения на примерах</link></u></color> наносит на (Число Идентичностей Корректировщиков на поле боя × 3)% больше урона своими <link=\"ATL_Breath\"><u>Б</u>азовыми</link> Атакующими навыками. (До 15%)\n\nЕсли на поле боя находится 3 и более Идентичности Корректировщиков из разных фракций, то Идентичность с эффектом <sprite name=\"Emulation\"><color=#f8c200><u><link=\"Emulation\">Обучения на примерах</link></u></color> получает 1 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышение силы атаки</link></u></color> при использовании <link=\"ATL_Breath\"><u>Б</u>азовых</link> Атакующих навыков (До 2 раз за ход) и наносит 1 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Уязвимость</link></u></color> при попадании этими навыками. (До 2 раз за ход)",
+      "simpleDesc": [
+        {
+          "abilityID": 9292,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9293,
+      "name": "Тщательно отобранные лекарственные препараты",
+      "desc": "Активация <b><sprite name=\"ComboSkill\"><color=#a16a3b><u><link=\"ComboSkill\">Совместного комбо</link></u></color></b> увеличивает наносимый навыком урон на 10%.\n- Этот урон дополнительно повышается ещё на 2% за каждый случай активациии <b><sprite name=\"ComboSkill\"><color=#a16a3b><u><link=\"ComboSkill\">Совместного комбо</link></u></color></b> за битву; (До 10%)\n- Если навык с этим эффектом принадлежит Идентичности Офиса «Рассвета» или Офиса «Клина», то она получает 1 <sprite name=\"Enhancement\"><color=#f8c200><u><link=\"Enhancement\">Повышение силы атаки</link></u></color> в этот момент. (До 2 раз на Идентичность за ход)\n\nДаёт 1 <sprite name=\"AttackDmgUp\"><color=#f8c200><u><link=\"AttackDmgUp\">Повышение урона</link></u></color> при использовании навыков, которые имеют эффект <b><sprite name=\"ComboSkill\"><color=#a16a3b><u><link=\"ComboSkill\">Совместного комбо</link></u></color></b>. (До 2 раз на Идентичность за ход)",
+      "simpleDesc": [
+        {
+          "abilityID": 9293,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9294,
+      "name": "Выцветшая гордость",
+      "desc": "Начало битвы: случайная Идентичность получает <sprite name=\"CursedBlessing\"><color=#e30000><u><link=\"CursedBlessing\">Испытание отчаяния</link></u></color>.\n\nЭтот ЭГО Дар изменится спустя 6 выигранных битв, в которых Идентичность с <sprite name=\"CursedBlessing\"><color=#e30000><u><link=\"CursedBlessing\">Испытанием отчаяния</link></u></color> осталась жива. {0}",
+      "simpleDesc": [
+        {
+          "abilityID": 9294,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9295,
+      "name": "Гордость рыцаря",
+      "desc": "[Эффекты активируются для #1 Выбранной Идентичности]\n\nНачало битвы: эта Идентичность получает эффект <sprite name=\"BeyondDespair\"><color=#f8c200><u><link=\"BeyondDespair\">Того, кто за пределами отчаяния</link></u></color>, а все её Границы Выносливости исчезают.",
+      "simpleDesc": [
+        {
+          "abilityID": 9295,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9296,
+      "name": "Меч, пронизанный горем",
+      "desc": "<link=\"ATL_Breath\"><u>Б</u>азовые</link> Атакующие навыки Пронзающего типа, которые наносят <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопание</link></u></color>, повышают его счётчик или наносят <sprite name=\"PersonalitySinking\"><color=#a16a3b><u><link=\"PersonalitySinking\">Особое Утопание</link></u></color>, получают +1 к своей Итоговой силе.\n\nЕсли <color=#80c9ff>СД</color> цели равна -20 и ниже в момент попадания по ней навыком, то она получает урон <color=#1cc7f1>Унынием</color>, равный силе её <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Утопания</link></u></color>. (Единожды за навык)\n- Если этот навык имеет Пронзающий тип урона, то цель получает дополнительный фиксированный урон вместе с этим, равный половине от полученного урона <color=#1cc7f1>Унынием</color>.\n\n\n[Эффекты ниже активируются для Идентичности Роди <b>「ЭГО Лоботомии::Меч, заточенный слезами」</b>]\n- При попадании последней монетой своего <link=\"ATL_Breath\"><u>Б</u>азового</link> навыка, который потратил <sprite name=\"BlackTearsAlly\"><color=#f8c200><u><link=\"BlackTearsAlly\">Горькие слёзы</link></u></color>: наносит всем противникам урон <color=#014fd6>Гордыней</color>, равный (Потраченные навыком <sprite name=\"BlackTearsAlly\"><color=#f8c200><u><link=\"BlackTearsAlly\">Горькие слёзы</link></u></color>)% от итогового урона этой монеты.\n\n[Эффекты ниже активируются для ЭГО Навыка Хон Лу <color=#014fd6>「Меч, заточенный слезами」</color>]\n- Итоговая сила ЭГО Навыка +1.",
+      "simpleDesc": [
+        {
+          "abilityID": 9296,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9297,
+      "name": "Белый шейный платок",
+      "desc": "[Этот ЭГО Дар активируется в течение хода только при наличии 3 живых Идентичностей Офиса «Клина» (Учитывая запасных)]\n\n\n[Эффекты ниже активируются для <b>「Представителя офиса «Клина»」</b> Отис]\n\nНачало хода: если этот ЭГО Дар был активирован впервые за битву, то сразу получает 20 <sprite name=\"ComboWedge\"><color=#f8c200><u><link=\"ComboWedge\">Импульса</link></u></color>.\n\nПри использовании альтернативных версий третьего навыка получает 1 <sprite name=\"ComboWedgeDawn\"><color=#f8c200><u><link=\"ComboWedgeDawn\">Товарищеский дух Рассвета</link></u></color> на следующий ход. (До 2 раз за ход)\n\nПосле использования альтернативного третьего навыка <color=#014fd6>「Принять построение клина」</color> восполняет в начале следующего хода половину потраченного им <sprite name=\"ComboWedge\"><color=#f8c200><u><link=\"ComboWedge\">Импульса</link></u></color>. (Округляется вниз)",
+      "simpleDesc": [
+        {
+          "abilityID": 9297,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9298,
+      "name": "Чёрная треуголка",
+      "desc": "Во время столкновения с противником наносит ему 2 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color> с каждым Комбо этого столкновения. (До 3 раз за столкновение)\n\nПри Критическом попадании по противнику <link=\"ATL_Breath\"><u>Б</u>азовым</link> навыком: если он имеет <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремор</link></u></color>, то <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провоцирует его</link></u></color> и понижает счётчик на 1. (Единожды за навык)\n- Если противник имеет <sprite name=\"Switch_Vibration\"><color=#9f6a3a><u><link=\"Switch_Vibration\">Преобразованную амплитуду</link></u></color> <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color>, то урон этого Критического попадания повышается на 10%;\n- Если противник имеет <sprite name=\"FusionVibration\"><color=#9f6a3a><u><link=\"FusionVibration\">Наложенную амплитуду</link></u></color> <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Тремора</link></u></color>, то урон этого Критического попадания повышается на 5% за каждый тип <sprite name=\"PersonalityVibration\"><color=#a16a3b><u><link=\"PersonalityVibration\">Особого Тремора</link></u></color> на цели. (До 25%)",
+      "simpleDesc": [
+        {
+          "abilityID": 9298,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9299,
+      "name": "Резервное устройство физической адаптации",
+      "desc": "При <sprite name=\"VibrationExplosion\"><color=#e30000><u><link=\"VibrationExplosion\">Провокации Тремора</link></u></color> на противнике, который имеет <sprite name=\"VibrationCollapse\"><color=#e30000><u><link=\"VibrationCollapse\">Тремор — Распад</link></u></color>: наносит этому противнику дополнительный урон <color=#fed133>Леностью</color>, равный (Величина снижения его Уровня Защиты)% от итогового урона попавшей монеты. (До 15%)",
+      "simpleDesc": [
+        {
+          "abilityID": 9299,
+          "simpleDesc": ""
+        }
+      ]
+    },
+    {
+      "id": 9300,
+      "name": "Сломанный наконечник копья",
+      "desc": "При Критическом попадании <link=\"ATL_Breath\"><u>Б</u>азовым</link> навыком наносит его цели [EmbeddedSpearhead] в конце атаки. (Единожды за ход)",
+      "simpleDesc": [
+        {
+          "abilityID": 9300,
+          "simpleDesc": ""
+        }
+      ]
+    }
+  ]
+}
